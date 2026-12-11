@@ -1,0 +1,295 @@
+[
+  {
+    "id": "ai",
+    "title": "Assessment in the Age of AI",
+    "subtitle": "Learning can range widely. Assessment needs an anchor.",
+    "category": "Assessment",
+    "importance": 5,
+    "sourceDate": "2026-08",
+    "version": "1.1",
+    "type": "Professional discussion",
+    "keywords": [
+      "AI",
+      "validation",
+      "authentic assessment"
+    ],
+    "summary": "Separate valuable learning activities from evidence of individual achievement. Use sufficiently controlled validation to anchor assessment judgements without treating every task as an examination.",
+    "url": "assessment-in-the-age-of-ai.html",
+    "related": [
+      "marks",
+      "objective"
+    ],
+    "order": 1,
+    "status": "Published article",
+    "published": null,
+    "updated": null,
+    "minutes": null
+  },
+  {
+    "id": "pedagogy",
+    "title": "The Pedagogy Project: An Emerging Framework for Learning",
+    "subtitle": "From individual strategies to a coherent approach",
+    "category": "Foundations",
+    "importance": 5,
+    "sourceDate": "2026-08-22",
+    "version": null,
+    "type": "Original framework",
+    "keywords": [
+      "curiosity",
+      "retrieval",
+      "teacher autonomy"
+    ],
+    "summary": "Four principles connect the work: engagement is not entertainment; thinking precedes performance; diagnosis precedes remediation; teacher autonomy works within a coherent shared framework.",
+    "url": null,
+    "related": [
+      "lab",
+      "marks",
+      "seeing"
+    ],
+    "order": 0,
+    "status": "Preview – full paper under review",
+    "published": null,
+    "updated": null,
+    "minutes": null
+  },
+  {
+    "id": "subskills",
+    "title": "Subskills: The Hidden Architecture of Learning",
+    "subtitle": "Identifying, developing and transferring skills",
+    "category": "Explicit teaching",
+    "importance": 5,
+    "sourceDate": "2026-10-15",
+    "version": "0.1",
+    "type": "Original framework",
+    "keywords": [
+      "prerequisites",
+      "diagnosis",
+      "curriculum"
+    ],
+    "summary": "A student may understand a concept yet struggle to demonstrate it because a component skill is insecure. Subskill analysis tests competing explanations before teaching decisions are made. The proposed taxonomy is not empirically validated; the reviewed source is an archived version.",
+    "url": null,
+    "related": [
+      "objective",
+      "marks",
+      "lab"
+    ],
+    "order": 2,
+    "status": "Preview – full paper under review",
+    "published": null,
+    "updated": null,
+    "minutes": null
+  },
+  {
+    "id": "accommodation",
+    "title": "Beyond Accommodation",
+    "subtitle": "From reasonable adjustments to student empowerment",
+    "category": "Inclusion",
+    "importance": 5,
+    "sourceDate": "2026-12-12",
+    "version": null,
+    "type": "Research synthesis",
+    "keywords": [
+      "ADHD",
+      "reasonable adjustments",
+      "access",
+      "autonomy"
+    ],
+    "summary": "Adjustments should remove barriers to learning, not opportunities for learning. Evaluate support against access, participation, wellbeing, achievement and autonomy. The discussion does not justify withdrawal of necessary adjustments. Research citations and full text require review before publication.",
+    "url": null,
+    "related": [
+      "subskills",
+      "pedagogy"
+    ],
+    "order": 3,
+    "status": "Preview – full paper under review",
+    "published": null,
+    "updated": null,
+    "minutes": null
+  },
+  {
+    "id": "lab",
+    "title": "LAB — Learn, Apply, Beyond",
+    "subtitle": "Explicit teaching, application and transfer",
+    "category": "Explicit teaching",
+    "importance": 4,
+    "sourceDate": "2026-10-14",
+    "version": null,
+    "type": "Original framework",
+    "keywords": [
+      "instruction",
+      "transfer",
+      "curriculum"
+    ],
+    "summary": "Learn establishes foundational understanding; Apply provides opportunities to use knowledge; Beyond connects understanding to wider contexts. This is a planning and communication framework, not a newly validated intervention.",
+    "url": null,
+    "related": [
+      "objective",
+      "seeing",
+      "pedagogy"
+    ],
+    "order": 4,
+    "status": "Preview – full paper under review",
+    "published": null,
+    "updated": null,
+    "minutes": null
+  },
+  {
+    "id": "objective",
+    "title": "Beyond the Learning Objective",
+    "subtitle": "From declaring intentions to demonstrating learning",
+    "category": "Explicit teaching",
+    "importance": 4,
+    "sourceDate": "2026-10-14",
+    "version": null,
+    "type": "Professional discussion",
+    "keywords": [
+      "success criteria",
+      "formative assessment",
+      "learning intentions"
+    ],
+    "summary": "Displaying an objective does not establish that students understand it. Clarify intended learning, teach prerequisite knowledge and disciplinary language, and adapt instruction using evidence of progress.",
+    "url": null,
+    "related": [
+      "subskills",
+      "lab",
+      "marks"
+    ],
+    "order": 5,
+    "status": "Preview – full paper under review",
+    "published": null,
+    "updated": null,
+    "minutes": null
+  },
+  {
+    "id": "marks",
+    "title": "From Marks to Action",
+    "subtitle": "Technology-supported formative assessment",
+    "category": "Assessment",
+    "importance": 4,
+    "sourceDate": "2026-10-15",
+    "version": null,
+    "type": "Original framework",
+    "keywords": [
+      "QCI",
+      "MCI",
+      "retrieval",
+      "feedback"
+    ],
+    "summary": "Question-level evidence should guide teaching decisions. The proposed cycle identifies possible gaps, diagnoses them, provides targeted repair, rechecks immediately and verifies learning after a delay.",
+    "url": null,
+    "related": [
+      "mc",
+      "objective",
+      "ai"
+    ],
+    "order": 6,
+    "status": "Preview – full paper under review",
+    "published": null,
+    "updated": null,
+    "minutes": null
+  },
+  {
+    "id": "seeing",
+    "title": "Does Seeing Mean Learning?",
+    "subtitle": "Consciousness, attention and the hidden processes of learning",
+    "category": "Cognition",
+    "importance": 4,
+    "sourceDate": "2026-10-25",
+    "version": null,
+    "type": "Research synthesis",
+    "keywords": [
+      "attention",
+      "working memory",
+      "neuroscience"
+    ],
+    "summary": "Presenting information does not establish learning. Attention, active processing, feedback and delayed retrieval matter. The neuroscience preprint discussed did not investigate classroom learning; its educational implications remain theoretical.",
+    "url": null,
+    "related": [
+      "lab",
+      "pedagogy",
+      "marks"
+    ],
+    "order": 7,
+    "status": "Preview – full paper under review",
+    "published": null,
+    "updated": null,
+    "minutes": null
+  },
+  {
+    "id": "mc",
+    "title": "Beyond the Correct Answer",
+    "subtitle": "Higher-order multiple-choice questioning",
+    "category": "Assessment",
+    "importance": 4,
+    "sourceDate": "2026-10-14",
+    "version": null,
+    "type": "Original framework",
+    "keywords": [
+      "multiple choice",
+      "reasoning",
+      "evidence"
+    ],
+    "summary": "Selected multiple-choice questions become prompts for richer reasoning through Select, Justify, Challenge and Transfer. The overarching question is: How do you know?",
+    "url": null,
+    "related": [
+      "marks",
+      "subskills"
+    ],
+    "order": 8,
+    "status": "Preview – full paper under review",
+    "published": null,
+    "updated": null,
+    "minutes": null
+  },
+  {
+    "id": "cornell",
+    "title": "Cornell Notes for Information Extraction",
+    "subtitle": "A scaffold for selecting, explaining and retrieving knowledge",
+    "category": "Study skills",
+    "importance": 3,
+    "sourceDate": "2026-10-14",
+    "version": null,
+    "type": "Professional discussion",
+    "keywords": [
+      "notes",
+      "retrieval",
+      "literacy"
+    ],
+    "summary": "Teach the thinking actions rather than template completion: Extract, Question, Explain, Verify and Retrieve. A proposed short cross-subject trial would examine information extraction and independent explanation.",
+    "url": null,
+    "related": [
+      "marks",
+      "subskills"
+    ],
+    "order": 9,
+    "status": "Preview – full paper under review",
+    "published": null,
+    "updated": null,
+    "minutes": null
+  },
+  {
+    "id": "terminology",
+    "title": "Building Understanding, Language, Learning, Sensitivity, Harmony, Inclusion and Transformation",
+    "subtitle": "A satirical discussion of educational terminology",
+    "category": "Philosophy",
+    "importance": 2,
+    "sourceDate": null,
+    "version": null,
+    "type": "Satire",
+    "keywords": [
+      "language",
+      "education",
+      "satire"
+    ],
+    "summary": "A satirical paper on the evolution of emotionally sustainable educational terminology.",
+    "url": "educational-terminology.html",
+    "related": [
+      "pedagogy"
+    ],
+    "order": 10,
+    "status": "Published article",
+    "published": null,
+    "updated": null,
+    "minutes": null
+  }
+]
