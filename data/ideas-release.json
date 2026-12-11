@@ -1,0 +1,11 @@
+{
+  "version": "1.13",
+  "released": "2026-12-12",
+  "changes": [
+    "Introduced consistent collection version numbering.",
+    "Added the latest five discussion papers below the collection introduction.",
+    "Added a shared SIAH favicon to every HTML page."
+  ],
+  "versionPolicy": "Increment the minor integer (1.13 → 1.14 → 1.15) for each batch of new ideas or collection release. Keep individual paper versions separate.",
+  "recentPolicy": "Use added dates for future additions; for imported records without a recorded addition date, use source date. Exclude presentations, teaching resources, manuscript concepts and collection landing pages from the recent papers panel."
+}
