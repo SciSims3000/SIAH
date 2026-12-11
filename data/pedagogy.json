@@ -23,7 +23,12 @@
     "status": "Published article",
     "published": null,
     "updated": null,
-    "minutes": null
+    "minutes": null,
+    "collections": [
+      "pedagogy",
+      "technology",
+      "audaxicity"
+    ]
   },
   {
     "id": "pedagogy",
@@ -50,7 +55,10 @@
     "status": "Preview – full paper under review",
     "published": null,
     "updated": null,
-    "minutes": null
+    "minutes": null,
+    "collections": [
+      "pedagogy"
+    ]
   },
   {
     "id": "subskills",
@@ -77,7 +85,10 @@
     "status": "Preview – full paper under review",
     "published": null,
     "updated": null,
-    "minutes": null
+    "minutes": null,
+    "collections": [
+      "pedagogy"
+    ]
   },
   {
     "id": "accommodation",
@@ -104,7 +115,10 @@
     "status": "Preview – full paper under review",
     "published": null,
     "updated": null,
-    "minutes": null
+    "minutes": null,
+    "collections": [
+      "pedagogy"
+    ]
   },
   {
     "id": "lab",
@@ -131,7 +145,10 @@
     "status": "Preview – full paper under review",
     "published": null,
     "updated": null,
-    "minutes": null
+    "minutes": null,
+    "collections": [
+      "pedagogy"
+    ]
   },
   {
     "id": "objective",
@@ -158,7 +175,10 @@
     "status": "Preview – full paper under review",
     "published": null,
     "updated": null,
-    "minutes": null
+    "minutes": null,
+    "collections": [
+      "pedagogy"
+    ]
   },
   {
     "id": "marks",
@@ -186,7 +206,11 @@
     "status": "Preview – full paper under review",
     "published": null,
     "updated": null,
-    "minutes": null
+    "minutes": null,
+    "collections": [
+      "pedagogy",
+      "technology"
+    ]
   },
   {
     "id": "seeing",
@@ -213,7 +237,11 @@
     "status": "Preview – full paper under review",
     "published": null,
     "updated": null,
-    "minutes": null
+    "minutes": null,
+    "collections": [
+      "pedagogy",
+      "big-ideas"
+    ]
   },
   {
     "id": "mc",
@@ -239,7 +267,10 @@
     "status": "Preview – full paper under review",
     "published": null,
     "updated": null,
-    "minutes": null
+    "minutes": null,
+    "collections": [
+      "pedagogy"
+    ]
   },
   {
     "id": "cornell",
@@ -265,7 +296,10 @@
     "status": "Preview – full paper under review",
     "published": null,
     "updated": null,
-    "minutes": null
+    "minutes": null,
+    "collections": [
+      "pedagogy"
+    ]
   },
   {
     "id": "terminology",
@@ -290,6 +324,893 @@
     "status": "Published article",
     "published": null,
     "updated": null,
-    "minutes": null
+    "minutes": null,
+    "collections": [
+      "pedagogy",
+      "audaxicity"
+    ]
+  },
+  {
+    "id": "fork",
+    "title": "Disruption: The Technological Fork",
+    "subtitle": "Technology, human capability and societal choices",
+    "category": "Technology and society",
+    "importance": 5,
+    "sourceDate": "2026-11",
+    "version": null,
+    "type": "Working manuscript",
+    "keywords": [
+      "Technology and society",
+      "technology",
+      "big-ideas"
+    ],
+    "summary": "An exploration of technological disruption and the choices people and institutions face. Manuscript discussed previously; the latest source version has not been located in this audit.",
+    "url": null,
+    "related": [
+      "ai",
+      "foundational",
+      "preserve"
+    ],
+    "order": 12,
+    "status": "Discussion preview – source review outstanding",
+    "published": null,
+    "updated": null,
+    "minutes": null,
+    "collections": [
+      "technology",
+      "big-ideas"
+    ]
+  },
+  {
+    "id": "foundational",
+    "title": "The Foundational Capability Principle",
+    "subtitle": "What human capacities should survive technological change?",
+    "category": "Technology and society",
+    "importance": 5,
+    "sourceDate": "2026-11",
+    "version": null,
+    "type": "Manuscript concept",
+    "keywords": [
+      "Technology and society",
+      "technology",
+      "big-ideas"
+    ],
+    "summary": "A proposed question for evaluating technological change: which human capabilities should be retained even when tools can perform the task? Part of the Technological Fork discussion, not a verified standalone paper.",
+    "url": null,
+    "related": [
+      "fork",
+      "augmentation",
+      "validation"
+    ],
+    "order": 13,
+    "status": "Discussion preview – source review outstanding",
+    "published": null,
+    "updated": null,
+    "minutes": null,
+    "collections": [
+      "technology",
+      "big-ideas"
+    ]
+  },
+  {
+    "id": "preserve",
+    "title": "Preserve–Adapt–Shape",
+    "subtitle": "A framework for responding to change",
+    "category": "Technology and society",
+    "importance": 5,
+    "sourceDate": "2026-11",
+    "version": null,
+    "type": "Manuscript concept",
+    "keywords": [
+      "Technology and society",
+      "technology"
+    ],
+    "summary": "A previously discussed approach to deciding what to preserve, what to adapt and what to actively shape. The full manuscript requires source review.",
+    "url": null,
+    "related": [
+      "fork",
+      "foundational",
+      "future"
+    ],
+    "order": 14,
+    "status": "Discussion preview – source review outstanding",
+    "published": null,
+    "updated": null,
+    "minutes": null,
+    "collections": [
+      "technology"
+    ]
+  },
+  {
+    "id": "future",
+    "title": "Education 2037",
+    "subtitle": "Possible pathways for the next decade",
+    "category": "Educational futures",
+    "importance": 5,
+    "sourceDate": "2026-12",
+    "version": null,
+    "type": "Discussion draft",
+    "keywords": [
+      "Educational futures",
+      "technology",
+      "pedagogy"
+    ],
+    "summary": "A previously discussed exploration of possible educational futures involving AI, curriculum, assessment, equity and teacher roles. Standalone source not yet located.",
+    "url": null,
+    "related": [
+      "fork",
+      "ai",
+      "postai"
+    ],
+    "order": 15,
+    "status": "Discussion preview – source review outstanding",
+    "published": null,
+    "updated": null,
+    "minutes": null,
+    "collections": [
+      "technology",
+      "pedagogy"
+    ]
+  },
+  {
+    "id": "validation",
+    "title": "The AI Learning–Validation Cycle",
+    "subtitle": "Open learning and independent validation",
+    "category": "AI and assessment",
+    "importance": 5,
+    "sourceDate": "2026-09",
+    "version": null,
+    "type": "Discussion draft",
+    "keywords": [
+      "AI and assessment",
+      "technology",
+      "pedagogy"
+    ],
+    "summary": "Students may use open resources and AI to learn, then independently demonstrate understanding through an appropriately controlled validation task.",
+    "url": null,
+    "related": [
+      "ai",
+      "augmentation",
+      "marks"
+    ],
+    "order": 16,
+    "status": "Discussion preview – source review outstanding",
+    "published": null,
+    "updated": null,
+    "minutes": null,
+    "collections": [
+      "technology",
+      "pedagogy"
+    ]
+  },
+  {
+    "id": "augmentation",
+    "title": "Structured Augmentation",
+    "subtitle": "AI as a cognitive partner",
+    "category": "AI and learning",
+    "importance": 5,
+    "sourceDate": "2026-09",
+    "version": null,
+    "type": "Discussion concept",
+    "keywords": [
+      "AI and learning",
+      "technology",
+      "pedagogy",
+      "audaxicity"
+    ],
+    "summary": "A proposed pathway for structuring AI assistance so that it supports rather than substitutes for student thinking. Developed in the AI Learning–Validation discussion.",
+    "url": null,
+    "related": [
+      "validation",
+      "foundational",
+      "ai"
+    ],
+    "order": 17,
+    "status": "Discussion preview – source review outstanding",
+    "published": null,
+    "updated": null,
+    "minutes": null,
+    "collections": [
+      "technology",
+      "pedagogy",
+      "audaxicity"
+    ]
+  },
+  {
+    "id": "postai",
+    "title": "Science Education in a Post-AI World",
+    "subtitle": "A June 2026 discussion resource",
+    "category": "Educational futures",
+    "importance": 5,
+    "sourceDate": "2026-06-16",
+    "version": null,
+    "type": "Located document",
+    "keywords": [
+      "Educational futures",
+      "technology",
+      "pedagogy"
+    ],
+    "summary": "A located teacher-facing document on science education in a post-AI world. Full text and publication readiness remain to be reviewed.",
+    "url": null,
+    "related": [
+      "future",
+      "ai"
+    ],
+    "order": 18,
+    "status": "Resource preview – full text under review",
+    "published": null,
+    "updated": null,
+    "minutes": null,
+    "collections": [
+      "technology",
+      "pedagogy"
+    ]
+  },
+  {
+    "id": "worksheets",
+    "title": "From Worksheets to Educational Software",
+    "subtitle": "A year of working with AI",
+    "category": "Practitioner innovation",
+    "importance": 5,
+    "sourceDate": "2026-07-30",
+    "version": null,
+    "type": "Located document",
+    "keywords": [
+      "Practitioner innovation",
+      "technology"
+    ],
+    "summary": "A located reflective resource about the transition from worksheets to educational software through AI-assisted development.",
+    "url": null,
+    "related": [
+      "postai",
+      "marks",
+      "ephemeral"
+    ],
+    "order": 19,
+    "status": "Resource preview – full text under review",
+    "published": null,
+    "updated": null,
+    "minutes": null,
+    "collections": [
+      "technology"
+    ]
+  },
+  {
+    "id": "oecd",
+    "title": "OECD Digital Education Outlook 2026 — a literature review?",
+    "subtitle": "A review resource",
+    "category": "Educational futures",
+    "importance": 4,
+    "sourceDate": "2026-03-24",
+    "version": null,
+    "type": "Located document",
+    "keywords": [
+      "Educational futures",
+      "technology",
+      "pedagogy"
+    ],
+    "summary": "A located literature-review resource on the OECD Digital Education Outlook. Authorship, citations and full text await review.",
+    "url": null,
+    "related": [
+      "future",
+      "postai"
+    ],
+    "order": 20,
+    "status": "Resource preview – full text under review",
+    "published": null,
+    "updated": null,
+    "minutes": null,
+    "collections": [
+      "technology",
+      "pedagogy"
+    ]
+  },
+  {
+    "id": "aiworld",
+    "title": "Assessment in the World of AI",
+    "subtitle": "A working assessment resource",
+    "category": "AI and assessment",
+    "importance": 4,
+    "sourceDate": "2026-08-31",
+    "version": null,
+    "type": "Located document",
+    "keywords": [
+      "AI and assessment",
+      "technology",
+      "pedagogy"
+    ],
+    "summary": "A located working document concerning AI and assessment, including a previously discussed Year 7 forces example.",
+    "url": null,
+    "related": [
+      "ai",
+      "validation"
+    ],
+    "order": 21,
+    "status": "Resource preview – full text under review",
+    "published": null,
+    "updated": null,
+    "minutes": null,
+    "collections": [
+      "technology",
+      "pedagogy"
+    ]
+  },
+  {
+    "id": "consciousness",
+    "title": "Consciousness and AI",
+    "subtitle": "Artificial and biological intelligence",
+    "category": "Mind and consciousness",
+    "importance": 4,
+    "sourceDate": "2026-12-09",
+    "version": null,
+    "type": "Located presentation",
+    "keywords": [
+      "Mind and consciousness",
+      "technology",
+      "big-ideas"
+    ],
+    "summary": "A located presentation concerning consciousness and AI, associated with the Big Ideas work.",
+    "url": null,
+    "related": [
+      "chinese",
+      "fork",
+      "seeing"
+    ],
+    "order": 22,
+    "status": "Resource preview – full text under review",
+    "published": null,
+    "updated": null,
+    "minutes": null,
+    "collections": [
+      "technology",
+      "big-ideas"
+    ]
+  },
+  {
+    "id": "chinese",
+    "title": "The Chinese Room in the Age of AI Agents",
+    "subtitle": "Understanding versus symbol manipulation",
+    "category": "Mind and consciousness",
+    "importance": 4,
+    "sourceDate": "2026-12",
+    "version": null,
+    "type": "Discussion concept",
+    "keywords": [
+      "Mind and consciousness",
+      "technology",
+      "big-ideas"
+    ],
+    "summary": "A philosophical discussion revisiting the Chinese Room in light of AI agents communicating with one another. Not yet verified as a standalone paper.",
+    "url": null,
+    "related": [
+      "consciousness",
+      "foundational"
+    ],
+    "order": 23,
+    "status": "Discussion preview – source review outstanding",
+    "published": null,
+    "updated": null,
+    "minutes": null,
+    "collections": [
+      "technology",
+      "big-ideas"
+    ]
+  },
+  {
+    "id": "saveenslave",
+    "title": "AI — Will It Save or Enslave Us?",
+    "subtitle": "An early exploration of AI and society",
+    "category": "Technology and society",
+    "importance": 4,
+    "sourceDate": "2023-09-28",
+    "version": null,
+    "type": "Located presentation",
+    "keywords": [
+      "Technology and society",
+      "technology",
+      "big-ideas"
+    ],
+    "summary": "A located 2023 presentation exploring AI through the question of whether it will save or enslave humanity.",
+    "url": null,
+    "related": [
+      "fork",
+      "consciousness"
+    ],
+    "order": 24,
+    "status": "Resource preview – full text under review",
+    "published": null,
+    "updated": null,
+    "minutes": null,
+    "collections": [
+      "technology",
+      "big-ideas"
+    ]
+  },
+  {
+    "id": "aifuture",
+    "title": "AI and the Future of Education",
+    "subtitle": "Early perspectives on generative AI",
+    "category": "Educational futures",
+    "importance": 4,
+    "sourceDate": "2023-03-25",
+    "version": null,
+    "type": "Located presentation",
+    "keywords": [
+      "Educational futures",
+      "technology"
+    ],
+    "summary": "A located early presentation about AI and educational futures, useful for retrospective comparison.",
+    "url": null,
+    "related": [
+      "future",
+      "postai"
+    ],
+    "order": 25,
+    "status": "Resource preview – full text under review",
+    "published": null,
+    "updated": null,
+    "minutes": null,
+    "collections": [
+      "technology"
+    ]
+  },
+  {
+    "id": "network",
+    "title": "AI and the Future of Education — Science Network Meeting",
+    "subtitle": "Science education perspectives",
+    "category": "Educational futures",
+    "importance": 4,
+    "sourceDate": "2023-06-21",
+    "version": null,
+    "type": "Located presentation",
+    "keywords": [
+      "Educational futures",
+      "technology"
+    ],
+    "summary": "A located science network presentation on AI and the future of education.",
+    "url": null,
+    "related": [
+      "aifuture",
+      "postai"
+    ],
+    "order": 26,
+    "status": "Resource preview – full text under review",
+    "published": null,
+    "updated": null,
+    "minutes": null,
+    "collections": [
+      "technology"
+    ]
+  },
+  {
+    "id": "lazsta",
+    "title": "LAZSTA — AI in Education",
+    "subtitle": "Professional learning presentation",
+    "category": "Educational futures",
+    "importance": 4,
+    "sourceDate": "2026-02-23",
+    "version": null,
+    "type": "Located presentation",
+    "keywords": [
+      "Educational futures",
+      "technology"
+    ],
+    "summary": "A located professional learning presentation on AI in education.",
+    "url": null,
+    "related": [
+      "network",
+      "postai"
+    ],
+    "order": 27,
+    "status": "Resource preview – full text under review",
+    "published": null,
+    "updated": null,
+    "minutes": null,
+    "collections": [
+      "technology"
+    ]
+  },
+  {
+    "id": "formative2021",
+    "title": "Technology and Formative Assessment",
+    "subtitle": "The 2021 guide",
+    "category": "Digital assessment",
+    "importance": 4,
+    "sourceDate": "2021",
+    "version": null,
+    "type": "Located guide",
+    "keywords": [
+      "Digital assessment",
+      "technology"
+    ],
+    "summary": "An earlier guide to technology-supported formative assessment, marking and feedback; a historical foundation for From Marks to Action.",
+    "url": null,
+    "related": [
+      "marks",
+      "autocrat"
+    ],
+    "order": 28,
+    "status": "Resource preview – full text under review",
+    "published": null,
+    "updated": null,
+    "minutes": null,
+    "collections": [
+      "technology"
+    ]
+  },
+  {
+    "id": "autocrat",
+    "title": "Using Autocrat — Technology and Formative Assessment",
+    "subtitle": "Professional learning resource",
+    "category": "Digital assessment",
+    "importance": 4,
+    "sourceDate": "2025-09-14",
+    "version": null,
+    "type": "Located guide",
+    "keywords": [
+      "Digital assessment",
+      "technology"
+    ],
+    "summary": "A located conference resource on using Autocrat for technology-supported formative assessment.",
+    "url": null,
+    "related": [
+      "formative2021",
+      "marks"
+    ],
+    "order": 29,
+    "status": "Resource preview – full text under review",
+    "published": null,
+    "updated": null,
+    "minutes": null,
+    "collections": [
+      "technology"
+    ]
+  },
+  {
+    "id": "schoolassessment",
+    "title": "AI in School Assessment",
+    "subtitle": "Professional learning presentation",
+    "category": "AI and assessment",
+    "importance": 4,
+    "sourceDate": "2024-09-01",
+    "version": null,
+    "type": "Located presentation",
+    "keywords": [
+      "AI and assessment",
+      "technology"
+    ],
+    "summary": "A located presentation on AI in school assessment.",
+    "url": null,
+    "related": [
+      "ai",
+      "validation"
+    ],
+    "order": 30,
+    "status": "Resource preview – full text under review",
+    "published": null,
+    "updated": null,
+    "minutes": null,
+    "collections": [
+      "technology"
+    ]
+  },
+  {
+    "id": "studyassistant",
+    "title": "Using AI as a Virtual Study Assistant",
+    "subtitle": "Student learning resource",
+    "category": "AI and learning",
+    "importance": 4,
+    "sourceDate": "2024-10-13",
+    "version": null,
+    "type": "Located teaching resource",
+    "keywords": [
+      "AI and learning",
+      "technology"
+    ],
+    "summary": "A located resource on using AI as a virtual study assistant.",
+    "url": null,
+    "related": [
+      "augmentation",
+      "researchscaffold"
+    ],
+    "order": 31,
+    "status": "Resource preview – full text under review",
+    "published": null,
+    "updated": null,
+    "minutes": null,
+    "collections": [
+      "technology"
+    ]
+  },
+  {
+    "id": "researchscaffold",
+    "title": "Student Research Scaffold: Using and Evaluating AI",
+    "subtitle": "Critical evaluation of AI output",
+    "category": "AI and learning",
+    "importance": 4,
+    "sourceDate": "2026-10-20",
+    "version": null,
+    "type": "Located teaching resource",
+    "keywords": [
+      "AI and learning",
+      "technology"
+    ],
+    "summary": "A located scaffold for student research involving the use and evaluation of AI.",
+    "url": null,
+    "related": [
+      "studyassistant",
+      "augmentation"
+    ],
+    "order": 32,
+    "status": "Resource preview – full text under review",
+    "published": null,
+    "updated": null,
+    "minutes": null,
+    "collections": [
+      "technology"
+    ]
+  },
+  {
+    "id": "cyber",
+    "title": "CyberSafe: Engineering a Safer Digital World",
+    "subtitle": "Digital safety education",
+    "category": "Digital citizenship",
+    "importance": 4,
+    "sourceDate": "2026-12-07",
+    "version": null,
+    "type": "Located teaching resource",
+    "keywords": [
+      "Digital citizenship",
+      "technology"
+    ],
+    "summary": "A draft print resource for digital safety education; internal school material is not republished.",
+    "url": null,
+    "related": [
+      "genai",
+      "literacy"
+    ],
+    "order": 33,
+    "status": "Resource preview – full text under review",
+    "published": null,
+    "updated": null,
+    "minutes": null,
+    "collections": [
+      "technology"
+    ]
+  },
+  {
+    "id": "genai",
+    "title": "Stage 4 Introduction to Generative AI",
+    "subtitle": "Introductory learning sequence",
+    "category": "Digital citizenship",
+    "importance": 4,
+    "sourceDate": "2026-10-20",
+    "version": null,
+    "type": "Located teaching resource",
+    "keywords": [
+      "Digital citizenship",
+      "technology"
+    ],
+    "summary": "A located introductory lesson plan and associated offline resource for Stage 4 generative AI learning.",
+    "url": null,
+    "related": [
+      "cyber",
+      "researchscaffold"
+    ],
+    "order": 34,
+    "status": "Resource preview – full text under review",
+    "published": null,
+    "updated": null,
+    "minutes": null,
+    "collections": [
+      "technology"
+    ]
+  },
+  {
+    "id": "literacy",
+    "title": "Digital Literacy Scope and Sequence",
+    "subtitle": "Digital capability development",
+    "category": "Digital citizenship",
+    "importance": 3,
+    "sourceDate": "2025-05-28",
+    "version": null,
+    "type": "Located curriculum resource",
+    "keywords": [
+      "Digital citizenship",
+      "technology"
+    ],
+    "summary": "A located digital literacy scope and sequence.",
+    "url": null,
+    "related": [
+      "cyber",
+      "mobile"
+    ],
+    "order": 35,
+    "status": "Resource preview – full text under review",
+    "published": null,
+    "updated": null,
+    "minutes": null,
+    "collections": [
+      "technology"
+    ]
+  },
+  {
+    "id": "mobile",
+    "title": "Matchett Mobile Device Review",
+    "subtitle": "Historical technology adoption",
+    "category": "Digital citizenship",
+    "importance": 3,
+    "sourceDate": "2018-10-12",
+    "version": null,
+    "type": "Located historical resource",
+    "keywords": [
+      "Digital citizenship",
+      "technology"
+    ],
+    "summary": "A located mobile device review from 2018, relevant to the historical comparison of technology adoption.",
+    "url": null,
+    "related": [
+      "literacy",
+      "fork"
+    ],
+    "order": 36,
+    "status": "Resource preview – full text under review",
+    "published": null,
+    "updated": null,
+    "minutes": null,
+    "collections": [
+      "technology"
+    ]
+  },
+  {
+    "id": "ephemeral",
+    "title": "Ephemeral Teaching",
+    "subtitle": "Recovering educational value from older technologies",
+    "category": "Practitioner innovation",
+    "importance": 4,
+    "sourceDate": "2026-09-05",
+    "version": null,
+    "type": "Located guide",
+    "keywords": [
+      "Practitioner innovation",
+      "technology",
+      "pedagogy",
+      "audaxicity"
+    ],
+    "summary": "A located teacher guide and master index for the Ephemeral Teaching project.",
+    "url": null,
+    "related": [
+      "worksheets",
+      "fork"
+    ],
+    "order": 37,
+    "status": "Resource preview – full text under review",
+    "published": null,
+    "updated": null,
+    "minutes": null,
+    "collections": [
+      "technology",
+      "pedagogy",
+      "audaxicity"
+    ]
+  },
+  {
+    "id": "bigreader",
+    "title": "Beyond the Obvious",
+    "subtitle": "Big Ideas complete reader",
+    "category": "Philosophy",
+    "importance": 4,
+    "sourceDate": "2026-12-09",
+    "version": null,
+    "type": "Located reader",
+    "keywords": [
+      "Philosophy",
+      "big-ideas"
+    ],
+    "summary": "A located reader associated with philosophical questions and thought experiments. Full text awaits publication review.",
+    "url": null,
+    "related": [
+      "consciousness",
+      "human"
+    ],
+    "order": 38,
+    "status": "Resource preview – full text under review",
+    "published": null,
+    "updated": null,
+    "minutes": null,
+    "collections": [
+      "big-ideas"
+    ]
+  },
+  {
+    "id": "human",
+    "title": "The Science of Being Human",
+    "subtitle": "Data Science 2 × Big Ideas",
+    "category": "Philosophy",
+    "importance": 4,
+    "sourceDate": "2026-12-09",
+    "version": null,
+    "type": "Located teacher resource",
+    "keywords": [
+      "Philosophy",
+      "big-ideas",
+      "pedagogy"
+    ],
+    "summary": "A located teacher resource connecting philosophical ideas with data science investigations.",
+    "url": null,
+    "related": [
+      "bigreader",
+      "consciousness"
+    ],
+    "order": 39,
+    "status": "Resource preview – full text under review",
+    "published": null,
+    "updated": null,
+    "minutes": null,
+    "collections": [
+      "big-ideas",
+      "pedagogy"
+    ]
+  },
+  {
+    "id": "river",
+    "title": "The River and the Boat",
+    "subtitle": "Attribution, perspective and emotional responses",
+    "category": "Philosophy",
+    "importance": 3,
+    "sourceDate": "2026-12",
+    "version": null,
+    "type": "Discussion resource",
+    "keywords": [
+      "Philosophy",
+      "big-ideas",
+      "audaxicity"
+    ],
+    "summary": "A previously discussed resource based on the empty boat mindset; the exact source document has not been located in this audit.",
+    "url": null,
+    "related": [
+      "bigreader",
+      "human"
+    ],
+    "order": 40,
+    "status": "Discussion preview – source review outstanding",
+    "published": null,
+    "updated": null,
+    "minutes": null,
+    "collections": [
+      "big-ideas",
+      "audaxicity"
+    ]
+  },
+  {
+    "id": "audax",
+    "title": "Audaxicity",
+    "subtitle": "Intellectual courage and thoughtful experimentation",
+    "category": "Educational philosophy",
+    "importance": 5,
+    "sourceDate": null,
+    "version": null,
+    "type": "Published collection",
+    "keywords": [
+      "Educational philosophy",
+      "audaxicity",
+      "pedagogy"
+    ],
+    "summary": "The existing public Audaxical Ideas collection explores bold educational possibilities worth testing, evaluating and improving.",
+    "url": "audaxicity.html",
+    "related": [
+      "pedagogy",
+      "augmentation",
+      "ephemeral"
+    ],
+    "order": 41,
+    "status": "Published collection",
+    "published": null,
+    "updated": null,
+    "minutes": null,
+    "collections": [
+      "audaxicity",
+      "pedagogy"
+    ]
   }
 ]
