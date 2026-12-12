@@ -1,14 +1,21 @@
 {
-  "version": "1.17",
+  "version": "1.18",
   "released": "2026-12-12",
   "changes": [
-    "Published Billosophy and its lexicon as a foundational work across all four collections.",
-    "Added standalone, directly shareable preview pages for every remaining unpublished resource.",
-    "Linked Billosophy to related papers and preserved the distinction between previews and full text."
+    "Added text-free 16:9 thematic SVG illustrations to all 53 resource cards immediately above the action buttons.",
+    "Added the original Google Docs link to Billosophy without changing document permissions."
   ],
   "versionPolicy": "Increment the minor integer (1.13 → 1.14 → 1.15) for each batch of new ideas or collection release. Keep individual paper versions separate.",
   "recentPolicy": "All dated resource types; added date preferred, source date for imported archive.",
   "history": [
+    {
+      "version": "1.18",
+      "released": "2026-12-12",
+      "changes": [
+        "Added text-free 16:9 thematic SVG illustrations to all 53 resource cards immediately above the action buttons.",
+        "Added the original Google Docs link to Billosophy without changing document permissions."
+      ]
+    },
     {
       "version": "1.17",
       "released": "2026-12-12",

@@ -33,7 +33,9 @@
       "Teachers"
     ],
     "kind": "Paper",
-    "detailUrl": "assessment-in-the-age-of-ai.html"
+    "detailUrl": "assessment-in-the-age-of-ai.html",
+    "image": "images/ideas/ai.svg",
+    "imageAlt": "Conceptual illustration for Assessment in the Age of AI"
   },
   {
     "id": "pedagogy",
@@ -71,7 +73,9 @@
       "Teachers"
     ],
     "kind": "Paper",
-    "detailUrl": "idea-pedagogy.html"
+    "detailUrl": "idea-pedagogy.html",
+    "image": "images/ideas/pedagogy.svg",
+    "imageAlt": "Conceptual illustration for The Pedagogy Project: An Emerging Framework for Learning"
   },
   {
     "id": "subskills",
@@ -106,7 +110,9 @@
       "Teachers"
     ],
     "kind": "Paper",
-    "detailUrl": "preview-subskills.html"
+    "detailUrl": "preview-subskills.html",
+    "image": "images/ideas/subskills.svg",
+    "imageAlt": "Conceptual illustration for Subskills: The Hidden Architecture of Learning"
   },
   {
     "id": "accommodation",
@@ -141,7 +147,9 @@
       "Teachers"
     ],
     "kind": "Paper",
-    "detailUrl": "preview-accommodation.html"
+    "detailUrl": "preview-accommodation.html",
+    "image": "images/ideas/accommodation.svg",
+    "imageAlt": "Conceptual illustration for Beyond Accommodation"
   },
   {
     "id": "lab",
@@ -178,7 +186,9 @@
       "Teachers"
     ],
     "kind": "Paper",
-    "detailUrl": "idea-lab.html"
+    "detailUrl": "idea-lab.html",
+    "image": "images/ideas/lab.svg",
+    "imageAlt": "Conceptual illustration for LAB — Learn, Apply, Beyond"
   },
   {
     "id": "objective",
@@ -215,7 +225,9 @@
       "Teachers"
     ],
     "kind": "Paper",
-    "detailUrl": "idea-objective.html"
+    "detailUrl": "idea-objective.html",
+    "image": "images/ideas/objective.svg",
+    "imageAlt": "Conceptual illustration for Beyond the Learning Objective"
   },
   {
     "id": "marks",
@@ -254,7 +266,9 @@
       "Teachers"
     ],
     "kind": "Paper",
-    "detailUrl": "idea-marks.html"
+    "detailUrl": "idea-marks.html",
+    "image": "images/ideas/marks.svg",
+    "imageAlt": "Conceptual illustration for From Marks to Action"
   },
   {
     "id": "seeing",
@@ -292,7 +306,9 @@
       "Teachers"
     ],
     "kind": "Paper",
-    "detailUrl": "idea-seeing.html"
+    "detailUrl": "idea-seeing.html",
+    "image": "images/ideas/seeing.svg",
+    "imageAlt": "Conceptual illustration for Does Seeing Mean Learning?"
   },
   {
     "id": "mc",
@@ -328,7 +344,9 @@
       "Teachers"
     ],
     "kind": "Paper",
-    "detailUrl": "idea-mc.html"
+    "detailUrl": "idea-mc.html",
+    "image": "images/ideas/mc.svg",
+    "imageAlt": "Conceptual illustration for Beyond the Correct Answer"
   },
   {
     "id": "cornell",
@@ -364,7 +382,9 @@
       "Teachers"
     ],
     "kind": "Paper",
-    "detailUrl": "idea-cornell.html"
+    "detailUrl": "idea-cornell.html",
+    "image": "images/ideas/cornell.svg",
+    "imageAlt": "Conceptual illustration for Cornell Notes for Information Extraction"
   },
   {
     "id": "terminology",
@@ -400,7 +420,9 @@
       "Teachers"
     ],
     "kind": "Paper",
-    "detailUrl": "educational-terminology.html"
+    "detailUrl": "educational-terminology.html",
+    "image": "images/ideas/terminology.svg",
+    "imageAlt": "Conceptual illustration for Building Understanding, Language, Learning, Sensitivity, Harmony, Inclusion and Transformation"
   },
   {
     "id": "fork",
@@ -438,7 +460,9 @@
       "Teachers"
     ],
     "kind": "Working idea",
-    "detailUrl": "preview-fork.html"
+    "detailUrl": "preview-fork.html",
+    "image": "images/ideas/fork.svg",
+    "imageAlt": "Conceptual illustration for Disruption: The Technological Fork"
   },
   {
     "id": "foundational",
@@ -475,7 +499,9 @@
       "Teachers"
     ],
     "kind": "Working idea",
-    "detailUrl": "preview-foundational.html"
+    "detailUrl": "preview-foundational.html",
+    "image": "images/ideas/foundational.svg",
+    "imageAlt": "Conceptual illustration for The Foundational Capability Principle"
   },
   {
     "id": "preserve",
@@ -510,7 +536,9 @@
       "Teachers"
     ],
     "kind": "Working idea",
-    "detailUrl": "preview-preserve.html"
+    "detailUrl": "preview-preserve.html",
+    "image": "images/ideas/preserve.svg",
+    "imageAlt": "Conceptual illustration for Preserve–Adapt–Shape"
   },
   {
     "id": "future",
@@ -546,7 +574,9 @@
       "Teachers"
     ],
     "kind": "Working idea",
-    "detailUrl": "preview-future.html"
+    "detailUrl": "preview-future.html",
+    "image": "images/ideas/future.svg",
+    "imageAlt": "Conceptual illustration for Education 2037"
   },
   {
     "id": "validation",
@@ -582,7 +612,9 @@
       "Teachers"
     ],
     "kind": "Working idea",
-    "detailUrl": "preview-validation.html"
+    "detailUrl": "preview-validation.html",
+    "image": "images/ideas/validation.svg",
+    "imageAlt": "Conceptual illustration for The AI Learning–Validation Cycle"
   },
   {
     "id": "augmentation",
@@ -621,7 +653,9 @@
       "Teachers"
     ],
     "kind": "Working idea",
-    "detailUrl": "preview-augmentation.html"
+    "detailUrl": "preview-augmentation.html",
+    "image": "images/ideas/augmentation.svg",
+    "imageAlt": "Conceptual illustration for Structured Augmentation"
   },
   {
     "id": "postai",
@@ -661,7 +695,9 @@
       "Teachers"
     ],
     "kind": "Paper",
-    "detailUrl": "idea-postai.html"
+    "detailUrl": "idea-postai.html",
+    "image": "images/ideas/postai.svg",
+    "imageAlt": "Conceptual illustration for Science Education in a Post-AI World"
   },
   {
     "id": "worksheets",
@@ -698,7 +734,9 @@
       "Teachers"
     ],
     "kind": "Paper",
-    "detailUrl": "idea-worksheets.html"
+    "detailUrl": "idea-worksheets.html",
+    "image": "images/ideas/worksheets.svg",
+    "imageAlt": "Conceptual illustration for From Worksheets to Educational Software"
   },
   {
     "id": "oecd",
@@ -733,7 +771,9 @@
       "Teachers"
     ],
     "kind": "Paper",
-    "detailUrl": "preview-oecd.html"
+    "detailUrl": "preview-oecd.html",
+    "image": "images/ideas/oecd.svg",
+    "imageAlt": "Conceptual illustration for OECD Digital Education Outlook 2026 — a literature review?"
   },
   {
     "id": "aiworld",
@@ -768,7 +808,9 @@
       "Teachers"
     ],
     "kind": "Paper",
-    "detailUrl": "preview-aiworld.html"
+    "detailUrl": "preview-aiworld.html",
+    "image": "images/ideas/aiworld.svg",
+    "imageAlt": "Conceptual illustration for Assessment in the World of AI"
   },
   {
     "id": "consciousness",
@@ -805,7 +847,9 @@
       "Teachers"
     ],
     "kind": "Presentation",
-    "detailUrl": "preview-consciousness.html"
+    "detailUrl": "preview-consciousness.html",
+    "image": "images/ideas/consciousness.svg",
+    "imageAlt": "Conceptual illustration for Consciousness and AI"
   },
   {
     "id": "chinese",
@@ -841,7 +885,9 @@
       "Teachers"
     ],
     "kind": "Working idea",
-    "detailUrl": "preview-chinese.html"
+    "detailUrl": "preview-chinese.html",
+    "image": "images/ideas/chinese.svg",
+    "imageAlt": "Conceptual illustration for The Chinese Room in the Age of AI Agents"
   },
   {
     "id": "saveenslave",
@@ -880,7 +926,9 @@
       "Teachers"
     ],
     "kind": "Presentation",
-    "detailUrl": "preview-saveenslave.html"
+    "detailUrl": "preview-saveenslave.html",
+    "image": "images/ideas/saveenslave.svg",
+    "imageAlt": "Conceptual illustration for AI — Will It Save or Enslave Us?"
   },
   {
     "id": "aifuture",
@@ -913,7 +961,9 @@
       "Teachers"
     ],
     "kind": "Presentation",
-    "detailUrl": "preview-aifuture.html"
+    "detailUrl": "preview-aifuture.html",
+    "image": "images/ideas/aifuture.svg",
+    "imageAlt": "Conceptual illustration for AI and the Future of Education"
   },
   {
     "id": "network",
@@ -949,7 +999,9 @@
       "Teachers"
     ],
     "kind": "Presentation",
-    "detailUrl": "preview-network.html"
+    "detailUrl": "preview-network.html",
+    "image": "images/ideas/network.svg",
+    "imageAlt": "Conceptual illustration for AI and the Future of Education — Science Network Meeting"
   },
   {
     "id": "lazsta",
@@ -985,7 +1037,9 @@
       "Teachers"
     ],
     "kind": "Presentation",
-    "detailUrl": "preview-lazsta.html"
+    "detailUrl": "preview-lazsta.html",
+    "image": "images/ideas/lazsta.svg",
+    "imageAlt": "Conceptual illustration for LAZSTA — AI in Education"
   },
   {
     "id": "formative2021",
@@ -1022,7 +1076,9 @@
       "Teachers"
     ],
     "kind": "Guide",
-    "detailUrl": "preview-formative2021.html"
+    "detailUrl": "preview-formative2021.html",
+    "image": "images/ideas/formative2021.svg",
+    "imageAlt": "Conceptual illustration for Technology and Formative Assessment"
   },
   {
     "id": "autocrat",
@@ -1058,7 +1114,9 @@
       "Teachers"
     ],
     "kind": "Guide",
-    "detailUrl": "preview-autocrat.html"
+    "detailUrl": "preview-autocrat.html",
+    "image": "images/ideas/autocrat.svg",
+    "imageAlt": "Conceptual illustration for Using Autocrat — Technology and Formative Assessment"
   },
   {
     "id": "schoolassessment",
@@ -1094,7 +1152,9 @@
       "Teachers"
     ],
     "kind": "Presentation",
-    "detailUrl": "preview-schoolassessment.html"
+    "detailUrl": "preview-schoolassessment.html",
+    "image": "images/ideas/schoolassessment.svg",
+    "imageAlt": "Conceptual illustration for AI in School Assessment"
   },
   {
     "id": "studyassistant",
@@ -1128,7 +1188,9 @@
       "Teachers"
     ],
     "kind": "Guide",
-    "detailUrl": "preview-studyassistant.html"
+    "detailUrl": "preview-studyassistant.html",
+    "image": "images/ideas/studyassistant.svg",
+    "imageAlt": "Conceptual illustration for Using AI as a Virtual Study Assistant"
   },
   {
     "id": "researchscaffold",
@@ -1162,7 +1224,9 @@
       "Teachers"
     ],
     "kind": "Guide",
-    "detailUrl": "preview-researchscaffold.html"
+    "detailUrl": "preview-researchscaffold.html",
+    "image": "images/ideas/researchscaffold.svg",
+    "imageAlt": "Conceptual illustration for Student Research Scaffold: Using and Evaluating AI"
   },
   {
     "id": "cyber",
@@ -1196,7 +1260,9 @@
       "Teachers"
     ],
     "kind": "Guide",
-    "detailUrl": "preview-cyber.html"
+    "detailUrl": "preview-cyber.html",
+    "image": "images/ideas/cyber.svg",
+    "imageAlt": "Conceptual illustration for CyberSafe: Engineering a Safer Digital World"
   },
   {
     "id": "genai",
@@ -1230,7 +1296,9 @@
       "Teachers"
     ],
     "kind": "Guide",
-    "detailUrl": "preview-genai.html"
+    "detailUrl": "preview-genai.html",
+    "image": "images/ideas/genai.svg",
+    "imageAlt": "Conceptual illustration for Stage 4 Introduction to Generative AI"
   },
   {
     "id": "literacy",
@@ -1263,7 +1331,9 @@
       "Teachers"
     ],
     "kind": "Guide",
-    "detailUrl": "preview-literacy.html"
+    "detailUrl": "preview-literacy.html",
+    "image": "images/ideas/literacy.svg",
+    "imageAlt": "Conceptual illustration for Digital Literacy Scope and Sequence"
   },
   {
     "id": "mobile",
@@ -1296,7 +1366,9 @@
       "Teachers"
     ],
     "kind": "Paper",
-    "detailUrl": "preview-mobile.html"
+    "detailUrl": "preview-mobile.html",
+    "image": "images/ideas/mobile.svg",
+    "imageAlt": "Conceptual illustration for Matchett Mobile Device Review"
   },
   {
     "id": "ephemeral",
@@ -1333,7 +1405,9 @@
       "Teachers"
     ],
     "kind": "Guide",
-    "detailUrl": "preview-ephemeral.html"
+    "detailUrl": "preview-ephemeral.html",
+    "image": "images/ideas/ephemeral.svg",
+    "imageAlt": "Conceptual illustration for Ephemeral Teaching"
   },
   {
     "id": "bigreader",
@@ -1367,7 +1441,9 @@
       "Teachers"
     ],
     "kind": "Paper",
-    "detailUrl": "preview-bigreader.html"
+    "detailUrl": "preview-bigreader.html",
+    "image": "images/ideas/bigreader.svg",
+    "imageAlt": "Conceptual illustration for Beyond the Obvious"
   },
   {
     "id": "human",
@@ -1403,7 +1479,9 @@
       "Teachers"
     ],
     "kind": "Guide",
-    "detailUrl": "preview-human.html"
+    "detailUrl": "preview-human.html",
+    "image": "images/ideas/human.svg",
+    "imageAlt": "Conceptual illustration for The Science of Being Human"
   },
   {
     "id": "river",
@@ -1440,7 +1518,9 @@
       "Teachers"
     ],
     "kind": "Paper",
-    "detailUrl": "preview-river.html"
+    "detailUrl": "preview-river.html",
+    "image": "images/ideas/river.svg",
+    "imageAlt": "Conceptual illustration for The River and the Boat"
   },
   {
     "id": "audax",
@@ -1478,7 +1558,9 @@
       "Teachers"
     ],
     "kind": "Collection",
-    "detailUrl": "audaxicity.html"
+    "detailUrl": "audaxicity.html",
+    "image": "images/ideas/audax.svg",
+    "imageAlt": "Conceptual illustration for Audaxicity"
   },
   {
     "id": "hsc-guide",
@@ -1516,7 +1598,9 @@
       "Teachers"
     ],
     "kind": "Guide",
-    "detailUrl": "idea-hsc-guide.html"
+    "detailUrl": "idea-hsc-guide.html",
+    "image": "images/ideas/hsc-guide.svg",
+    "imageAlt": "Conceptual illustration for General Advice for HSC Science Questions"
   },
   {
     "id": "science-skills",
@@ -1555,7 +1639,9 @@
       "Teachers"
     ],
     "kind": "Presentation",
-    "detailUrl": "preview-science-skills.html"
+    "detailUrl": "preview-science-skills.html",
+    "image": "images/ideas/science-skills.svg",
+    "imageAlt": "Conceptual illustration for Science Skills — Data & Writing"
   },
   {
     "id": "physics-refresher",
@@ -1592,7 +1678,9 @@
       "Teachers"
     ],
     "kind": "Presentation",
-    "detailUrl": "preview-physics-refresher.html"
+    "detailUrl": "preview-physics-refresher.html",
+    "image": "images/ideas/physics-refresher.svg",
+    "imageAlt": "Conceptual illustration for Physics Refresher — Everything You Needed to Know for the New Curriculum"
   },
   {
     "id": "ai-productivity",
@@ -1630,7 +1718,9 @@
       "Teachers"
     ],
     "kind": "Presentation",
-    "detailUrl": "preview-ai-productivity.html"
+    "detailUrl": "preview-ai-productivity.html",
+    "image": "images/ideas/ai-productivity.svg",
+    "imageAlt": "Conceptual illustration for Using AI to Make Your Life Easier"
   },
   {
     "id": "teach-good",
@@ -1673,7 +1763,9 @@
       "Teachers"
     ],
     "kind": "Presentation",
-    "detailUrl": "preview-teach-good.html"
+    "detailUrl": "preview-teach-good.html",
+    "image": "images/ideas/teach-good.svg",
+    "imageAlt": "Conceptual illustration for Cognitive Load Theory; Formative Assessment; and How to Appear Smart in a Data-Driven Classroom"
   },
   {
     "id": "data-science-pl",
@@ -1711,7 +1803,9 @@
       "Teachers"
     ],
     "kind": "Presentation",
-    "detailUrl": "preview-data-science-pl.html"
+    "detailUrl": "preview-data-science-pl.html",
+    "image": "images/ideas/data-science-pl.svg",
+    "imageAlt": "Conceptual illustration for Data Science — A Quick and Possibly Incoherent Journey"
   },
   {
     "id": "faculty-12",
@@ -1752,7 +1846,9 @@
       "Teachers"
     ],
     "kind": "Presentation",
-    "detailUrl": "preview-faculty-12.html"
+    "detailUrl": "preview-faculty-12.html",
+    "image": "images/ideas/faculty-12.svg",
+    "imageAlt": "Conceptual illustration for Improve Your Faculty in 12 Years or Less"
   },
   {
     "id": "philosophical-students",
@@ -1793,7 +1889,9 @@
       "Teachers"
     ],
     "kind": "Paper",
-    "detailUrl": "preview-philosophical-students.html"
+    "detailUrl": "preview-philosophical-students.html",
+    "image": "images/ideas/philosophical-students.svg",
+    "imageAlt": "Conceptual illustration for Philosophical Ideas That Help Students Thrive"
   },
   {
     "id": "stoic-students",
@@ -1834,7 +1932,9 @@
       "Teachers"
     ],
     "kind": "Paper",
-    "detailUrl": "preview-stoic-students.html"
+    "detailUrl": "preview-stoic-students.html",
+    "image": "images/ideas/stoic-students.svg",
+    "imageAlt": "Conceptual illustration for How Stoicism Can Help Students"
   },
   {
     "id": "social-class",
@@ -1872,7 +1972,9 @@
       "Teachers"
     ],
     "kind": "Paper",
-    "detailUrl": "preview-social-class.html"
+    "detailUrl": "preview-social-class.html",
+    "image": "images/ideas/social-class.svg",
+    "imageAlt": "Conceptual illustration for Why the Social Class Background of Teachers Matters"
   },
   {
     "id": "zipgrade2019",
@@ -1911,7 +2013,9 @@
       "Teachers"
     ],
     "kind": "Paper",
-    "detailUrl": "preview-zipgrade2019.html"
+    "detailUrl": "preview-zipgrade2019.html",
+    "image": "images/ideas/zipgrade2019.svg",
+    "imageAlt": "Conceptual illustration for Formative Assessment and ZipGrade — 2019 Update"
   },
   {
     "id": "billosophy",
@@ -1965,6 +2069,8 @@
     "kind": "Paper",
     "publicationFormat": "Text edition",
     "fullText": "BILLOSOPHY\nA practical philosophy for curious, audacious and humane education\nWhat is Billosophy?\nBillosophy is a way of thinking about teaching, learning and leadership in complex human systems. It begins with a simple recognition: there is no single pedagogical panacea. Classrooms are messy, people are variable, and even good ideas fail under the wrong conditions. The sensible response is neither blind faith in the latest educational fashion nor cynical refusal to change. It is to act intelligently amid uncertainty.\nThe central proposition\nEducation should be rigorous enough to matter, curious enough to surprise, humane enough to permit failure and ridiculous enough to be remembered.\nThe core principles\nStudents first. Ideas, technologies and systems matter only when they improve the conditions for learning and help students become progressively less dependent on us.\nCuriosity before compliance. Wonder, mystery, stories and well-designed absurdity can open the door to serious thinking. Engagement is not the enemy of rigour; it can be the path into it.\nBe audaxical. Aim high, try something bold and accept that failure remains an option. Failure becomes useful when it produces evidence, reflection and a better next attempt.\nUse evidence without worshipping certainty. Ask: Under what conditions is this idea useful, for whom, and how will we know? Teaching is an art informed by science, not a recipe assembled from effect sizes.\nUse AI to widen thinking, not replace it. Let it summarise, organise and generate possibilities; then test its agreement, ask for opposition and keep human judgement responsible for the conclusion.\nUse technology to increase agency. Automate repetitive work to return time and cognitive energy to human judgement. The aim is not to replace expertise, but to help people turn clearly described problems into testable tools.\nRemain sceptical without becoming immobile. Experience gives teachers good reasons to distrust fads, reinvention and Verschlimmbesserung—an attempted improvement that makes things worse. Healthy scepticism should sharpen experimentation, not prevent it.\nProtect the humans in the system. Cognitive energy, confidence and goodwill are finite. Leadership must distinguish resilience from endless endurance and recognise terminus fatigue, innovation fatigue and the value of asking for help.\nHow Billosophy works\nREASON → ACTION → EVIDENCE → REVISION\nNotice learning. Identify the problem. Respond intelligently. Share what works. Modify what nearly works. Abandon what does not. Then begin again—bold enough to try, careful enough to measure and humble enough to change.\nBillosophy also recognises that culture is built through more than policies and strategic plans. Shared stories, rituals, jokes, experiments, pirates, gnomes and wandering seeds can create belonging and make ideas memorable. Serious ideas do not always need to be expressed solemnly. Sometimes the most audacious thing an educator can do is bring rigorous thinking, genuine care and a colander to the same conversation.\nCulture in practice\nBillosophy is not only a way of evaluating teaching strategies. It is also a way of building culture. The Mac Fields Day of Giving shows how this works in practice: people are invited to contribute, permitted to be imperfect and connected through recurring stories and rituals.\nCreate social permission. Leaders make experimentation safer by openly inviting unfinished ideas, visible enthusiasm and sensible risk.\nPrefer participation to polish. Live karaoke works because imperfect performance is shared rather than hidden. Collective audaxicity lowers the personal cost of having a go.\nDistribute authorship. Giving people genuine permission to add, alter and contribute turns an organised event into a community-created experience.\nAccumulate culture. Gary, TASAA, pirates, spaghetti, Kahoots, colouring books and Jasmine’s Box of Joy become connected reference points that create continuity and belonging.\nUse humour as an invitation. Rumpology, drummer jokes and deliberate contradictions attract attention and make participation feel less threatening.\nPurpose before purity. A tool or rule should be judged in context by what it helps people accomplish, not by whether it satisfies an abstract demand for perfect consistency.\n“Fail big and fail often” is comic encouragement, not a licence for recklessness. Billosophy aims for ambition without avoidable harm: fail big in ambition, safely in practice and honestly in reflection. Fail safely. Learn loudly.\nArtificial intelligence and intellectual honesty\nAI can save time by summarising research, organising scattered ideas and turning nagging questions into usable resources. It can also flatter its user, mirror their assumptions and produce a confident answer inside the environment it has been given. Billosophy therefore treats AI as a thinking partner, not an oracle.\nThe Billosophical response is deliberate opposition: ask for the strongest case against the first conclusion, expose hidden assumptions and compare competing interpretations. The purpose is not to outsource judgement, but to create productive dissonance quickly enough that a busy teacher can still think critically.\nTools, agency and purposeful automation\nThe Terminal work illustrates audaxical praxis at a practical scale. A human identifies a worthwhile problem and describes the desired result; AI helps construct a possible method; software executes it; the human tests the outcome and remains responsible for deciding whether it is useful. The working loop is: Problem → Instructions → Attempt → Failure → Revision → Useful tool.\nAutomation is educationally valuable when it removes repetitive mechanical work and returns cognitive energy to judgement, creativity and relationships. Its value is not measured by the sophistication of the code, but by whether it increases human agency without weakening human responsibility.\nParody, evidence and sacred colanders\nThe Flying Spaghetti Monster, pirate lore and Talk Like a Pirate Day demonstrate that parody can be an epistemic tool. An intentionally absurd claim can expose category errors, inconsistent standards of evidence and the difference between correlation and causation. Humour allows serious questions to be examined without requiring them to be expressed solemnly.\nRituals such as TASAA, Gary’s journey and pirate morning tea also turn abstract values into visible participation. Shared absurdity provides a low-risk invitation to contribute; repetition then transforms the joke into accumulated culture, generosity and belonging.\nPatterns, renewal and the school year\nSchool life is fractal. Days, terms and cohorts repeat familiar patterns; one Year 12 group leaves as another Year 7 group begins. Routine gives stability, but repetition can become fatigue and familiarity can harden into contempt. Shared rituals, ridiculous characters and collective performances interrupt the pattern just enough to restore attention, belonging and momentum.\nBoundary-stretching audacity\nAn audaxical mindset is not theatrical recklessness. It is the willingness to move just beyond one’s usual comfort in service of something worthwhile. A cowbell, a shared verse or a final chorus can be a serious act of growth when participation is the risk. Collective audaxicity lowers the cost of courage: people enter at different levels, the uncertainty is shared and nobody has to be brilliant alone.\nLanguage should compress, not confine\nMetalanguage helps us carry large ideas in small phrases, but an expanded lexicon is not evidence of wisdom. Terms such as audaxicity are useful when they open a conversation and help people recognise a pattern. They become harmful when they turn into passwords, status badges or conceptual silos. The map should make the territory easier to explore; it should not become a fence around it.\nStories that survive their author\nGary’s disappearances, reconstructions and phoenix-like return show how culture travels through shared narrative. A story becomes communal when people add to it, reinterpret it and carry it into places its originator never planned. #GaryLives is therefore both a joke and a principle: culture persists when participation keeps rewriting it.\nCuriosity. Growth. Impact. #SeedyLives!\nTERMINOLOGY\nAn evolving Billosophical lexicon\nFoundational terms\nBillosophy — A practical philosophy of curious, audacious and humane education.\nAudaxicity — The confidence to attempt something worthwhile without requiring certainty of success.\nAudaxical — Bold, experimental and prepared to learn from failure.\nAudaxical praxis — Reflective, purposeful action that transforms bold ideas into tested practice. The disciplined habit of trying something audacious, observing what happens, reflecting critically, adapting it and trying again.\nProductive dissonance — The useful discomfort that occurs when what you think you know no longer quite fits, creating an opportunity to learn.\nCognifriction — A coined Billosophical term for the slight mental resistance produced by confusion, uncertainty or competing ideas that, when managed well, stimulates deeper thinking and learning. It describes cognitive friction that generates movement rather than resistance.\nEpistemic humility — Recognising that evidence matters while accepting that our conclusions may be incomplete or wrong.\nProductive failure — Failure that generates evidence, understanding or a better subsequent attempt.\nComplex human systems — The recognition that classrooms cannot be reduced to simple inputs and predictable outputs.\nTeaching as an art informed by science — Evidence guides professional judgement; it does not replace it.\nAI as interlocutor — Using AI as a conversational thinking partner that can organise, question and extend ideas while the human remains responsible for judgement.\nIntellectual honesty — The willingness to test a preferred explanation against strong alternatives and change position when the evidence warrants it.\nTool-building agency — The capacity to turn a clearly described problem into a testable tool without surrendering responsibility for its purpose or result.\nSatirical inquiry — Using parody or deliberate absurdity to expose assumptions, category errors or inconsistent standards of evidence.\nMetalanguage as compression — Vocabulary that condenses a large idea so it can be discussed efficiently; useful when it opens thinking rather than policing membership.\nBoundary-stretching audacity — Choosing an action just beyond one’s usual comfort while keeping the risk purposeful and safe.\nDiagnostic terms\nPedagogical panacea — A strategy promoted as the universal solution to education’s problems.\nInnovation fatigue — Exhaustion caused by a continual succession of supposedly transformative initiatives.\nTerminus fatigue — The exhaustion experienced when the apparent finishing line keeps moving.\nVerschlimmbesserung — An attempted improvement that makes the situation worse.\nThe Hattie Paradox — When almost everything appears to “work”, deciding what deserves attention becomes more difficult.\nCognitive energy — The finite mental resources available to students, teachers and leaders.\nPerformative innovation — Change designed to demonstrate that change is occurring rather than to improve learning.\nAI sycophancy — The tendency of an AI system to affirm, flatter or mirror its user’s assumptions rather than test them.\nUncritical cognitive outsourcing — Handing over judgement as well as workload, especially when a fluent summary is mistaken for a neutral or complete account.\nAutomation theatre — Automating a task because it can be automated rather than because doing so returns time, accuracy or agency.\nTool dependence — Convenience that weakens the user’s ability to judge whether an output is sensible, accurate or useful.\nSynthetic plausibility — Digital output that appears coherent or authentic without having earned trust through evidence.\nLexical gatekeeping — Using specialised language to exclude, impress or close discussion rather than clarify it.\nConceptual siloing — Treating a useful term as a sealed category that prevents ideas connecting across contexts.\nOperating language\nReason → Action → Evidence → Revision — The Billosophical cycle.\nStudents first — Ideas matter only when they improve the conditions for learning.\nCuriosity before compliance — Begin by creating a reason to want to know.\nEvidence-informed, not evidence-imprisoned — Use research alongside context and professional judgement.\nSerious, not solemn — Important ideas can be explored through humour and absurdity.\nDisciplined audacity — Bold action paired with careful observation and honest evaluation.\nRetain, revise or release — Keep what works, modify what nearly works and abandon what does not.\nMemorable absurdity — Purposeful silliness that strengthens participation, belonging or recall.\nSmall interactions, meaningful impact — Cultural improvement through achievable human-scale actions.\nCollective audaxicity — The confidence to attempt something uncertain because the risk, effort and possible embarrassment are shared.\nDistributed authorship — Allowing members of a community to contribute to and reshape its shared experiences.\nParticipation over polish — Valuing genuine involvement above technically perfect performance.\nSocial permission — The signals given by leaders and peers that experimentation, enthusiasm and visible imperfection are acceptable.\nPurpose before purity — Judging a practice by whether it serves its intended purpose rather than whether it perfectly follows an abstract rule.\nFail safely. Learn loudly. — Attempt ambitious work without avoidable harm, then make the resulting learning visible.\nSummarise, challenge, judge — Use AI to compress information, deliberately generate a credible counter-position, then retain human responsibility for the conclusion.\nInterrogate the agreement — When a tool readily agrees, test the comfort of that agreement by asking what has been overlooked, assumed or contradicted.\nAI as interlocutor, not oracle — Use AI to extend and challenge thinking without surrendering professional judgement.\nAutomate the tedious — Remove repetitive mechanical work so human attention can be spent on judgement, creativity and relationships.\nDescribe, generate, test, revise — The human–AI tool-building loop: define the purpose, construct a possible method, test the result and improve it.\nHuman purpose, machine leverage — Let people define worthwhile problems and remain responsible for the results while tools extend what they can accomplish.\nVerify the generated — Treat every AI-created or digitally altered output as a claim requiring checking, not as evidence merely because it looks fluent or plausible.\nStretch, don’t shatter — Move beyond comfort without confusing growth with recklessness, coercion or humiliation.\nOffer multiple entry points — Let people participate at different levels of confidence while moving towards a shared goal.\nNarrative language\n#SeedyLives — Small ideas can grow when curiosity, care and opportunity provide the right conditions.\nThe wandering seed — An idea that travels, adapts and grows beyond its original purpose.\nPirates, gnomes and colanders — Symbols of shared culture built through stories, rituals and voluntary participation.\nR’amen — A reminder that something can be completely ridiculous and still make a serious point.\n“Aye be alright!” — Optimism that acknowledges uncertainty without being paralysed by it.\nCultural accumulation — The gradual creation of belonging through recurring stories, characters, rituals and shared jokes.\nRumpology — The highly specialised and almost entirely unnecessary study of identifying animals by their posterior regions.\nWWGD? — What would Gary do? A playful prompt that turns a shared character into a cue for generosity and participation.\nFractal school life — The self-repeating rhythms of days, terms and cohorts; familiar patterns that can provide stability or produce fatigue.\nCultural carrier — A person, character, object, phrase or ritual that transports shared meaning through a community.\nKarokial — A Billosophical blend of karaoke and collective audaxicity: joining in enthusiastically enough that nobody has to be perfect alone.\nPirate correlation — The sacred but scientifically dubious association between declining pirate numbers and global warming; a memorable reminder that correlation is not causation.\nPhoenix Gary — The comic return of a cultural character after apparent loss; resilience expressed through narrative absurdity.\n#GaryLives! — The principle that shared stories persist when a community keeps adding, reconstructing and carrying them forward.\nBold enough to try. Careful enough to measure. Humble enough to change.\nSAFE INSULTS\nTwenty school-friendly bogan expressions for moments of profound disappointment\nThese are deliberately absurd, non-profane and aimed at comic archetypes rather than identity. Use them sparingly and affectionately—never as a substitute for dealing with the actual problem.\nThe approved collection\nServo-pie philosopher\nHigh-vis peacock\nWheelie-bin warlord\nBunnings-sausage scholar\nMullet-powered galah\nBackyard-esky oracle\nUte-tray aristocrat\nCroc-shod bushranger\nLawn-chair intellectual\nSausage-roll savant\nShopping-trolley wrangler\nBluetooth-speaker baron\nFlanno-clad galoot\nDriveway-lurking drongo\nPie-warmer professor\nTinnie-fuelled dill\nStubby-holder statesman\nThong-slapping numpty\nLawn-mower mystic\nCaravan-park courtier\nAdditional insults\nMouth-breathing troglodyte\nKnuckle-dragging drongo\nSlack-jawed galah\nCrayon-chewing dropkick\nBin-chicken-brained nong\nMullet-headed goose\nThong-wearing troglodyte\nServo-dwelling galoot\nUte-polishing drongo\nMeat-pie-powered numpty\nStubby-holder philosopher\nBunnings-sausage intellect\nShopping-trolley bushranger\nPuffer-jacket galah\nBackyard-esky scholar\nLawn-chair intellectual\nServo-pie connoisseur\nFlanno-wearing cave dweller\nMullet-powered wombat\nTinnie-fuelled dill\nBog-brained galoot\nSausage-roll savant\nCroc-wearing dropkick\nThong-slapping troglodyte\nUte-tray philosopher\nCaravan-park aristocrat\nEsky-hauling drongo\nHigh-vis peacock\nDriveway-lurking galah\nPie-warmer intellectual\nBluetooth-speaker bushranger\nMullet-headed mud crab\nServo-snack scientist\nBackyard-barbecue barbarian\nBogan-saurus rex\nBush-chook brain\nTradie-radio theologian\nFlanno-clad fossil\nCroc-shod caveman\nPie-faced possum\nUte-brained wombat\nBunnings-bag philosopher\nWheelie-bin warlord\nLawn-mower oracle\nSausage-sizzle sorcerer\nConstruction rule\nCombine a harmless bogan object with an absurdly grand title. If it sounds genuinely cruel, it has stopped being funny.",
-    "detailUrl": "idea-billosophy.html"
+    "detailUrl": "idea-billosophy.html",
+    "image": "images/ideas/billosophy.svg",
+    "imageAlt": "Conceptual illustration for Billosophy"
   }
 ]
