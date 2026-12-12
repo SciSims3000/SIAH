@@ -1,16 +1,23 @@
 {
-  "version": "1.16",
+  "version": "1.17",
   "released": "2026-12-12",
   "changes": [
-    "Published ten source-grounded text editions.",
-    "Introduced Student Guides and Conference Archive views.",
-    "Added expandable collection and focused relationship maps, filtered network view and full-screen exploration.",
-    "Added latest additions, audience/event filters, full-text search, curated pathways, citation and share tools.",
-    "Consolidated Ideas navigation and cumulative release history."
+    "Published Billosophy and its lexicon as a foundational work across all four collections.",
+    "Added standalone, directly shareable preview pages for every remaining unpublished resource.",
+    "Linked Billosophy to related papers and preserved the distinction between previews and full text."
   ],
   "versionPolicy": "Increment the minor integer (1.13 → 1.14 → 1.15) for each batch of new ideas or collection release. Keep individual paper versions separate.",
   "recentPolicy": "All dated resource types; added date preferred, source date for imported archive.",
   "history": [
+    {
+      "version": "1.17",
+      "released": "2026-12-12",
+      "changes": [
+        "Published Billosophy and its lexicon as a foundational work across all four collections.",
+        "Added standalone, directly shareable preview pages for every remaining unpublished resource.",
+        "Linked Billosophy to related papers and preserved the distinction between previews and full text."
+      ]
+    },
     {
       "version": "1.16",
       "released": "2026-12-12",
