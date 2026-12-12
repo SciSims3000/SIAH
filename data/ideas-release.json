@@ -1,11 +1,47 @@
 {
-  "version": "1.15",
+  "version": "1.16",
   "released": "2026-12-12",
   "changes": [
-    "Added HSC Science Questions guide v2.4.",
-    "Added ten non-duplicate conference and supporting resources from the LAZSTA archive.",
-    "Recorded conference provenance on existing entries rather than duplicating them."
+    "Published ten source-grounded text editions.",
+    "Introduced Student Guides and Conference Archive views.",
+    "Added expandable collection and focused relationship maps, filtered network view and full-screen exploration.",
+    "Added latest additions, audience/event filters, full-text search, curated pathways, citation and share tools.",
+    "Consolidated Ideas navigation and cumulative release history."
   ],
   "versionPolicy": "Increment the minor integer (1.13 → 1.14 → 1.15) for each batch of new ideas or collection release. Keep individual paper versions separate.",
-  "recentPolicy": "Use added dates for future additions; for imported records without a recorded addition date, use source date. Exclude presentations, teaching resources, manuscript concepts and collection landing pages from the recent papers panel."
+  "recentPolicy": "All dated resource types; added date preferred, source date for imported archive.",
+  "history": [
+    {
+      "version": "1.16",
+      "released": "2026-12-12",
+      "changes": [
+        "Published ten source-grounded text editions.",
+        "Introduced Student Guides and Conference Archive views.",
+        "Added expandable collection and focused relationship maps, filtered network view and full-screen exploration.",
+        "Added latest additions, audience/event filters, full-text search, curated pathways, citation and share tools.",
+        "Consolidated Ideas navigation and cumulative release history."
+      ]
+    },
+    {
+      "version": "1.15",
+      "released": "2026-12-12",
+      "changes": [
+        "Added HSC guide and ten non-duplicate LAZSTA resources."
+      ]
+    },
+    {
+      "version": "1.14",
+      "released": "2026-12-12",
+      "changes": [
+        "Added explicit View preview buttons."
+      ]
+    },
+    {
+      "version": "1.13",
+      "released": "2026-12-12",
+      "changes": [
+        "Introduced collection versions, latest five papers and site favicon."
+      ]
+    }
+  ]
 }
