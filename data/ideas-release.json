@@ -1,10 +1,10 @@
 {
-  "version": "1.14",
+  "version": "1.15",
   "released": "2026-12-12",
   "changes": [
-    "Added explicit View preview buttons to every unpublished entry.",
-    "Added View buttons to the latest-five papers lists.",
-    "Retained full article links where published."
+    "Added HSC Science Questions guide v2.4.",
+    "Added ten non-duplicate conference and supporting resources from the LAZSTA archive.",
+    "Recorded conference provenance on existing entries rather than duplicating them."
   ],
   "versionPolicy": "Increment the minor integer (1.13 → 1.14 → 1.15) for each batch of new ideas or collection release. Keep individual paper versions separate.",
   "recentPolicy": "Use added dates for future additions; for imported records without a recorded addition date, use source date. Exclude presentations, teaching resources, manuscript concepts and collection landing pages from the recent papers panel."

@@ -528,7 +528,9 @@
     "keywords": [
       "Educational futures",
       "technology",
-      "pedagogy"
+      "pedagogy",
+      "LAZSTA",
+      "LAZSTA 2026 progressive conference (related resource)"
     ],
     "summary": "A located teacher-facing document on science education in a post-AI world. Full text and publication readiness remain to be reviewed.",
     "url": null,
@@ -544,7 +546,8 @@
     "collections": [
       "technology",
       "pedagogy"
-    ]
+    ],
+    "event": "LAZSTA 2026 progressive conference (related resource)"
   },
   {
     "id": "worksheets",
@@ -708,7 +711,9 @@
     "keywords": [
       "Technology and society",
       "technology",
-      "big-ideas"
+      "big-ideas",
+      "LAZSTA",
+      "LAZSTA #sciconf23"
     ],
     "summary": "A located 2023 presentation exploring AI through the question of whether it will save or enslave humanity.",
     "url": null,
@@ -724,7 +729,8 @@
     "collections": [
       "technology",
       "big-ideas"
-    ]
+    ],
+    "event": "LAZSTA #sciconf23"
   },
   {
     "id": "aifuture",
@@ -765,7 +771,9 @@
     "type": "Located presentation",
     "keywords": [
       "Educational futures",
-      "technology"
+      "technology",
+      "LAZSTA",
+      "LAZSTA 2023 science network meeting"
     ],
     "summary": "A located science network presentation on AI and the future of education.",
     "url": null,
@@ -780,7 +788,8 @@
     "minutes": null,
     "collections": [
       "technology"
-    ]
+    ],
+    "event": "LAZSTA 2023 science network meeting"
   },
   {
     "id": "lazsta",
@@ -793,7 +802,9 @@
     "type": "Located presentation",
     "keywords": [
       "Educational futures",
-      "technology"
+      "technology",
+      "LAZSTA",
+      "LAZSTA 2026 AI in education"
     ],
     "summary": "A located professional learning presentation on AI in education.",
     "url": null,
@@ -808,7 +819,8 @@
     "minutes": null,
     "collections": [
       "technology"
-    ]
+    ],
+    "event": "LAZSTA 2026 AI in education"
   },
   {
     "id": "formative2021",
@@ -816,14 +828,16 @@
     "subtitle": "The 2021 guide",
     "category": "Digital assessment",
     "importance": 4,
-    "sourceDate": "2021",
+    "sourceDate": "2021-02-16",
     "version": null,
     "type": "Located guide",
     "keywords": [
       "Digital assessment",
-      "technology"
+      "technology",
+      "LAZSTA",
+      "LAZSTA 2020 technology and formative assessment archive; source document dated 16/02/2021"
     ],
-    "summary": "An earlier guide to technology-supported formative assessment, marking and feedback; a historical foundation for From Marks to Action.",
+    "summary": "The 16 February 2021 guide, preserved in the 2020 LAZSTA technology and formative assessment archive, describes paper-based student testing, ZipGrade marking, spreadsheet processing of multiple datasets and individual feedback through mail merge. Historical software instructions are not current guidance.",
     "url": null,
     "related": [
       "marks",
@@ -835,8 +849,10 @@
     "updated": null,
     "minutes": null,
     "collections": [
-      "technology"
-    ]
+      "technology",
+      "pedagogy"
+    ],
+    "event": "LAZSTA 2020 technology and formative assessment archive; source document dated 16/02/2021"
   },
   {
     "id": "autocrat",
@@ -849,7 +865,9 @@
     "type": "Located guide",
     "keywords": [
       "Digital assessment",
-      "technology"
+      "technology",
+      "LAZSTA",
+      "LAZSTA #sciconf25"
     ],
     "summary": "A located conference resource on using Autocrat for technology-supported formative assessment.",
     "url": null,
@@ -864,7 +882,8 @@
     "minutes": null,
     "collections": [
       "technology"
-    ]
+    ],
+    "event": "LAZSTA #sciconf25"
   },
   {
     "id": "schoolassessment",
@@ -877,7 +896,9 @@
     "type": "Located presentation",
     "keywords": [
       "AI and assessment",
-      "technology"
+      "technology",
+      "LAZSTA",
+      "LAZSTA #sciconf24"
     ],
     "summary": "A located presentation on AI in school assessment.",
     "url": null,
@@ -892,7 +913,8 @@
     "minutes": null,
     "collections": [
       "technology"
-    ]
+    ],
+    "event": "LAZSTA #sciconf24"
   },
   {
     "id": "studyassistant",
@@ -1212,5 +1234,376 @@
       "audaxicity",
       "pedagogy"
     ]
+  },
+  {
+    "id": "hsc-guide",
+    "title": "General Advice for HSC Science Questions",
+    "subtitle": "Student guide to preparation and examination technique",
+    "category": "Study skills",
+    "importance": 5,
+    "sourceDate": "2026-08-30",
+    "added": "2026-12-12",
+    "version": "2.4",
+    "type": "Student guide",
+    "keywords": [
+      "Study skills",
+      "pedagogy"
+    ],
+    "summary": "A long-developed student guide covering academic momentum, active study, syllabus interpretation, visual literacy, six cognitive strategies, the Feynman technique, blurting and Pomodoro, followed by HSC timing, Define–Describe–Analyse (DDA), response structure and practice scaffolds. The latest located version is 2.4.",
+    "url": null,
+    "related": [
+      "cornell",
+      "mc",
+      "marks"
+    ],
+    "order": 42,
+    "status": "Resource preview – full publication review outstanding",
+    "published": null,
+    "updated": null,
+    "minutes": null,
+    "collections": [
+      "pedagogy"
+    ]
+  },
+  {
+    "id": "science-skills",
+    "title": "Science Skills — Data & Writing",
+    "subtitle": "An interpretation of Working Scientifically across the stages",
+    "category": "Scientific literacy",
+    "importance": 5,
+    "sourceDate": "2024",
+    "added": "2026-12-12",
+    "version": null,
+    "type": "Conference presentation",
+    "keywords": [
+      "Scientific literacy",
+      "pedagogy",
+      "LAZSTA",
+      "LAZSTA #sciconf24"
+    ],
+    "summary": "The 2024 LAZSTA conference session distinguishes the use of data from writing and presenting information, proposes explicit guidance in both streams, maps Working Scientifically progression across modules, and explores scaffolding and assessment of depth studies.",
+    "url": null,
+    "related": [
+      "subskills",
+      "lab",
+      "hsc-guide",
+      "data-science-pl"
+    ],
+    "order": 43,
+    "status": "Resource preview – full publication review outstanding",
+    "published": null,
+    "updated": null,
+    "minutes": null,
+    "collections": [
+      "pedagogy"
+    ],
+    "event": "LAZSTA #sciconf24"
+  },
+  {
+    "id": "physics-refresher",
+    "title": "Physics Refresher — Everything You Needed to Know for the New Curriculum",
+    "subtitle": "A walkthrough for science teachers",
+    "category": "Curriculum",
+    "importance": 4,
+    "sourceDate": "2024",
+    "added": "2026-12-12",
+    "version": null,
+    "type": "Conference presentation",
+    "keywords": [
+      "Curriculum",
+      "pedagogy",
+      "LAZSTA",
+      "LAZSTA #sciconf24"
+    ],
+    "summary": "A 102-slide, 65-minute professional learning presentation by Bill Matchett covering physics concepts in the new curriculum, including forces, fields, energy and waves, with suggested investigations and draft supporting resources.",
+    "url": null,
+    "related": [
+      "science-skills",
+      "lab"
+    ],
+    "order": 44,
+    "status": "Resource preview – full publication review outstanding",
+    "published": null,
+    "updated": null,
+    "minutes": null,
+    "collections": [
+      "pedagogy"
+    ],
+    "event": "LAZSTA #sciconf24"
+  },
+  {
+    "id": "ai-productivity",
+    "title": "Using AI to Make Your Life Easier",
+    "subtitle": "A historical practitioner workshop",
+    "category": "Practitioner innovation",
+    "importance": 3,
+    "sourceDate": "2024",
+    "added": "2026-12-12",
+    "version": null,
+    "type": "Conference presentation",
+    "keywords": [
+      "Practitioner innovation",
+      "technology",
+      "LAZSTA",
+      "LAZSTA #sciconf24"
+    ],
+    "summary": "A 2024 workshop examining practical uses of AI for content generation, images, voice and video alongside non-AI teaching tools. It revisits the earlier AI and the Future of Education presentation. Tool availability and prices are historical, not current recommendations.",
+    "url": null,
+    "related": [
+      "aifuture",
+      "network",
+      "worksheets"
+    ],
+    "order": 45,
+    "status": "Resource preview – full publication review outstanding",
+    "published": null,
+    "updated": null,
+    "minutes": null,
+    "collections": [
+      "technology"
+    ],
+    "event": "LAZSTA #sciconf24"
+  },
+  {
+    "id": "teach-good",
+    "title": "Cognitive Load Theory; Formative Assessment; and How to Appear Smart in a Data-Driven Classroom",
+    "subtitle": "How to teach good",
+    "category": "Cognition",
+    "importance": 5,
+    "sourceDate": "2025",
+    "added": "2026-12-12",
+    "version": null,
+    "type": "Conference presentation",
+    "keywords": [
+      "Cognition",
+      "pedagogy",
+      "audaxicity",
+      "LAZSTA",
+      "LAZSTA #sciconf25"
+    ],
+    "summary": "The conference deck examines educational fads, prior knowledge, cultural mismatch, cognitive load, memory, retrieval, neurodiverse learners, Stoicism and formative assessment. It introduces Multi Neural Learning as a deliberately broad practitioner approach, not a validated intervention.",
+    "url": null,
+    "related": [
+      "seeing",
+      "marks",
+      "pedagogy",
+      "social-class",
+      "stoic-students"
+    ],
+    "order": 46,
+    "status": "Resource preview – full publication review outstanding",
+    "published": null,
+    "updated": null,
+    "minutes": null,
+    "collections": [
+      "pedagogy",
+      "audaxicity"
+    ],
+    "event": "LAZSTA #sciconf25"
+  },
+  {
+    "id": "data-science-pl",
+    "title": "Data Science — A Quick and Possibly Incoherent Journey",
+    "subtitle": "Integrating data skills into science teaching",
+    "category": "Scientific literacy",
+    "importance": 4,
+    "sourceDate": "2025",
+    "added": "2026-12-12",
+    "version": null,
+    "type": "Conference presentation",
+    "keywords": [
+      "Scientific literacy",
+      "pedagogy",
+      "LAZSTA",
+      "LAZSTA #sciconf25"
+    ],
+    "summary": "The workshop proposes developing statistical skills within main science units before applying them in dedicated data science experiences. It covers statistical terminology, class-data activities and contextualised Data Quests.",
+    "url": null,
+    "related": [
+      "science-skills",
+      "human",
+      "subskills"
+    ],
+    "order": 47,
+    "status": "Resource preview – full publication review outstanding",
+    "published": null,
+    "updated": null,
+    "minutes": null,
+    "collections": [
+      "pedagogy"
+    ],
+    "event": "LAZSTA #sciconf25"
+  },
+  {
+    "id": "faculty-12",
+    "title": "Improve Your Faculty in 12 Years or Less",
+    "subtitle": "Faculty improvement and the interpretation of evidence",
+    "category": "Faculty leadership",
+    "importance": 5,
+    "sourceDate": "2026",
+    "added": "2026-12-12",
+    "version": null,
+    "type": "Conference presentation",
+    "keywords": [
+      "Faculty leadership",
+      "pedagogy",
+      "audaxicity",
+      "LAZSTA",
+      "LAZSTA 2026 progressive conference"
+    ],
+    "summary": "The presentation distinguishes national performance trends from evidence about local students, reviews faculty performance over time and considers strategies for improving science teaching. School-level data and identifying details are not reproduced in this preview.",
+    "url": null,
+    "related": [
+      "pedagogy",
+      "marks",
+      "teach-good"
+    ],
+    "order": 48,
+    "status": "Resource preview – full publication review outstanding",
+    "published": null,
+    "updated": null,
+    "minutes": null,
+    "collections": [
+      "pedagogy",
+      "audaxicity"
+    ],
+    "event": "LAZSTA 2026 progressive conference"
+  },
+  {
+    "id": "philosophical-students",
+    "title": "Philosophical Ideas That Help Students Thrive",
+    "subtitle": "Philosophy as a resource for student reflection",
+    "category": "Philosophy",
+    "importance": 4,
+    "sourceDate": "2025",
+    "added": "2026-12-12",
+    "version": null,
+    "type": "Conference supporting paper",
+    "keywords": [
+      "Philosophy",
+      "big-ideas",
+      "pedagogy",
+      "LAZSTA",
+      "LAZSTA #sciconf25 supporting materials"
+    ],
+    "summary": "A supporting paper explores Stoicism, existentialism, mindfulness, utilitarianism, Confucianism, growth mindset, Taoism and virtue ethics through possible applications to student choices, reflection and setbacks. These are discussion prompts rather than evidence of clinical effectiveness.",
+    "url": null,
+    "related": [
+      "stoic-students",
+      "river",
+      "teach-good"
+    ],
+    "order": 49,
+    "status": "Resource preview – full publication review outstanding",
+    "published": null,
+    "updated": null,
+    "minutes": null,
+    "collections": [
+      "big-ideas",
+      "pedagogy"
+    ],
+    "event": "LAZSTA #sciconf25 supporting materials"
+  },
+  {
+    "id": "stoic-students",
+    "title": "How Stoicism Can Help Students",
+    "subtitle": "Focus on what can be controlled",
+    "category": "Philosophy",
+    "importance": 4,
+    "sourceDate": "2025",
+    "added": "2026-12-12",
+    "version": null,
+    "type": "Conference supporting paper",
+    "keywords": [
+      "Philosophy",
+      "big-ideas",
+      "pedagogy",
+      "LAZSTA",
+      "LAZSTA #sciconf25 supporting materials"
+    ],
+    "summary": "A supporting paper introduces Stoic ideas of control, acceptance, wisdom and virtue, with practical reflection exercises, control circles, journalling and pausing before reacting. It distinguishes managing emotions from suppressing them.",
+    "url": null,
+    "related": [
+      "philosophical-students",
+      "river",
+      "teach-good"
+    ],
+    "order": 50,
+    "status": "Resource preview – full publication review outstanding",
+    "published": null,
+    "updated": null,
+    "minutes": null,
+    "collections": [
+      "big-ideas",
+      "pedagogy"
+    ],
+    "event": "LAZSTA #sciconf25 supporting materials"
+  },
+  {
+    "id": "social-class",
+    "title": "Why the Social Class Background of Teachers Matters",
+    "subtitle": "Cultural context, prior knowledge and cognitive load",
+    "category": "Inclusion",
+    "importance": 4,
+    "sourceDate": "2025",
+    "added": "2026-12-12",
+    "version": null,
+    "type": "Conference supporting paper",
+    "keywords": [
+      "Inclusion",
+      "pedagogy",
+      "LAZSTA",
+      "LAZSTA #sciconf25 supporting materials"
+    ],
+    "summary": "A supporting discussion considers how awareness of students' lived experiences may inform prior-knowledge activation, examples, language, scaffolding and avoidance of deficit thinking. Claims about social background and cognitive load require evidence review before full publication.",
+    "url": null,
+    "related": [
+      "teach-good",
+      "accommodation",
+      "subskills"
+    ],
+    "order": 51,
+    "status": "Resource preview – full publication review outstanding",
+    "published": null,
+    "updated": null,
+    "minutes": null,
+    "collections": [
+      "pedagogy"
+    ],
+    "event": "LAZSTA #sciconf25 supporting materials"
+  },
+  {
+    "id": "zipgrade2019",
+    "title": "Formative Assessment and ZipGrade — 2019 Update",
+    "subtitle": "Historical conference resource",
+    "category": "Digital assessment",
+    "importance": 3,
+    "sourceDate": "2019",
+    "added": "2026-12-12",
+    "version": null,
+    "type": "Located conference resource",
+    "keywords": [
+      "Digital assessment",
+      "technology",
+      "pedagogy",
+      "LAZSTA",
+      "LAZSTA Mac Fields Medley 2019"
+    ],
+    "summary": "A historical resource located in the 2019 Mac Fields Medley conference archive. Its title identifies formative assessment and ZipGrade; full contents and attribution await review.",
+    "url": null,
+    "related": [
+      "formative2021",
+      "marks"
+    ],
+    "order": 52,
+    "status": "Archive preview – source review outstanding",
+    "published": null,
+    "updated": null,
+    "minutes": null,
+    "collections": [
+      "technology",
+      "pedagogy"
+    ],
+    "event": "LAZSTA Mac Fields Medley 2019"
   }
 ]
