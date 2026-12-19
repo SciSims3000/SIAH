@@ -58,7 +58,8 @@
       "marks",
       "seeing",
       "billosophy",
-      "five-ages-brain"
+      "five-ages-brain",
+      "critical-thinking-willingham"
     ],
     "order": 0,
     "status": "Published text edition",
@@ -98,7 +99,8 @@
       "objective",
       "marks",
       "lab",
-      "five-ages-brain"
+      "five-ages-brain",
+      "critical-thinking-willingham"
     ],
     "order": 2,
     "status": "Preview – full paper under review",
@@ -174,7 +176,8 @@
       "objective",
       "seeing",
       "pedagogy",
-      "five-ages-brain"
+      "five-ages-brain",
+      "critical-thinking-willingham"
     ],
     "order": 4,
     "status": "Published text edition",
@@ -213,7 +216,8 @@
     "related": [
       "subskills",
       "lab",
-      "marks"
+      "marks",
+      "critical-thinking-willingham"
     ],
     "order": 5,
     "status": "Published text edition",
@@ -254,7 +258,8 @@
       "mc",
       "objective",
       "ai",
-      "five-ages-brain"
+      "five-ages-brain",
+      "critical-thinking-willingham"
     ],
     "order": 6,
     "status": "Published text edition",
@@ -295,7 +300,8 @@
       "lab",
       "pedagogy",
       "marks",
-      "five-ages-brain"
+      "five-ages-brain",
+      "critical-thinking-willingham"
     ],
     "order": 7,
     "status": "Published text edition",
@@ -1630,7 +1636,8 @@
       "subskills",
       "lab",
       "hsc-guide",
-      "data-science-pl"
+      "data-science-pl",
+      "critical-thinking-willingham"
     ],
     "order": 43,
     "status": "Resource preview – full publication review outstanding",
@@ -1754,7 +1761,8 @@
       "social-class",
       "stoic-students",
       "billosophy",
-      "five-ages-brain"
+      "five-ages-brain",
+      "critical-thinking-willingham"
     ],
     "order": 46,
     "status": "Resource preview – full publication review outstanding",
@@ -2112,7 +2120,8 @@
       "teach-good",
       "marks",
       "accommodation",
-      "pedagogy"
+      "pedagogy",
+      "critical-thinking-willingham"
     ],
     "order": 53,
     "status": "Published teacher research brief",
@@ -2132,5 +2141,61 @@
     "detailUrl": "idea-five-ages-brain.html",
     "image": "images/ideas/five-ages-brain.svg",
     "imageAlt": "Conceptual illustration of a brain with five connected nodes"
+  },
+  {
+    "id": "critical-thinking-willingham",
+    "title": "Critical Thinking: Why Is It So Hard to Teach?",
+    "subtitle": "Daniel T. Willingham on knowledge, thinking and transfer",
+    "category": "Cognition",
+    "importance": 5,
+    "sourceDate": "2008",
+    "added": "2026-12-19",
+    "version": "1.0",
+    "type": "Research synthesis",
+    "keywords": [
+      "critical thinking",
+      "Daniel Willingham",
+      "domain knowledge",
+      "transfer",
+      "metacognition",
+      "higher-order thinking",
+      "scientific reasoning",
+      "Working Scientifically",
+      "explicit teaching",
+      "cognitive science",
+      "CESE",
+      "NSW"
+    ],
+    "summary": "Willingham's research-informed paper argues that productive critical thinking depends on subject knowledge, context, metacognitive strategies and varied practice. The brief connects these arguments with science investigations, explicit instruction, LAB, subskills and later NSW Department of Education research.",
+    "url": "idea-critical-thinking-willingham.html",
+    "related": [
+      "pedagogy",
+      "lab",
+      "subskills",
+      "objective",
+      "marks",
+      "science-skills",
+      "teach-good",
+      "five-ages-brain",
+      "seeing"
+    ],
+    "order": 54,
+    "status": "Published teacher research brief",
+    "published": "2026-12-19",
+    "updated": null,
+    "minutes": 5,
+    "collections": [
+      "pedagogy",
+      "big-ideas"
+    ],
+    "audience": [
+      "Teachers"
+    ],
+    "kind": "Paper",
+    "publicationFormat": "Teacher research brief",
+    "fullText": "Executive summary\nDaniel T. Willingham's 2008 article challenges the idea that critical thinking can be acquired as a general-purpose skill and then applied effortlessly to every new situation. His central argument is that the knowledge involved in a problem helps determine how well someone can reason about it. Instruction in thinking strategies can help, but it cannot substitute for relevant knowledge and experience. Central proposition: Teach students to think critically through rich disciplinary content, purposeful practice and explicit strategies for recognising and evaluating problems.\n\nWhat the article argues\nPrinciple Implication Knowledge matters Students need enough relevant understanding to evaluate a claim or identify a plausible solution. Context matters Reasoning well in a familiar topic is not evidence of equivalent reasoning in unfamiliar subjects. Transfer is difficult Students may recognise a procedure in its original setting but overlook the underlying similarity when the example changes. Metacognition helps Prompts to reconsider a first answer, seek contrary evidence and check assumptions can direct thinking, even though they do not supply missing knowledge. Practice matters Repeated work with varied examples can make important underlying patterns easier to recognise. Willingham distinguishes knowing what a good thinker ought to do from possessing the knowledge and experience needed to do it. Generic thinking activities can improve performance on related tasks, but broad transfer is not assured.\n\nCritical thinking in science\nImagine asking students to identify and control variables in three different investigations. Investigation Relevant scientific knowledge Effect of light on photosynthesis Light intensity, temperature, carbon dioxide availability and the role of photosynthesis. Effect of potential difference on current Potential difference, resistance, current and the behaviour of circuit components. Factors affecting reaction rate Concentration, temperature, surface area and the conditions that govern particle collisions. The methodological principle is similar across the three investigations. Nevertheless, students need subject-specific knowledge to decide which variables are relevant, what results are reasonable and what alternative explanations might exist. A student who remembers the words “control variables” may still be unable to design a convincing test. This does not mean teachers should postpone inquiry until students know everything. Develop content knowledge and investigative reasoning together.\n\nClassroom implications\nEstablish knowledge deliberately. Use explicit teaching to build the concepts, vocabulary and procedures required for the task. Model the reasoning, not only the answer. Think aloud about why a claim is plausible, what evidence would change your mind and which variables could confound a result. Use varied examples. Compare problems with different stories but similar principles. Ask learners to explain what stays the same and what changes. Teach metacognitive prompts. Encourage students to articulate assumptions, consider alternatives and justify decisions against evidence. Diagnose before reteaching. Distinguish a missing concept from a missed cue, an insecure procedural skill or a difficulty applying knowledge in a new context. Assess transfer. Give students a novel example without signalling exactly which method to use, then provide feedback and revisit it later. These applications are professional interpretations of the article, not specific experimentally validated interventions in this publication.\n\nConnections to our pedagogical frameworks\nFramework Connection Explicit Direct Instruction (EDI) Build foundational understanding and demonstrate how expert reasoning works. LAB — Learn, Apply, Beyond Acquire knowledge, practise it in meaningful contexts and deliberately test transfer. Subskills Identify the prerequisite knowledge and component skills hidden within complex tasks. Here, Hidden, Head Adjust the type and complexity of challenge in response to what students know and can do. Working Scientifically Integrate investigative reasoning with scientific content rather than practising it in isolation. Formative assessment Identify whether a difficulty arises from understanding, strategy selection or application.\n\nEvidence and limitations\nThe 2008 article is a research-informed discussion of cognitive science, not a new controlled classroom trial. Its argument should not be simplified into the claim that critical thinking cannot be taught. Some broad strategies can be explicitly learned, and the degree of transfer depends on the task, knowledge, teaching and practice. More directly relevant to NSW secondary teachers, Willingham's later CESE paper (2019) considers how to explicitly teach critical thinking, while recognising mixed evidence about transfer. The NSW Department of Education's further work on Stage 4 and 5 Science and History emphasises knowledge-rich programs alongside explicit instruction, structured questioning, practice and metacognition. There is no need to choose between knowledge and thinking. Students can build both from the beginning of their learning.\n\nStaff discussion\nDo our tasks assess critical thinking, or simply assume that students possess the necessary background knowledge? Which subject-specific subskills enable students to reason effectively in a particular unit? Where do we model strategies and provide deliberate practice in applying them to unfamiliar examples? What evidence would convince us a student can transfer understanding beyond the original example? Takeaway: Critical thinking should be developed through knowledge, deliberate practice and purposeful reflection. It is not a standalone generic capability.\n\nConnected thinking\nThe Pedagogy Project: An Emerging Framework for Learning LAB — Learn, Apply, Beyond Subskills: The Hidden Architecture of Learning Beyond the Learning Objective From Marks to Action Science Skills — Data & Writing Cognitive Load Theory; Formative Assessment; and How to Appear Smart in a Data-Driven Classroom The Five Ages of the Human Brain Does Seeing Mean Learning? Explore this paper in the Connected Ideas Map.\n\nSources\nWillingham, D. T. (2008). Critical Thinking: Why Is It So Hard to Teach? Arts Education Policy Review , 109(4), 21–32. Original article (DOI) . Reprinted from the Summer 2007 issue of American Educator . Willingham, D. T. (2019). How to teach critical thinking . NSW Department of Education, Centre for Education Statistics and Evaluation. NSW Department of Education. Teaching critical thinking: Exploring implications for Stage 4 and 5 Science and History teaching .",
+    "detailUrl": "idea-critical-thinking-willingham.html",
+    "image": "images/ideas/critical-thinking-willingham.svg",
+    "imageAlt": "Conceptual illustration of interconnected knowledge and a magnifying lens"
   }
 ]

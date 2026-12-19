@@ -1,13 +1,21 @@
 {
-  "version": "1.19",
+  "version": "1.20",
   "released": "2026-12-19",
   "changes": [
-    "Published The Five Ages of the Human Brain, a teacher research brief separating Cambridge’s findings from classroom implications.",
-    "Added the resource to Pedagogy in Practice and Big Ideas, with seven reciprocal connections in the Connected Ideas Map."
+    "Published Critical Thinking: Why Is It So Hard to Teach? as a foundational teacher research brief, with connections to NSW Science teaching and later CESE research.",
+    "Added the brief to Pedagogy in Practice and Big Ideas, with nine reciprocal links in the Connected Ideas Map."
   ],
   "versionPolicy": "Increment the minor integer (1.13 → 1.14 → 1.15) for each batch of new ideas or collection release. Keep individual paper versions separate.",
   "recentPolicy": "All dated resource types; added date preferred, source date for imported archive.",
   "history": [
+    {
+      "version": "1.20",
+      "released": "2026-12-19",
+      "changes": [
+        "Published Critical Thinking: Why Is It So Hard to Teach? as a foundational teacher research brief, with connections to NSW Science teaching and later CESE research.",
+        "Added the brief to Pedagogy in Practice and Big Ideas, with nine reciprocal links in the Connected Ideas Map."
+      ]
+    },
     {
       "version": "1.19",
       "released": "2026-12-19",
