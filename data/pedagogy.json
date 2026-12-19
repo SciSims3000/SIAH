@@ -57,7 +57,8 @@
       "lab",
       "marks",
       "seeing",
-      "billosophy"
+      "billosophy",
+      "five-ages-brain"
     ],
     "order": 0,
     "status": "Published text edition",
@@ -96,7 +97,8 @@
     "related": [
       "objective",
       "marks",
-      "lab"
+      "lab",
+      "five-ages-brain"
     ],
     "order": 2,
     "status": "Preview – full paper under review",
@@ -133,7 +135,8 @@
     "url": null,
     "related": [
       "subskills",
-      "pedagogy"
+      "pedagogy",
+      "five-ages-brain"
     ],
     "order": 3,
     "status": "Preview – full paper under review",
@@ -170,7 +173,8 @@
     "related": [
       "objective",
       "seeing",
-      "pedagogy"
+      "pedagogy",
+      "five-ages-brain"
     ],
     "order": 4,
     "status": "Published text edition",
@@ -249,7 +253,8 @@
     "related": [
       "mc",
       "objective",
-      "ai"
+      "ai",
+      "five-ages-brain"
     ],
     "order": 6,
     "status": "Published text edition",
@@ -289,7 +294,8 @@
     "related": [
       "lab",
       "pedagogy",
-      "marks"
+      "marks",
+      "five-ages-brain"
     ],
     "order": 7,
     "status": "Published text edition",
@@ -1747,7 +1753,8 @@
       "pedagogy",
       "social-class",
       "stoic-students",
-      "billosophy"
+      "billosophy",
+      "five-ages-brain"
     ],
     "order": 46,
     "status": "Resource preview – full publication review outstanding",
@@ -2072,5 +2079,58 @@
     "detailUrl": "idea-billosophy.html",
     "image": "images/ideas/billosophy.svg",
     "imageAlt": "Conceptual illustration for Billosophy"
+  },
+  {
+    "id": "five-ages-brain",
+    "title": "The Five Ages of the Human Brain",
+    "subtitle": "What lifelong brain reorganisation may mean for secondary teachers",
+    "category": "Cognition",
+    "importance": 4,
+    "sourceDate": "2025-11-25",
+    "added": "2026-12-19",
+    "version": "1.0",
+    "type": "Research synthesis",
+    "keywords": [
+      "neuroscience",
+      "brain development",
+      "adolescence",
+      "structural connectivity",
+      "neuroplasticity",
+      "explicit teaching",
+      "scaffolding",
+      "formative assessment",
+      "student agency",
+      "differentiation",
+      "MRI"
+    ],
+    "summary": "A 2025 diffusion MRI study identifies changes in structural brain organisation near ages 9, 32, 66 and 83. This teacher research brief considers implications for scaffolding, explicit teaching, formative assessment and student independence while separating educational interpretation from the study's cross-sectional findings.",
+    "url": "idea-five-ages-brain.html",
+    "related": [
+      "seeing",
+      "lab",
+      "subskills",
+      "teach-good",
+      "marks",
+      "accommodation",
+      "pedagogy"
+    ],
+    "order": 53,
+    "status": "Published teacher research brief",
+    "published": "2026-12-19",
+    "updated": null,
+    "minutes": 5,
+    "collections": [
+      "pedagogy",
+      "big-ideas"
+    ],
+    "audience": [
+      "Teachers"
+    ],
+    "kind": "Paper",
+    "publicationFormat": "Teacher research brief",
+    "fullText": "Executive summary\nA 2025 Cambridge-led study found that the organisation of structural brain networks changes in five broad phases, with estimated transitions near ages 9, 32, 66 and 83. The finding of greatest interest to teachers is the extended period of network reorganisation from late childhood into early adulthood. It invites us to consider how we build independence over time, not to lower expectations or redefine teenagers as incapable. Central proposition: Maintain ambitious learning goals while adapting guidance to the learner's current knowledge, skills and demonstrated independence. The brain study offers developmental context, not evidence that any particular teaching strategy works.\n\nWhat the researchers investigated\nMousley and colleagues (2025) assembled diffusion MRI data from nine datasets spanning birth to 90 years. The larger imaging dataset contained 4,216 observations; the main cross-sectional analysis used a neurotypical subset of 3,802 participants. Diffusion MRI estimates the arrangement of white-matter pathways from the movement of water in tissue. The team used network analysis and dimensionality reduction to identify changes in age-related patterns of structural organisation. Network integration describes how readily different regions are connected through the structural network; segregation describes the clustering of more closely connected regions. These are properties of estimated brain architecture, not direct classroom measures of attention, memory or learning.\n\nFive broad phases\nApproximate age Phase Main pattern Birth–9 Childhood Rapid anatomical development and consolidation of connections; overall network integration decreases. 9–32 Adolescent-like development Connections become more integrated across the brain while local networks become more specialised. 32–66 Adulthood Slower reorganisation, with declining global integration and greater clustering of nearby regions. 66–83 Early ageing Greater network separation; the transition near 66 is comparatively subtle. 83–90 (study range) Late ageing Age-related patterns become less pronounced; evidence is less certain because few older participants were included. The strongest change in the network trajectory occurred around 32. The ages are statistical estimates, not birthdays on which a person's capabilities suddenly change.\n\nImplications for secondary teaching\nThe following are professional discussion proposals informed by the developmental context, not interventions tested by this neuroscience study. Their value should be judged using educational evidence and classroom observations. Teach independence explicitly. Model how to plan a task, monitor progress and self-check. Provide prompts initially, then reduce them as students demonstrate competence. Make cognitive demands visible. Break unfamiliar tasks into meaningful subskills and reconnect those subskills to the whole task. Do not assume a student who struggles with organisation lacks conceptual understanding. Use formative assessment. Gather evidence from all students and use it to decide when to reteach, extend or fade support. Check retention and transfer, rather than relying on apparent engagement. Preserve challenge and differentiation. Provide appropriate adjustments and extension, including for high potential and gifted students. Avoid using age as a proxy for readiness. Build student agency. Offer progressively more complex decisions, opportunities to reflect and meaningful responsibility. Scaffolding is a bridge to independence, not a permanent ceiling.\n\nA science classroom example\nConsider a Year 7 investigation into forces. Start by modelling how to identify variables and organise a fair test. Guide students through a different example, then collect a short independent response. Where the evidence shows readiness, let students design and justify their own investigation. Revisit the same skills in a later context to assess transfer. For some students, the support may be needed for planning but not scientific reasoning; others may be ready for greater complexity immediately. This sequence connects explicit teaching, the LAB structure (Learn, Apply, Beyond) and formative assessment. It is a practical teaching hypothesis, not a neuroscience-derived prescription.\n\nLimitations and neuromyths to avoid\nThe study compared people of different ages rather than tracking individuals across their entire lives. It cannot establish individual developmental trajectories or causality. The analyses were based on a neurotypical subset. Generalisation to individual neurodivergent learners requires care, and the oldest age group was small. Results depend partly on imaging, processing and modelling choices. MRI-derived network statistics do not measure intelligence or classroom achievement directly. Do not conclude that adolescence legally or socially lasts until 32, that all brains mature at that age, that learning stops then, or that adolescents cannot exercise sound judgement. Do not infer a preferred teaching method, learning style or developmental restriction from structural imaging alone.\n\nStaff discussion and reflection\nWhere do we expect independence without explicitly teaching the skills that make it possible? What classroom evidence would justify removing a scaffold or increasing challenge? How can we distinguish difficulties with scientific understanding from difficulties in planning, language or task organisation? Which claims about brain development have been turned into classroom rules without sufficient educational evidence? Takeaway: Develop independence deliberately, maintain high expectations and judge the effectiveness of teaching by evidence of learning. Neurological development is a context for thoughtful teaching, not a timetable for ability.\n\nConnected thinking\nDoes Seeing Mean Learning? — distinguish brain research from classroom evidence. LAB — Learn, Apply, Beyond — move from supported learning towards application and transfer. Subskills: The Hidden Architecture of Learning — diagnose component skills before deciding how to intervene. Cognitive Load Theory and Formative Assessment — adapt cognitive demands and check understanding. From Marks to Action — use classroom evidence to guide targeted responses. Beyond Accommodation — distinguish access and support from lowered expectations. The Pedagogy Project — integrate diagnosis, challenge and teacher judgement. Explore this paper in the Connected Ideas Map.\n\nSources\nMousley, A., Bethlehem, R. A. I., Yeh, F.-C. & Astle, D. E. (2025). Topological turning points across the human lifespan. Nature Communications , 16, 10055. https://doi.org/10.1038/s41467-025-65974-8 (peer-reviewed original research). Lewsey, F. (25/11/2025). Scientists identify five ages of the human brain over a lifetime . University of Cambridge (research news summary).",
+    "detailUrl": "idea-five-ages-brain.html",
+    "image": "images/ideas/five-ages-brain.svg",
+    "imageAlt": "Conceptual illustration of a brain with five connected nodes"
   }
 ]

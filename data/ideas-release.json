@@ -1,13 +1,21 @@
 {
-  "version": "1.18",
-  "released": "2026-12-12",
+  "version": "1.19",
+  "released": "2026-12-19",
   "changes": [
-    "Added text-free 16:9 thematic SVG illustrations to all 53 resource cards immediately above the action buttons.",
-    "Added the original Google Docs link to Billosophy without changing document permissions."
+    "Published The Five Ages of the Human Brain, a teacher research brief separating Cambridge’s findings from classroom implications.",
+    "Added the resource to Pedagogy in Practice and Big Ideas, with seven reciprocal connections in the Connected Ideas Map."
   ],
   "versionPolicy": "Increment the minor integer (1.13 → 1.14 → 1.15) for each batch of new ideas or collection release. Keep individual paper versions separate.",
   "recentPolicy": "All dated resource types; added date preferred, source date for imported archive.",
   "history": [
+    {
+      "version": "1.19",
+      "released": "2026-12-19",
+      "changes": [
+        "Published The Five Ages of the Human Brain, a teacher research brief separating Cambridge’s findings from classroom implications.",
+        "Added the resource to Pedagogy in Practice and Big Ideas, with seven reciprocal connections in the Connected Ideas Map."
+      ]
+    },
     {
       "version": "1.18",
       "released": "2026-12-12",
