@@ -59,7 +59,8 @@
       "seeing",
       "billosophy",
       "five-ages-brain",
-      "critical-thinking-willingham"
+      "critical-thinking-willingham",
+      "four-rs-choice-theory"
     ],
     "order": 0,
     "status": "Published text edition",
@@ -177,7 +178,8 @@
       "seeing",
       "pedagogy",
       "five-ages-brain",
-      "critical-thinking-willingham"
+      "critical-thinking-willingham",
+      "four-rs-choice-theory"
     ],
     "order": 4,
     "status": "Published text edition",
@@ -259,7 +261,8 @@
       "objective",
       "ai",
       "five-ages-brain",
-      "critical-thinking-willingham"
+      "critical-thinking-willingham",
+      "four-rs-choice-theory"
     ],
     "order": 6,
     "status": "Published text edition",
@@ -2121,7 +2124,8 @@
       "marks",
       "accommodation",
       "pedagogy",
-      "critical-thinking-willingham"
+      "critical-thinking-willingham",
+      "four-rs-choice-theory"
     ],
     "order": 53,
     "status": "Published teacher research brief",
@@ -2197,5 +2201,42 @@
     "detailUrl": "idea-critical-thinking-willingham.html",
     "image": "images/ideas/critical-thinking-willingham.svg",
     "imageAlt": "Conceptual illustration of interconnected knowledge and a magnifying lens"
+  },
+  {
+    "id": "four-rs-choice-theory",
+    "title": "Beyond Compliance: Choice Theory, the Four Rs and Self-Regulating Learners",
+    "subtitle": "Structured autonomy and classroom culture",
+    "category": "Cognition",
+    "importance": 4,
+    "sourceDate": "2026-12-22",
+    "version": "1.0",
+    "type": "Professional discussion",
+    "keywords": [
+      "Choice Theory",
+      "classroom management",
+      "student agency",
+      "self-determination"
+    ],
+    "summary": "Connects Glasser’s Choice Theory, Monte Syrie’s Four Rs and research on autonomy support and structure to practical secondary classroom culture.",
+    "url": "idea-four-rs-choice-theory.html",
+    "related": [
+      "pedagogy",
+      "lab",
+      "marks",
+      "five-ages-brain"
+    ],
+    "order": 55,
+    "status": "Published article",
+    "published": "2026-12-22",
+    "updated": null,
+    "minutes": 7,
+    "collections": [
+      "pedagogy"
+    ],
+    "audience": [
+      "Teachers"
+    ],
+    "kind": "Paper",
+    "detailUrl": "idea-four-rs-choice-theory.html"
   }
 ]
