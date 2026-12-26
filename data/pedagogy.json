@@ -2238,5 +2238,46 @@
     ],
     "kind": "Paper",
     "detailUrl": "idea-four-rs-choice-theory.html"
+  },
+  {
+    "id": "hpge-student-success",
+    "title": "The paradox of student success",
+    "subtitle": "When a student earns full marks, how do we know what they learnt?",
+    "category": "Cognition",
+    "importance": 4,
+    "sourceDate": "2026-12-26",
+    "version": "1.0",
+    "type": "Professional discussion",
+    "keywords": [
+      "HPGE",
+      "gifted education",
+      "scaffolding",
+      "Flynn effect",
+      "intellectual independence",
+      "transfer"
+    ],
+    "summary": "Explore how to recognise hidden potential and judge when to step in. Includes a Year 7 ramp investigation, research graphs and a 20-minute faculty review.",
+    "url": "idea-hpge-student-success.html",
+    "related": [
+      "marks",
+      "lab",
+      "four-rs-choice-theory",
+      "five-ages-brain"
+    ],
+    "order": 56,
+    "status": "Published article",
+    "published": "2026-12-26",
+    "updated": null,
+    "minutes": 9,
+    "collections": [
+      "pedagogy"
+    ],
+    "audience": [
+      "Teachers"
+    ],
+    "kind": "Paper",
+    "detailUrl": "idea-hpge-student-success.html",
+    "image": "images/hpge-ramps.png",
+    "imageAlt": "Two ramps of different lengths reaching the same height."
   }
 ]
