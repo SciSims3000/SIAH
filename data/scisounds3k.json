@@ -1,0 +1,4032 @@
+[
+  {
+    "id": "SS3K-001",
+    "title": "Eucalyptus Wind",
+    "categoryId": "01",
+    "category": "Environmental",
+    "subcategory": "Wind",
+    "description": "Moderate breeze with shifting layers of dry leaf rustle.",
+    "durationSeconds": 30,
+    "filename": "SS3K-001_eucalyptus_wind_moderate.mp3",
+    "relativePath": "assets/audio/scisounds3k/01-environmental/SS3K-001_eucalyptus_wind_moderate.mp3",
+    "assetUrl": "https://scisims3000.github.io/SIAH/assets/audio/scisounds3k/01-environmental/SS3K-001_eucalyptus_wind_moderate.mp3",
+    "published": true,
+    "format": "mp3",
+    "sizeBytes": 793676,
+    "sampleRateHz": 48000,
+    "channels": 2,
+    "channelConfiguration": "stereo",
+    "loopable": true,
+    "scientificContext": "Airflow excites leaves and branches. Species and wind speed cannot be inferred from this reconstruction.",
+    "accuracyClassification": "Realistic simulation (unvalidated)",
+    "suggestedApplications": [
+      "Classroom soundscapes",
+      "Mystery Sounds",
+      "Kinematics Drive 3000"
+    ],
+    "curriculumConnections": [
+      "Weather",
+      "Sound",
+      "Australian environments"
+    ],
+    "tags": {
+      "stage": [
+        "7–8",
+        "9–10"
+      ],
+      "topic": [
+        "Weather",
+        "Sound",
+        "Australian environments"
+      ],
+      "workingScientifically": [
+        "Observing",
+        "Evidence evaluation"
+      ],
+      "sourceDate": "27/12/2026",
+      "keywords": [
+        "wind",
+        "bushland",
+        "eucalyptus",
+        "leaves",
+        "outdoors"
+      ]
+    },
+    "generationMethod": "OpenAI Sound, original text-to-audio",
+    "originalGenerationPrompt": "Moderate wind moving through eucalyptus leaves in Australian bushland. Natural variations, soft airy gusts and textured fluttering narrow leaves in a broad stereo field, sheltered microphone. No birds, insects, voices, traffic or microphone buffeting. Realistic isolated sound effect. No music, speech or cinematic effects. Continuous loop, already active at start and through end, matching intensity at seam, no fades.",
+    "generationSeconds": 32,
+    "processing": "Stereo, filtered low gusts and 2 s overlap.",
+    "source": "Generated for SciSounds3K without external recordings.",
+    "usage": "Intended for SIAH, SciSims and classroom reuse. No third-party licence assigned. Illustrative audio only.",
+    "created": "27/12/2026",
+    "modified": "27/12/2026",
+    "version": "0.1.0",
+    "qualityAssessment": {
+      "automated": {
+        "integratedLUFS": -22.98,
+        "truePeakDBTP": -8.05,
+        "peakDBFS": -8.119,
+        "clippedSamples": 0,
+        "decodedFrames": 1440000,
+        "peakTimeSeconds": 3.991,
+        "quietest100msDBFS": -31.677,
+        "mp3JoinStepDBFS": -45.492,
+        "mp3JoinLevelDifferenceDB": 0.18,
+        "wavJoinStepDBFS": -65.204,
+        "wavJoinLevelDifferenceDB": 0.17
+      },
+      "listeningReview": "Convincing shifts in intensity. A few gusts sound rain-like. The species is a prompt detail.",
+      "subjectiveSuitabilityOutOf10": 7.5,
+      "browserPlayback": "Untested"
+    },
+    "approvalStatus": "Approved",
+    "master": {
+      "filename": "SS3K-001_eucalyptus_wind_moderate.wav",
+      "sizeBytes": 5760044,
+      "format": "PCM16 WAV"
+    },
+    "sha256": "9a6491e268c8a625c2c150820b7256d8b85eb280546b8296dec0b52cb2c3d062"
+  },
+  {
+    "id": "SS3K-002",
+    "title": "Bubbling Flask",
+    "categoryId": "03",
+    "category": "Chemical",
+    "subcategory": "Bubbling",
+    "description": "Small uneven clusters of bubbles in a resonant vessel.",
+    "durationSeconds": 15,
+    "filename": "SS3K-002_bubbling_flask.mp3",
+    "relativePath": "assets/audio/scisounds3k/03-chemical/SS3K-002_bubbling_flask.mp3",
+    "assetUrl": "https://scisims3000.github.io/SIAH/assets/audio/scisounds3k/03-chemical/SS3K-002_bubbling_flask.mp3",
+    "published": true,
+    "format": "mp3",
+    "sizeBytes": 185468,
+    "sampleRateHz": 48000,
+    "channels": 1,
+    "channelConfiguration": "mono",
+    "loopable": true,
+    "scientificContext": "Gas bubbles can form during boiling or a reaction. Sound alone cannot establish the cause.",
+    "accuracyClassification": "Realistic simulation (unvalidated)",
+    "suggestedApplications": [
+      "Laboratory simulations",
+      "Mystery Sounds",
+      "The Silent Station"
+    ],
+    "curriculumConnections": [
+      "Chemical change",
+      "States of matter",
+      "Sound"
+    ],
+    "tags": {
+      "stage": [
+        "7–8",
+        "9–10"
+      ],
+      "topic": [
+        "Chemical change",
+        "States of matter",
+        "Sound"
+      ],
+      "workingScientifically": [
+        "Observing",
+        "Evidence evaluation"
+      ],
+      "sourceDate": "27/12/2026",
+      "keywords": [
+        "glass",
+        "liquid",
+        "gas",
+        "bubbles",
+        "flask"
+      ]
+    },
+    "generationMethod": "OpenAI Sound, original text-to-audio",
+    "originalGenerationPrompt": "Liquid gently bubbling inside a single glass laboratory flask. Small irregular individual bubbles breaking softly throughout with subtle hollow glass resonance. Close clean perspective. No pouring, background activity or voices. Realistic isolated sound effect. No music, speech or cinematic effects. Continuous loop, already active at start and through end, matching intensity at seam, no fades.",
+    "generationSeconds": 16,
+    "processing": "Mono, controlled peaks, softened background, patched a clink using earlier bubbles and applied 1 s overlap.",
+    "source": "Generated for SciSounds3K without external recordings.",
+    "usage": "Intended for SIAH, SciSims and classroom reuse. No third-party licence assigned. Illustrative audio only.",
+    "created": "27/12/2026",
+    "modified": "27/12/2026",
+    "version": "0.1.0",
+    "qualityAssessment": {
+      "automated": {
+        "integratedLUFS": -27.41,
+        "truePeakDBTP": -2.34,
+        "peakDBFS": -2.716,
+        "clippedSamples": 0,
+        "decodedFrames": 720000,
+        "peakTimeSeconds": 11.1674,
+        "quietest100msDBFS": -58.847,
+        "mp3JoinStepDBFS": -46.739,
+        "mp3JoinLevelDifferenceDB": 0.01,
+        "wavJoinStepDBFS": -45.498,
+        "wavJoinLevelDifferenceDB": 0.08
+      },
+      "listeningReview": "Distinct plops with quiet gaps. A brief background swell and some ticks weaken the impression of an isolated flask.",
+      "subjectiveSuitabilityOutOf10": 6.5,
+      "browserPlayback": "Untested"
+    },
+    "approvalStatus": "Approved",
+    "master": {
+      "filename": "SS3K-002_bubbling_flask.wav",
+      "sizeBytes": 1440044,
+      "format": "PCM16 WAV"
+    },
+    "sha256": "d73142d44583fcf17571c2b593b7d75113bd0128b4c7df625653e7a955805ecb"
+  },
+  {
+    "id": "SS3K-003",
+    "title": "Distant Industrial Machinery",
+    "categoryId": "07",
+    "category": "Atmospheric",
+    "subcategory": "Distant machinery",
+    "description": "Low motor rumble with muffled knocks and a distant metallic whirr.",
+    "durationSeconds": 30,
+    "filename": "SS3K-003_distant_industrial_machinery.mp3",
+    "relativePath": "assets/audio/scisounds3k/07-atmospheric/SS3K-003_distant_industrial_machinery.mp3",
+    "assetUrl": "https://scisims3000.github.io/SIAH/assets/audio/scisounds3k/07-atmospheric/SS3K-003_distant_industrial_machinery.mp3",
+    "published": true,
+    "format": "mp3",
+    "sizeBytes": 333836,
+    "sampleRateHz": 48000,
+    "channels": 1,
+    "channelConfiguration": "mono",
+    "loopable": true,
+    "scientificContext": "Models reduced high frequencies behind a barrier. No wall thickness or transmission loss was measured.",
+    "accuracyClassification": "Artistic interpretation",
+    "suggestedApplications": [
+      "The Silent Station",
+      "Mystery Sounds"
+    ],
+    "curriculumConnections": [
+      "Sound transmission",
+      "Vibration"
+    ],
+    "tags": {
+      "stage": [
+        "7–8",
+        "9–10"
+      ],
+      "topic": [
+        "Sound transmission",
+        "Vibration"
+      ],
+      "workingScientifically": [
+        "Observing",
+        "Evidence evaluation"
+      ],
+      "sourceDate": "27/12/2026",
+      "keywords": [
+        "industrial",
+        "machinery",
+        "concrete",
+        "rumble",
+        "facility"
+      ]
+    },
+    "generationMethod": "OpenAI Sound, original text-to-audio",
+    "originalGenerationPrompt": "Distant heavy industrial machinery running behind thick concrete walls in an empty research facility. Deep muted motor rumble with faint uneven metallic movements far away, treble attenuated by walls. Subtle spacious stereo reflections. No alarms, voices or musical tones. Realistic isolated sound effect. No music, speech or cinematic effects. Continuous loop, already active at start and through end, matching intensity at seam, no fades.",
+    "generationSeconds": 32,
+    "processing": "Mono, filtered sub-bass and 2 s overlap.",
+    "source": "Generated for SciSounds3K without external recordings.",
+    "usage": "Intended for SIAH, SciSims and classroom reuse. No third-party licence assigned. Illustrative audio only.",
+    "created": "27/12/2026",
+    "modified": "27/12/2026",
+    "version": "0.1.0",
+    "qualityAssessment": {
+      "automated": {
+        "integratedLUFS": -22.99,
+        "truePeakDBTP": -4.18,
+        "peakDBFS": -4.183,
+        "clippedSamples": 0,
+        "decodedFrames": 1440000,
+        "peakTimeSeconds": 4.0582,
+        "quietest100msDBFS": -24.753,
+        "mp3JoinStepDBFS": -55.265,
+        "mp3JoinLevelDifferenceDB": 0.39,
+        "wavJoinStepDBFS": -200.0,
+        "wavJoinLevelDifferenceDB": 0.36
+      },
+      "listeningReview": "Strong sense of distance. Low rumble dominates the metallic rhythm. Check audibility on small speakers.",
+      "subjectiveSuitabilityOutOf10": 8.5,
+      "browserPlayback": "Untested"
+    },
+    "approvalStatus": "Approved",
+    "master": {
+      "filename": "SS3K-003_distant_industrial_machinery.wav",
+      "sizeBytes": 2880044,
+      "format": "PCM16 WAV"
+    },
+    "sha256": "35270ed1fe88533000c3b016929feeaa63b99082175d49c4f460fd1f54ed4090"
+  },
+  {
+    "id": "SS3K-004",
+    "title": "Glass Beaker",
+    "categoryId": "04",
+    "category": "Laboratory",
+    "subcategory": "Glassware",
+    "description": "Single damped contact of a partly filled glass beaker on a hard bench.",
+    "durationSeconds": 3,
+    "filename": "SS3K-004_glass_beaker.mp3",
+    "relativePath": "assets/audio/scisounds3k/04-laboratory/SS3K-004_glass_beaker.mp3",
+    "assetUrl": "https://scisims3000.github.io/SIAH/assets/audio/scisounds3k/04-laboratory/SS3K-004_glass_beaker.mp3",
+    "published": false,
+    "format": "mp3",
+    "sizeBytes": 14996,
+    "sampleRateHz": 48000,
+    "channels": 1,
+    "channelConfiguration": "mono",
+    "loopable": false,
+    "scientificContext": "Impact excites glass vibrations. Vessel geometry and bench material affect the decay.",
+    "accuracyClassification": "Realistic simulation (unvalidated)",
+    "suggestedApplications": [
+      "Laboratory simulations",
+      "Mystery Sounds",
+      "The Silent Station"
+    ],
+    "curriculumConnections": [
+      "Resonance",
+      "Materials"
+    ],
+    "tags": {
+      "stage": [
+        "7–8",
+        "9–10"
+      ],
+      "topic": [
+        "Resonance",
+        "Materials"
+      ],
+      "workingScientifically": [
+        "Observing",
+        "Evidence evaluation"
+      ],
+      "sourceDate": "27/12/2026",
+      "keywords": [
+        "beaker",
+        "glass",
+        "bench",
+        "impact"
+      ]
+    },
+    "generationMethod": "OpenAI Sound, original text-to-audio",
+    "originalGenerationPrompt": "Single realistic dry Foley sound: a hand sets a half-full 500 mL flat-bottomed glass lab beaker gently on a hard laminate countertop once. Soft solid low hollow clunk of the wide base landing flat, immediately damped by the hand and water, a tiny glassy edge at the attack only. Close mic. One contact near the beginning then quiet. No bell ping, no ringing, no tapping the rim, no sloshing, no second movement, no music, speech or background.",
+    "generationSeconds": 3,
+    "processing": "New take mixed with a short damped attack from v0.1.0 and simulated bench resonance. Mono. Original take marked Requires revision.",
+    "source": "Generated for SciSounds3K without external recordings.",
+    "usage": "Intended for SIAH, SciSims and classroom reuse. No third-party licence assigned. Illustrative audio only.",
+    "created": "27/12/2026",
+    "modified": "27/12/2026",
+    "version": "0.1.1",
+    "qualityAssessment": {
+      "automated": {
+        "integratedLUFS": -28.45,
+        "truePeakDBTP": -2.49,
+        "peakDBFS": -2.504,
+        "clippedSamples": 0,
+        "decodedFrames": 144000,
+        "peakTimeSeconds": 0.0575,
+        "quietest100msDBFS": -200.0
+      },
+      "listeningReview": "Shorter and less bell-like. Still a hollow pop. Awaiting review.",
+      "subjectiveSuitabilityOutOf10": 6.5,
+      "browserPlayback": "Untested"
+    },
+    "approvalStatus": "Under review",
+    "master": {
+      "filename": "SS3K-004_glass_beaker.wav",
+      "sizeBytes": 288044,
+      "format": "PCM16 WAV"
+    },
+    "sha256": "aa876b1ec094dd593526088eff76a0373bce8d1b97c0ed7569eeabce94194369",
+    "previousGenerationPrompt": "Exactly one glass laboratory beaker placed gently onto a hard lab bench at 0.12 seconds. Single small glass base contact with a short delicate natural glass ring decaying into quiet. Dry close microphone, no second impact, no scrape, no background activity. Realistic isolated sound effect. No music, speech or cinematic effects."
+  },
+  {
+    "id": "SS3K-005",
+    "title": "Laboratory Power Switch",
+    "categoryId": "04",
+    "category": "Laboratory",
+    "subcategory": "Switches",
+    "description": "Single firm mechanical snap with a short spring tail.",
+    "durationSeconds": 2,
+    "filename": "SS3K-005_laboratory_power_switch.mp3",
+    "relativePath": "assets/audio/scisounds3k/04-laboratory/SS3K-005_laboratory_power_switch.mp3",
+    "assetUrl": "https://scisims3000.github.io/SIAH/assets/audio/scisounds3k/04-laboratory/SS3K-005_laboratory_power_switch.mp3",
+    "published": true,
+    "format": "mp3",
+    "sizeBytes": 21020,
+    "sampleRateHz": 48000,
+    "channels": 1,
+    "channelConfiguration": "mono",
+    "loopable": false,
+    "scientificContext": "Mechanical motion makes the click. It cannot establish that current flows.",
+    "accuracyClassification": "Realistic simulation (unvalidated)",
+    "suggestedApplications": [
+      "The Silent Station",
+      "Circuit simulations",
+      "Mystery Sounds"
+    ],
+    "curriculumConnections": [
+      "Electric circuits",
+      "Energy transfers"
+    ],
+    "tags": {
+      "stage": [
+        "7–8",
+        "9–10"
+      ],
+      "topic": [
+        "Electric circuits",
+        "Energy transfers"
+      ],
+      "workingScientifically": [
+        "Observing",
+        "Evidence evaluation"
+      ],
+      "sourceDate": "27/12/2026",
+      "keywords": [
+        "power",
+        "switch",
+        "spring",
+        "click",
+        "toggle"
+      ]
+    },
+    "generationMethod": "OpenAI Sound, original text-to-audio",
+    "originalGenerationPrompt": "Exactly one heavy mechanical laboratory power toggle switch activated at 0.12 seconds. Firm compact mechanical snap with a subtle internal spring settling immediately, decaying into quiet. Close dry perspective. No second action, hum, other activity or voices. Realistic isolated sound effect. No music, speech or cinematic effects.",
+    "generationSeconds": 2,
+    "processing": "Mono, filtered low noise and moved contact towards the start.",
+    "source": "Generated for SciSounds3K without external recordings.",
+    "usage": "Intended for SIAH, SciSims and classroom reuse. No third-party licence assigned. Illustrative audio only.",
+    "created": "27/12/2026",
+    "modified": "27/12/2026",
+    "version": "0.1.0",
+    "qualityAssessment": {
+      "automated": {
+        "integratedLUFS": -25.85,
+        "truePeakDBTP": -2.33,
+        "peakDBFS": -2.335,
+        "clippedSamples": 0,
+        "decodedFrames": 96000,
+        "peakTimeSeconds": 0.0431,
+        "quietest100msDBFS": -200.0
+      },
+      "listeningReview": "Clear, fast action and short mechanical decay. Suitable for immediate feedback.",
+      "subjectiveSuitabilityOutOf10": 9,
+      "browserPlayback": "Untested"
+    },
+    "approvalStatus": "Approved",
+    "master": {
+      "filename": "SS3K-005_laboratory_power_switch.wav",
+      "sizeBytes": 192044,
+      "format": "PCM16 WAV"
+    },
+    "sha256": "c9c7de3cede10dbb7a47c219c7c74b03316981e02d4d43feb509a9026ab1b1c1"
+  },
+  {
+    "id": "SS3K-006",
+    "title": "Fluorescent Light Hum",
+    "categoryId": "04",
+    "category": "Laboratory",
+    "subcategory": "Laboratory ambience",
+    "description": "Soft electrical buzz from an older fluorescent light fitting.",
+    "durationSeconds": 20,
+    "filename": "SS3K-006_fluorescent_light_hum.mp3",
+    "relativePath": "assets/audio/scisounds3k/04-laboratory/SS3K-006_fluorescent_light_hum.mp3",
+    "assetUrl": "https://scisims3000.github.io/SIAH/assets/audio/scisounds3k/04-laboratory/SS3K-006_fluorescent_light_hum.mp3",
+    "published": true,
+    "format": "mp3",
+    "sizeBytes": 222572,
+    "sampleRateHz": 48000,
+    "channels": 1,
+    "channelConfiguration": "mono",
+    "loopable": true,
+    "scientificContext": "Illustrates a steady hum with a dominant 100 Hz component. Simulated, not calibrated.",
+    "accuracyClassification": "Realistic simulation (unvalidated)",
+    "suggestedApplications": [
+      "The Silent Station",
+      "Laboratory simulations",
+      "Mystery Sounds"
+    ],
+    "curriculumConnections": [
+      "Sound",
+      "Electricity"
+    ],
+    "tags": {
+      "stage": [
+        "7–8",
+        "9–10"
+      ],
+      "topic": [
+        "Sound",
+        "Electricity"
+      ],
+      "workingScientifically": [
+        "Observing",
+        "Analysing data"
+      ],
+      "sourceDate": "27/12/2026",
+      "keywords": [
+        "hum",
+        "fluorescent",
+        "light",
+        "ballast",
+        "electrical",
+        "laboratory"
+      ]
+    },
+    "generationMethod": "OpenAI Sound, original text-to-audio",
+    "originalGenerationPrompt": "Realistic isolated room recording of an older fluorescent laboratory ceiling light fitting with a magnetic ballast in Australia, a quiet steady electrical buzz with a faint textured 100 Hz hum and fine higher harmonics, heard from two metres below. Very slight natural fluctuations. Already running from beginning to end, constant level for a seamless loop. No switch sound, clicks, voices, fans, music, dramatic drones or fades.",
+    "generationSeconds": 22,
+    "processing": "Mono, filtered below 40 Hz, shifted 120 Hz to 100 Hz by resampling, crossfaded 1 s and adjusted gain.",
+    "source": "Generated for SciSounds3K without external recordings.",
+    "usage": "Intended for SIAH, SciSims and classroom reuse. No third-party licence assigned. Illustrative audio only.",
+    "created": "27/12/2026",
+    "modified": "27/12/2026",
+    "version": "0.1.0",
+    "qualityAssessment": {
+      "automated": {
+        "integratedLUFS": -25.99,
+        "truePeakDBTP": -15.04,
+        "peakDBFS": -15.086,
+        "clippedSamples": 0,
+        "decodedFrames": 960000,
+        "peakTimeSeconds": 19.0164,
+        "quietest100msDBFS": -26.622,
+        "mp3JoinStepDBFS": -72.169,
+        "mp3JoinLevelDifferenceDB": 0.11,
+        "wavJoinStepDBFS": -70.309,
+        "wavJoinLevelDifferenceDB": 0.11
+      },
+      "listeningReview": "Steady low buzz with subtle fluctuations. No obvious break at the join.",
+      "subjectiveSuitabilityOutOf10": 8,
+      "browserPlayback": "Untested"
+    },
+    "approvalStatus": "Approved",
+    "master": {
+      "filename": "SS3K-006_fluorescent_light_hum.wav",
+      "sizeBytes": 1920044,
+      "format": "PCM16 WAV"
+    },
+    "sha256": "9922168d4e8e89e12a1645483d306b1c8c7f26781b7ae6314a9b7ffafed1eae4"
+  },
+  {
+    "id": "SS3K-007",
+    "title": "Steel door transition",
+    "categoryId": "05",
+    "category": "Mechanical",
+    "subcategory": "Doors",
+    "description": "Two metallic clunks separated by a short pause..",
+    "durationSeconds": 2.6,
+    "filename": "SS3K-007_steel_door_open.mp3",
+    "relativePath": "assets/audio/scisounds3k/05-mechanical/SS3K-007_steel_door_open.mp3",
+    "assetUrl": "https://scisims3000.github.io/SIAH/assets/audio/scisounds3k/05-mechanical/SS3K-007_steel_door_open.mp3",
+    "published": true,
+    "format": "mp3",
+    "sizeBytes": 28916,
+    "sampleRateHz": 48000,
+    "channels": 1,
+    "channelConfiguration": "mono",
+    "loopable": false,
+    "scientificContext": "Friction in a hinge can produce a creak.",
+    "accuracyClassification": "Realistic simulation (unvalidated)",
+    "suggestedApplications": [
+      "The Silent Station",
+      "Mystery Sounds"
+    ],
+    "curriculumConnections": [
+      "Forces"
+    ],
+    "tags": {
+      "stage": [
+        "7–8",
+        "9–10"
+      ],
+      "topic": [
+        "Forces"
+      ],
+      "workingScientifically": [
+        "Observing"
+      ],
+      "sourceDate": "27/12/2026",
+      "keywords": [
+        "door",
+        "steel",
+        "latch",
+        "hinge",
+        "The Silent Station"
+      ]
+    },
+    "generationMethod": "OpenAI Sound, original text-to-audio",
+    "originalGenerationPrompt": "A heavy steel security door opens once. Latch retracts with a clack, hinges turn with a short low creak, then soft stop. Heard at arm’s length indoors. No closing or footsteps. Isolated realistic sound effect. No music, voices, other activity or cinematic effects. Start promptly, leave a natural quiet tail.",
+    "generationSeconds": 4,
+    "processing": "High-pass filter at 32 Hz, gain adjustment, trim and short edge fades.",
+    "source": "Generated for SciSounds3K without external recordings.",
+    "usage": "Intended for SIAH, SciSims and classroom reuse. No third-party licence assigned. Illustrative audio only.",
+    "created": "27/12/2026",
+    "modified": "27/12/2026",
+    "version": "0.1.0",
+    "qualityAssessment": {
+      "automated": {
+        "integratedLUFS": -25.51,
+        "truePeakDBTP": -2.5,
+        "peakDBFS": -2.525,
+        "clippedSamples": 0,
+        "decodedFrames": 124800,
+        "peakTimeSeconds": 0.1602,
+        "quietest100msDBFS": -74.913
+      },
+      "listeningReview": "Two distinct clunks suggest a complete door transition.",
+      "subjectiveSuitabilityOutOf10": 7.5,
+      "browserPlayback": "Untested"
+    },
+    "approvalStatus": "Approved",
+    "master": {
+      "filename": "SS3K-007_steel_door_open.wav",
+      "sizeBytes": 249644,
+      "format": "PCM16 WAV"
+    },
+    "sha256": "c60180858149855bcea4c54fdfa388dd6d8133647315b4317fea179dba5969ca",
+    "gameTrigger": "Trigger on a confirmed room transition."
+  },
+  {
+    "id": "SS3K-008",
+    "title": "Ventilation duct",
+    "categoryId": "07",
+    "category": "Atmospheric",
+    "subcategory": "Ventilation",
+    "description": "Steady soft diffuse air rushing through a large ceiling ventilation grille, gentle dry turbulent airflow, subtle spatial reflections in an empty facility.",
+    "durationSeconds": 20.0,
+    "filename": "SS3K-008_ventilation_duct.mp3",
+    "relativePath": "assets/audio/scisounds3k/07-atmospheric/SS3K-008_ventilation_duct.mp3",
+    "assetUrl": "https://scisims3000.github.io/SIAH/assets/audio/scisounds3k/07-atmospheric/SS3K-008_ventilation_duct.mp3",
+    "published": true,
+    "format": "mp3",
+    "sizeBytes": 439004,
+    "sampleRateHz": 48000,
+    "channels": 2,
+    "channelConfiguration": "stereo",
+    "loopable": true,
+    "scientificContext": "A fan transfers energy to moving air.",
+    "accuracyClassification": "Realistic simulation (unvalidated)",
+    "suggestedApplications": [
+      "The Silent Station",
+      "Mystery Sounds"
+    ],
+    "curriculumConnections": [
+      "Energy transfers"
+    ],
+    "tags": {
+      "stage": [
+        "7–8",
+        "9–10"
+      ],
+      "topic": [
+        "Energy transfers"
+      ],
+      "workingScientifically": [
+        "Observing"
+      ],
+      "sourceDate": "27/12/2026",
+      "keywords": [
+        "airflow",
+        "duct",
+        "ventilation",
+        "life support",
+        "The Silent Station"
+      ]
+    },
+    "generationMethod": "OpenAI Sound, original text-to-audio",
+    "originalGenerationPrompt": "Steady soft diffuse air rushing through a large ceiling ventilation grille, gentle dry turbulent airflow, subtle spatial reflections in an empty facility. No prominent pitched motor whine, no gusts or rattles. Stereo. Isolated realistic sound effect. No music, voices, other activity or cinematic effects. Already running throughout. Match start and end for seamless looping, no fade.",
+    "generationSeconds": 22,
+    "processing": "High-pass filter at 32 Hz, gain adjustment, 1 s crossfade and loop alignment.",
+    "source": "Generated for SciSounds3K without external recordings.",
+    "usage": "Intended for SIAH, SciSims and classroom reuse. No third-party licence assigned. Illustrative audio only.",
+    "created": "27/12/2026",
+    "modified": "27/12/2026",
+    "version": "0.1.0",
+    "qualityAssessment": {
+      "automated": {
+        "integratedLUFS": -25.0,
+        "truePeakDBTP": -13.55,
+        "peakDBFS": -13.55,
+        "clippedSamples": 0,
+        "decodedFrames": 960000,
+        "peakTimeSeconds": 4.4946,
+        "quietest100msDBFS": -28.168,
+        "mp3JoinStepDBFS": -50.932,
+        "mp3JoinLevelDifferenceDB": 0.13,
+        "wavJoinStepDBFS": -49.803,
+        "wavJoinLevelDifferenceDB": 0.13
+      },
+      "listeningReview": "Soft spatial airflow with a faint fluctuation. Smooth join.",
+      "subjectiveSuitabilityOutOf10": 8,
+      "browserPlayback": "Untested"
+    },
+    "approvalStatus": "Approved",
+    "master": {
+      "filename": "SS3K-008_ventilation_duct.wav",
+      "sizeBytes": 3840044,
+      "format": "PCM16 WAV"
+    },
+    "sha256": "59ce15e2852a9a281af62e35685fbbfc26b5ce87de64681148b81f2ec4318f5b",
+    "gameTrigger": "Fade in indoors while life support runs."
+  },
+  {
+    "id": "SS3K-009",
+    "title": "Boot on concrete",
+    "categoryId": "05",
+    "category": "Mechanical",
+    "subcategory": "Footsteps",
+    "description": "A work boot landing heel first, followed by softer sole contact and a brief tread scuff.",
+    "durationSeconds": 0.9,
+    "filename": "SS3K-009_boot_step_concrete.mp3",
+    "relativePath": "assets/audio/scisounds3k/05-mechanical/SS3K-009_boot_step_concrete.mp3",
+    "assetUrl": "https://scisims3000.github.io/SIAH/assets/audio/scisounds3k/05-mechanical/SS3K-009_boot_step_concrete.mp3",
+    "published": true,
+    "format": "mp3",
+    "sizeBytes": 9932,
+    "sampleRateHz": 48000,
+    "channels": 1,
+    "channelConfiguration": "mono",
+    "loopable": false,
+    "scientificContext": "The sole and floor vibrate on contact.",
+    "accuracyClassification": "Realistic simulation (unvalidated)",
+    "suggestedApplications": [
+      "The Silent Station",
+      "Mystery Sounds"
+    ],
+    "curriculumConnections": [
+      "Forces"
+    ],
+    "tags": {
+      "stage": [
+        "7–8",
+        "9–10"
+      ],
+      "topic": [
+        "Forces"
+      ],
+      "workingScientifically": [
+        "Observing"
+      ],
+      "sourceDate": "27/12/2026",
+      "keywords": [
+        "footstep",
+        "boot",
+        "concrete",
+        "walking",
+        "The Silent Station"
+      ]
+    },
+    "generationMethod": "OpenAI Sound, original text-to-audio",
+    "originalGenerationPrompt": "Close dry Foley recording of a person walking naturally in leather work boots with firm tread on slightly dusty rough concrete indoors. Four separated walking footsteps at an easy pace. Crisp heel tack followed very quickly by the softer forefoot slap, audible gritty rubber scuff and subtle leather flex as weight rolls through each step. Emphasise textured midrange, light agile steps. No bassy thumping, stomping, gravel, echoes, music, voices or other sounds.",
+    "generationSeconds": 3.5,
+    "processing": "Two contacts from the same take layered 96 ms apart. Reduced bass, emphasised tread texture and tapered the tail.",
+    "source": "Generated for SciSounds3K without external recordings.",
+    "usage": "Intended for SIAH, SciSims and classroom reuse. No third-party licence assigned. Illustrative audio only.",
+    "created": "27/12/2026",
+    "modified": "27/12/2026",
+    "version": "0.1.1",
+    "qualityAssessment": {
+      "automated": {
+        "integratedLUFS": -25.65,
+        "truePeakDBTP": -2.49,
+        "peakDBFS": -2.493,
+        "clippedSamples": 0,
+        "decodedFrames": 43200,
+        "peakTimeSeconds": 0.0812,
+        "quietest100msDBFS": -200.0
+      },
+      "listeningReview": "Clearer foot roll and short scuff. Identical repeated steps sound regular at fixed intervals.",
+      "subjectiveSuitabilityOutOf10": 8,
+      "browserPlayback": "Untested"
+    },
+    "approvalStatus": "Approved",
+    "master": {
+      "filename": "SS3K-009_boot_step_concrete.wav",
+      "sizeBytes": 86444,
+      "format": "PCM16 WAV"
+    },
+    "sha256": "8f775d552cdd536f0ddbacd404f6b8d5f4db118dcfbe63a7b41b0506610c4c2b",
+    "gameTrigger": "Trigger by distance travelled on hard floors. Vary gain slightly between steps.",
+    "previousGenerationPrompt": "One single walking footfall of a rubber-soled work boot on dry interior concrete, heel to toe in one short soft thud near the start. Close perspective, no other steps or movement. Isolated realistic sound effect. No music, voices, other activity or cinematic effects. Start promptly, leave a natural quiet tail."
+  },
+  {
+    "id": "SS3K-010",
+    "title": "Power contactor",
+    "categoryId": "04",
+    "category": "Laboratory",
+    "subcategory": "Electrical equipment",
+    "description": "A large electromagnetic contactor engages once inside a metal electrical cabinet with a decisive double-layered thunk and a very brief steel panel vibration.",
+    "durationSeconds": 1.0,
+    "filename": "SS3K-010_power_contactor.mp3",
+    "relativePath": "assets/audio/scisounds3k/04-laboratory/SS3K-010_power_contactor.mp3",
+    "assetUrl": "https://scisims3000.github.io/SIAH/assets/audio/scisounds3k/04-laboratory/SS3K-010_power_contactor.mp3",
+    "published": true,
+    "format": "mp3",
+    "sizeBytes": 12284,
+    "sampleRateHz": 48000,
+    "channels": 1,
+    "channelConfiguration": "mono",
+    "loopable": false,
+    "scientificContext": "A mechanical contact does not confirm current flow.",
+    "accuracyClassification": "Realistic simulation (unvalidated)",
+    "suggestedApplications": [
+      "The Silent Station",
+      "Mystery Sounds"
+    ],
+    "curriculumConnections": [
+      "Electric circuits"
+    ],
+    "tags": {
+      "stage": [
+        "7–8",
+        "9–10"
+      ],
+      "topic": [
+        "Electric circuits"
+      ],
+      "workingScientifically": [
+        "Observing"
+      ],
+      "sourceDate": "27/12/2026",
+      "keywords": [
+        "relay",
+        "contactor",
+        "power",
+        "standby",
+        "The Silent Station"
+      ]
+    },
+    "generationMethod": "OpenAI Sound, original text-to-audio",
+    "originalGenerationPrompt": "A large electromagnetic contactor engages once inside a metal electrical cabinet with a decisive double-layered thunk and a very brief steel panel vibration. Close up. No arcs or sustained buzz. Isolated realistic sound effect. No music, voices, other activity or cinematic effects. Start promptly, leave a natural quiet tail.",
+    "generationSeconds": 1.5,
+    "processing": "High-pass filter at 32 Hz, gain adjustment, trim and short edge fades.",
+    "source": "Generated for SciSounds3K without external recordings.",
+    "usage": "Intended for SIAH, SciSims and classroom reuse. No third-party licence assigned. Illustrative audio only.",
+    "created": "27/12/2026",
+    "modified": "27/12/2026",
+    "version": "0.1.0",
+    "qualityAssessment": {
+      "automated": {
+        "integratedLUFS": -24.34,
+        "truePeakDBTP": -3.51,
+        "peakDBFS": -4.004,
+        "clippedSamples": 0,
+        "decodedFrames": 48000,
+        "peakTimeSeconds": 0.123,
+        "quietest100msDBFS": -57.99
+      },
+      "listeningReview": "Strong double mechanical impact.",
+      "subjectiveSuitabilityOutOf10": 8,
+      "browserPlayback": "Untested"
+    },
+    "approvalStatus": "Approved",
+    "master": {
+      "filename": "SS3K-010_power_contactor.wav",
+      "sizeBytes": 96044,
+      "format": "PCM16 WAV"
+    },
+    "sha256": "07fd5e899e5b71ee975bd63100e2bb91fd8f615fba17ce76441503be5a99cecb",
+    "gameTrigger": "Use when the power panel changes a circuit state."
+  },
+  {
+    "id": "SS3K-011",
+    "title": "Microscope objective change",
+    "categoryId": "04",
+    "category": "Laboratory",
+    "subcategory": "Microscopes",
+    "description": "Quiet close-up mechanical Foley of a microscope revolving nosepiece turned one position by hand.",
+    "durationSeconds": 0.8,
+    "filename": "SS3K-011_microscope_objective.mp3",
+    "relativePath": "assets/audio/scisounds3k/04-laboratory/SS3K-011_microscope_objective.mp3",
+    "assetUrl": "https://scisims3000.github.io/SIAH/assets/audio/scisounds3k/04-laboratory/SS3K-011_microscope_objective.mp3",
+    "published": true,
+    "format": "mp3",
+    "sizeBytes": 9308,
+    "sampleRateHz": 48000,
+    "channels": 1,
+    "channelConfiguration": "mono",
+    "loopable": false,
+    "scientificContext": "A detent locates the objective in the optical path.",
+    "accuracyClassification": "Realistic simulation (unvalidated)",
+    "suggestedApplications": [
+      "The Silent Station",
+      "Mystery Sounds"
+    ],
+    "curriculumConnections": [
+      "Magnification"
+    ],
+    "tags": {
+      "stage": [
+        "7–8",
+        "9–10"
+      ],
+      "topic": [
+        "Magnification"
+      ],
+      "workingScientifically": [
+        "Observing"
+      ],
+      "sourceDate": "27/12/2026",
+      "keywords": [
+        "objective",
+        "microscope",
+        "lens",
+        "detent",
+        "The Silent Station"
+      ]
+    },
+    "generationMethod": "OpenAI Sound, original text-to-audio",
+    "originalGenerationPrompt": "Quiet close-up mechanical Foley of a microscope revolving nosepiece turned one position by hand. Short soft friction of a precision metal bearing followed by one small crisp spring detent click. No motors. Isolated realistic sound effect. No music, voices, other activity or cinematic effects. Start promptly, leave a natural quiet tail.",
+    "generationSeconds": 1.5,
+    "processing": "High-pass filter at 32 Hz, gain adjustment, trim and short edge fades.",
+    "source": "Generated for SciSounds3K without external recordings.",
+    "usage": "Intended for SIAH, SciSims and classroom reuse. No third-party licence assigned. Illustrative audio only.",
+    "created": "27/12/2026",
+    "modified": "27/12/2026",
+    "version": "0.1.0",
+    "qualityAssessment": {
+      "automated": {
+        "integratedLUFS": -32.7,
+        "truePeakDBTP": -2.36,
+        "peakDBFS": -4.063,
+        "clippedSamples": 0,
+        "decodedFrames": 38400,
+        "peakTimeSeconds": 0.4268,
+        "quietest100msDBFS": -74.762
+      },
+      "listeningReview": "Short rotational rub and a precise click.",
+      "subjectiveSuitabilityOutOf10": 8.5,
+      "browserPlayback": "Untested"
+    },
+    "approvalStatus": "Approved",
+    "master": {
+      "filename": "SS3K-011_microscope_objective.wav",
+      "sizeBytes": 76844,
+      "format": "PCM16 WAV"
+    },
+    "sha256": "318d6ef09cc665ce8b6e33b5f4bc312d88a3c0546c46cd9e305a4bf71378e937",
+    "gameTrigger": "Play once on changing objective between 40×, 100× and 400× total magnification."
+  },
+  {
+    "id": "SS3K-012",
+    "title": "Field notebook page",
+    "categoryId": "09",
+    "category": "Mystery Sounds",
+    "subcategory": "Paper",
+    "description": "A single slightly dry paper page turned by hand in a small field notebook, close to the ear.",
+    "durationSeconds": 1.3,
+    "filename": "SS3K-012_field_notebook.mp3",
+    "relativePath": "assets/audio/scisounds3k/09-mystery-sounds/SS3K-012_field_notebook.mp3",
+    "assetUrl": "https://scisims3000.github.io/SIAH/assets/audio/scisounds3k/09-mystery-sounds/SS3K-012_field_notebook.mp3",
+    "published": true,
+    "format": "mp3",
+    "sizeBytes": 17132,
+    "sampleRateHz": 48000,
+    "channels": 1,
+    "channelConfiguration": "mono",
+    "loopable": false,
+    "scientificContext": "Bending paper generates many small vibrations.",
+    "accuracyClassification": "Realistic simulation (unvalidated)",
+    "suggestedApplications": [
+      "The Silent Station",
+      "Mystery Sounds"
+    ],
+    "curriculumConnections": [
+      "Recording observations"
+    ],
+    "tags": {
+      "stage": [
+        "7–8",
+        "9–10"
+      ],
+      "topic": [
+        "Recording observations"
+      ],
+      "workingScientifically": [
+        "Observing"
+      ],
+      "sourceDate": "27/12/2026",
+      "keywords": [
+        "paper",
+        "notebook",
+        "field log",
+        "diary",
+        "The Silent Station"
+      ]
+    },
+    "generationMethod": "OpenAI Sound, original text-to-audio",
+    "originalGenerationPrompt": "A single slightly dry paper page turned by hand in a small field notebook, close to the ear. A soft papery flick, brief rustle and gentle settling. No writing or extra pages. Isolated realistic sound effect. No music, voices, other activity or cinematic effects. Start promptly, leave a natural quiet tail.",
+    "generationSeconds": 2,
+    "processing": "High-pass filter at 32 Hz, gain adjustment, trim and short edge fades.",
+    "source": "Generated for SciSounds3K without external recordings.",
+    "usage": "Intended for SIAH, SciSims and classroom reuse. No third-party licence assigned. Illustrative audio only.",
+    "created": "27/12/2026",
+    "modified": "27/12/2026",
+    "version": "0.1.0",
+    "qualityAssessment": {
+      "automated": {
+        "integratedLUFS": -31.99,
+        "truePeakDBTP": -2.5,
+        "peakDBFS": -2.524,
+        "clippedSamples": 0,
+        "decodedFrames": 62400,
+        "peakTimeSeconds": 0.68,
+        "quietest100msDBFS": -64.514
+      },
+      "listeningReview": "Clear paper movement and settling.",
+      "subjectiveSuitabilityOutOf10": 9,
+      "browserPlayback": "Untested"
+    },
+    "approvalStatus": "Approved",
+    "master": {
+      "filename": "SS3K-012_field_notebook.wav",
+      "sizeBytes": 124844,
+      "format": "PCM16 WAV"
+    },
+    "sha256": "71d3c84c477e44dab09ba7a8f19a2f4c509d69e109ddc30113b9609ac54850c6",
+    "gameTrigger": "Play once when opening the field log."
+  },
+  {
+    "id": "SS3K-013",
+    "title": "Specimen holder sliding into place",
+    "categoryId": "04",
+    "category": "Laboratory",
+    "subcategory": "Optical bench",
+    "description": "Close perspective of a small metal specimen carrier sliding a few centimetres along a precision rail on an optical bench, brief smooth sliding friction then a very light muted stop.",
+    "durationSeconds": 1.3,
+    "filename": "SS3K-013_specimen_holder.mp3",
+    "relativePath": "assets/audio/scisounds3k/04-laboratory/SS3K-013_specimen_holder.mp3",
+    "assetUrl": "https://scisims3000.github.io/SIAH/assets/audio/scisounds3k/04-laboratory/SS3K-013_specimen_holder.mp3",
+    "published": true,
+    "format": "mp3",
+    "sizeBytes": 16292,
+    "sampleRateHz": 48000,
+    "channels": 1,
+    "channelConfiguration": "mono",
+    "loopable": false,
+    "scientificContext": "Sliding friction gives no information about fluorescence.",
+    "accuracyClassification": "Realistic simulation (unvalidated)",
+    "suggestedApplications": [
+      "The Silent Station",
+      "Mystery Sounds"
+    ],
+    "curriculumConnections": [
+      "Fair testing"
+    ],
+    "tags": {
+      "stage": [
+        "7–8",
+        "9–10"
+      ],
+      "topic": [
+        "Fair testing"
+      ],
+      "workingScientifically": [
+        "Observing"
+      ],
+      "sourceDate": "27/12/2026",
+      "keywords": [
+        "carrier",
+        "specimen",
+        "optics",
+        "rail",
+        "The Silent Station"
+      ]
+    },
+    "generationMethod": "OpenAI Sound, original text-to-audio",
+    "originalGenerationPrompt": "Close perspective of a small metal specimen carrier sliding a few centimetres along a precision rail on an optical bench, brief smooth sliding friction then a very light muted stop. One movement. Isolated realistic sound effect. No music, voices, other activity or cinematic effects. Start promptly, leave a natural quiet tail.",
+    "generationSeconds": 2,
+    "processing": "High-pass filter at 32 Hz, gain adjustment, trim and short edge fades.",
+    "source": "Generated for SciSounds3K without external recordings.",
+    "usage": "Intended for SIAH, SciSims and classroom reuse. No third-party licence assigned. Illustrative audio only.",
+    "created": "27/12/2026",
+    "modified": "27/12/2026",
+    "version": "0.1.0",
+    "qualityAssessment": {
+      "automated": {
+        "integratedLUFS": -31.81,
+        "truePeakDBTP": -2.64,
+        "peakDBFS": -3.473,
+        "clippedSamples": 0,
+        "decodedFrames": 62400,
+        "peakTimeSeconds": 0.9514,
+        "quietest100msDBFS": -56.575
+      },
+      "listeningReview": "Faint slide with a bright stop.",
+      "subjectiveSuitabilityOutOf10": 8,
+      "browserPlayback": "Untested"
+    },
+    "approvalStatus": "Approved",
+    "master": {
+      "filename": "SS3K-013_specimen_holder.wav",
+      "sizeBytes": 124844,
+      "format": "PCM16 WAV"
+    },
+    "sha256": "a04e20a861af1b13520ba4893d1003e58f1836166b190af497f169a6824ac7ef",
+    "gameTrigger": "Play the same cue for every specimen change, including controls."
+  },
+  {
+    "id": "SS3K-014",
+    "title": "Generator running nearby",
+    "categoryId": "05",
+    "category": "Mechanical",
+    "subcategory": "Generators",
+    "description": "Nearby motor whir and steady mechanical vibration..",
+    "durationSeconds": 20.0,
+    "filename": "SS3K-014_generator_room.mp3",
+    "relativePath": "assets/audio/scisounds3k/05-mechanical/SS3K-014_generator_room.mp3",
+    "assetUrl": "https://scisims3000.github.io/SIAH/assets/audio/scisounds3k/05-mechanical/SS3K-014_generator_room.mp3",
+    "published": true,
+    "format": "mp3",
+    "sizeBytes": 443276,
+    "sampleRateHz": 48000,
+    "channels": 2,
+    "channelConfiguration": "stereo",
+    "loopable": true,
+    "scientificContext": "The diesel sound is an artistic choice. The game specifies power capacity, not fuel type.",
+    "accuracyClassification": "Artistic interpretation",
+    "suggestedApplications": [
+      "The Silent Station",
+      "Mystery Sounds"
+    ],
+    "curriculumConnections": [
+      "Power and energy"
+    ],
+    "tags": {
+      "stage": [
+        "7–8",
+        "9–10"
+      ],
+      "topic": [
+        "Power and energy"
+      ],
+      "workingScientifically": [
+        "Observing"
+      ],
+      "sourceDate": "27/12/2026",
+      "keywords": [
+        "motor",
+        "generator",
+        "diesel",
+        "power",
+        "The Silent Station"
+      ]
+    },
+    "generationMethod": "OpenAI Sound, original text-to-audio",
+    "originalGenerationPrompt": "Steady nearby industrial diesel generator under a constant load in a small utility room, low pulsing motor, belt whir and subtle fast mechanical chatter clearly audible, realistic mid frequencies, stereo, no revving or start-up. Isolated realistic sound effect. No music, voices, other activity or cinematic effects. Already running throughout. Match start and end for seamless looping, no fade.",
+    "generationSeconds": 22,
+    "processing": "High-pass filter at 32 Hz, gain adjustment, 1 s crossfade and loop alignment.",
+    "source": "Generated for SciSounds3K without external recordings.",
+    "usage": "Intended for SIAH, SciSims and classroom reuse. No third-party licence assigned. Illustrative audio only.",
+    "created": "27/12/2026",
+    "modified": "27/12/2026",
+    "version": "0.1.0",
+    "qualityAssessment": {
+      "automated": {
+        "integratedLUFS": -25.0,
+        "truePeakDBTP": -14.87,
+        "peakDBFS": -14.891,
+        "clippedSamples": 0,
+        "decodedFrames": 960000,
+        "peakTimeSeconds": 0.9342,
+        "quietest100msDBFS": -28.748,
+        "mp3JoinStepDBFS": -52.309,
+        "mp3JoinLevelDifferenceDB": 0.03,
+        "wavJoinStepDBFS": -55.04,
+        "wavJoinLevelDifferenceDB": 0.04
+      },
+      "listeningReview": "Steady but relatively high motor whine. Smooth join.",
+      "subjectiveSuitabilityOutOf10": 7.5,
+      "browserPlayback": "Untested"
+    },
+    "approvalStatus": "Approved",
+    "master": {
+      "filename": "SS3K-014_generator_room.wav",
+      "sizeBytes": 3840044,
+      "format": "PCM16 WAV"
+    },
+    "sha256": "cceda7034c942b6a980d1e835abd0fa6af27dd3b45fae4615be52332d83ccf0d",
+    "gameTrigger": "Fade up near the power equipment. Crossfade with SS3K-003."
+  },
+  {
+    "id": "SS3K-015",
+    "title": "Radio squelch burst",
+    "categoryId": "10",
+    "category": "Specialised",
+    "subcategory": "Communications",
+    "description": "Short choppy burst of radio interference ending abruptly..",
+    "durationSeconds": 1.0,
+    "filename": "SS3K-015_radio_squelch.mp3",
+    "relativePath": "assets/audio/scisounds3k/10-specialised/SS3K-015_radio_squelch.mp3",
+    "assetUrl": "https://scisims3000.github.io/SIAH/assets/audio/scisounds3k/10-specialised/SS3K-015_radio_squelch.mp3",
+    "published": true,
+    "format": "mp3",
+    "sizeBytes": 9524,
+    "sampleRateHz": 48000,
+    "channels": 1,
+    "channelConfiguration": "mono",
+    "loopable": false,
+    "scientificContext": "Receiver noise alone cannot identify the cause of lost communications.",
+    "accuracyClassification": "Realistic simulation (unvalidated)",
+    "suggestedApplications": [
+      "The Silent Station",
+      "Mystery Sounds"
+    ],
+    "curriculumConnections": [
+      "Waves"
+    ],
+    "tags": {
+      "stage": [
+        "7–8",
+        "9–10"
+      ],
+      "topic": [
+        "Waves"
+      ],
+      "workingScientifically": [
+        "Observing"
+      ],
+      "sourceDate": "27/12/2026",
+      "keywords": [
+        "receiver",
+        "static",
+        "radio",
+        "transmission",
+        "The Silent Station"
+      ]
+    },
+    "generationMethod": "OpenAI Sound, original text-to-audio",
+    "originalGenerationPrompt": "One short burst of band-limited analogue radio receiver static from a small desk radio speaker, a quick crackle, soft uneven hiss for a second then a distinct squelch cutoff. No intelligible signal, voices, Morse or beeps. Isolated realistic sound effect. No music, voices, other activity or cinematic effects. Start promptly, leave a natural quiet tail.",
+    "generationSeconds": 2,
+    "processing": "High-pass filter at 32 Hz, gain adjustment, trim and short edge fades.",
+    "source": "Generated for SciSounds3K without external recordings.",
+    "usage": "Intended for SIAH, SciSims and classroom reuse. No third-party licence assigned. Illustrative audio only.",
+    "created": "27/12/2026",
+    "modified": "27/12/2026",
+    "version": "0.1.0",
+    "qualityAssessment": {
+      "automated": {
+        "integratedLUFS": -21.03,
+        "truePeakDBTP": -7.57,
+        "peakDBFS": -7.569,
+        "clippedSamples": 0,
+        "decodedFrames": 48000,
+        "peakTimeSeconds": 0.287,
+        "quietest100msDBFS": -200.0
+      },
+      "listeningReview": "Short choppy burst with a clean cutoff.",
+      "subjectiveSuitabilityOutOf10": 7.5,
+      "browserPlayback": "Untested"
+    },
+    "approvalStatus": "Approved",
+    "master": {
+      "filename": "SS3K-015_radio_squelch.wav",
+      "sizeBytes": 96044,
+      "format": "PCM16 WAV"
+    },
+    "sha256": "82cbb418fff116ea83169ca1168de3a6e02cc09dc9d3df7c6619761cd420a5b4",
+    "gameTrigger": "Play once when checking communications. Keep independent of test results."
+  },
+  {
+    "id": "SS3K-016",
+    "title": "Airlock seal release",
+    "categoryId": "05",
+    "category": "Mechanical",
+    "subcategory": "Pneumatics",
+    "description": "Close realistic pneumatic door gasket releasing pressure once, a small mechanical valve tick then a short concentrated hiss of escaping air that dwindles naturally.",
+    "durationSeconds": 2.2,
+    "filename": "SS3K-016_airlock_seal.mp3",
+    "relativePath": "assets/audio/scisounds3k/05-mechanical/SS3K-016_airlock_seal.mp3",
+    "assetUrl": "https://scisims3000.github.io/SIAH/assets/audio/scisounds3k/05-mechanical/SS3K-016_airlock_seal.mp3",
+    "published": true,
+    "format": "mp3",
+    "sizeBytes": 28076,
+    "sampleRateHz": 48000,
+    "channels": 1,
+    "channelConfiguration": "mono",
+    "loopable": false,
+    "scientificContext": "Air moving through a small opening can create a hiss.",
+    "accuracyClassification": "Artistic interpretation",
+    "suggestedApplications": [
+      "The Silent Station",
+      "Mystery Sounds"
+    ],
+    "curriculumConnections": [
+      "Gas pressure"
+    ],
+    "tags": {
+      "stage": [
+        "7–8",
+        "9–10"
+      ],
+      "topic": [
+        "Gas pressure"
+      ],
+      "workingScientifically": [
+        "Observing"
+      ],
+      "sourceDate": "27/12/2026",
+      "keywords": [
+        "seal",
+        "hiss",
+        "valve",
+        "airlock",
+        "The Silent Station"
+      ]
+    },
+    "generationMethod": "OpenAI Sound, original text-to-audio",
+    "originalGenerationPrompt": "Close realistic pneumatic door gasket releasing pressure once, a small mechanical valve tick then a short concentrated hiss of escaping air that dwindles naturally. No door movement or alarms. Isolated realistic sound effect. No music, voices, other activity or cinematic effects. Start promptly, leave a natural quiet tail.",
+    "generationSeconds": 3,
+    "processing": "High-pass filter at 32 Hz, gain adjustment, trim and short edge fades.",
+    "source": "Generated for SciSounds3K without external recordings.",
+    "usage": "Intended for SIAH, SciSims and classroom reuse. No third-party licence assigned. Illustrative audio only.",
+    "created": "27/12/2026",
+    "modified": "27/12/2026",
+    "version": "0.1.0",
+    "qualityAssessment": {
+      "automated": {
+        "integratedLUFS": -21.3,
+        "truePeakDBTP": -2.35,
+        "peakDBFS": -3.14,
+        "clippedSamples": 0,
+        "decodedFrames": 105600,
+        "peakTimeSeconds": 0.1606,
+        "quietest100msDBFS": -200.0
+      },
+      "listeningReview": "Clear rush of air with a soft resonant tail.",
+      "subjectiveSuitabilityOutOf10": 8.5,
+      "browserPlayback": "Untested"
+    },
+    "approvalStatus": "Approved",
+    "master": {
+      "filename": "SS3K-016_airlock_seal.wav",
+      "sizeBytes": 211244,
+      "format": "PCM16 WAV"
+    },
+    "sha256": "4817f13d15c2d34bfa7442d84a60f3021a05e6761bc5afd59c15d598107dc41f",
+    "gameTrigger": "Play on airlock release before the door cue."
+  },
+  {
+    "id": "SS3K-017",
+    "title": "Boot on concrete B",
+    "categoryId": "05",
+    "category": "Mechanical",
+    "subcategory": "Footsteps",
+    "description": "Alternate indoor step with textured heel and tread contact.",
+    "durationSeconds": 0.9,
+    "filename": "SS3K-017_boot_concrete_alternate.mp3",
+    "relativePath": "assets/audio/scisounds3k/05-mechanical/SS3K-017_boot_concrete_alternate.mp3",
+    "assetUrl": "https://scisims3000.github.io/SIAH/assets/audio/scisounds3k/05-mechanical/SS3K-017_boot_concrete_alternate.mp3",
+    "published": true,
+    "format": "mp3",
+    "sizeBytes": 9692,
+    "sampleRateHz": 48000,
+    "channels": 1,
+    "channelConfiguration": "mono",
+    "loopable": false,
+    "scientificContext": "Sole contact produces vibrations in the floor.",
+    "accuracyClassification": "Realistic simulation (unvalidated)",
+    "suggestedApplications": [
+      "The Silent Station",
+      "Mystery Sounds"
+    ],
+    "curriculumConnections": [
+      "Forces"
+    ],
+    "tags": {
+      "stage": [
+        "7–8",
+        "9–10"
+      ],
+      "topic": [
+        "Forces"
+      ],
+      "workingScientifically": [
+        "Observing"
+      ],
+      "sourceDate": "27/12/2026",
+      "keywords": [
+        "boot",
+        "footstep",
+        "concrete",
+        "The Silent Station"
+      ]
+    },
+    "generationMethod": "OpenAI Sound, original text-to-audio",
+    "originalGenerationPrompt": "Close dry Foley recording of a person walking naturally in leather work boots with firm tread on slightly dusty rough concrete indoors. Four separated walking footsteps at an easy pace. Crisp heel tack followed very quickly by the softer forefoot slap, audible gritty rubber scuff and subtle leather flex as weight rolls through each step. Emphasise textured midrange, light agile steps. No bassy thumping, stomping, gravel, echoes, music, voices or other sounds.",
+    "generationSeconds": 3.5,
+    "processing": "Unused contacts from the SS3K-009 generation, combined and filtered to soften bass and retain sole texture.",
+    "source": "Generated for SciSounds3K without external recordings.",
+    "usage": "Intended for SIAH, SciSims and classroom reuse. No third-party licence assigned. Illustrative audio only.",
+    "created": "27/12/2026",
+    "modified": "27/12/2026",
+    "version": "0.1.0",
+    "qualityAssessment": {
+      "automated": {
+        "integratedLUFS": -25.16,
+        "truePeakDBTP": -2.51,
+        "peakDBFS": -2.541,
+        "clippedSamples": 0,
+        "decodedFrames": 43200,
+        "peakTimeSeconds": 0.0996,
+        "quietest100msDBFS": -200.0
+      },
+      "listeningReview": "Short heel roll with a softer tread sound.",
+      "subjectiveSuitabilityOutOf10": 8,
+      "browserPlayback": "Untested"
+    },
+    "approvalStatus": "Approved",
+    "master": {
+      "filename": "SS3K-017_boot_concrete_alternate.wav",
+      "sizeBytes": 86444,
+      "format": "PCM16 WAV"
+    },
+    "sha256": "3b5280896b2e7a24fc2b15e9c838a1912921d3af84ff5a895e4092f85f320ea2",
+    "gameTrigger": "Alternate with SS3K-009 indoors by distance travelled."
+  },
+  {
+    "id": "SS3K-018",
+    "title": "Boot on ridge gravel",
+    "categoryId": "05",
+    "category": "Mechanical",
+    "subcategory": "Footsteps",
+    "description": "One quick gravel crunch.",
+    "durationSeconds": 0.5,
+    "filename": "SS3K-018_boot_gravel.mp3",
+    "relativePath": "assets/audio/scisounds3k/05-mechanical/SS3K-018_boot_gravel.mp3",
+    "assetUrl": "https://scisims3000.github.io/SIAH/assets/audio/scisounds3k/05-mechanical/SS3K-018_boot_gravel.mp3",
+    "published": true,
+    "format": "mp3",
+    "sizeBytes": 8996,
+    "sampleRateHz": 48000,
+    "channels": 1,
+    "channelConfiguration": "mono",
+    "loopable": false,
+    "scientificContext": "Loose particles move against each other under load.",
+    "accuracyClassification": "Realistic simulation (unvalidated)",
+    "suggestedApplications": [
+      "The Silent Station",
+      "Mystery Sounds"
+    ],
+    "curriculumConnections": [
+      "Friction"
+    ],
+    "tags": {
+      "stage": [
+        "7–8",
+        "9–10"
+      ],
+      "topic": [
+        "Friction"
+      ],
+      "workingScientifically": [
+        "Observing"
+      ],
+      "sourceDate": "27/12/2026",
+      "keywords": [
+        "gravel",
+        "boot",
+        "trail",
+        "The Silent Station"
+      ]
+    },
+    "generationMethod": "OpenAI Sound, original text-to-audio",
+    "originalGenerationPrompt": "One isolated walking footstep of a work boot on a thin layer of small dry stones over firm rock. Brief crunchy heel roll and gritty toe scuff. No further footsteps. Natural isolated realistic Foley. No music, narration, voices or cinematic effects. Close dry recording. Prompt onset and natural decay to silence.",
+    "generationSeconds": 1.5,
+    "processing": "High-pass filter at 32 Hz, gain adjustment, trim and short edge fades. Layered the gritty tail from the same take and reduced bass.",
+    "source": "Generated for SciSounds3K without external recordings.",
+    "usage": "Intended for SIAH, SciSims and classroom reuse. No third-party licence assigned. Illustrative audio only.",
+    "created": "27/12/2026",
+    "modified": "27/12/2026",
+    "version": "0.1.0",
+    "qualityAssessment": {
+      "automated": {
+        "integratedLUFS": -28.64,
+        "truePeakDBTP": -2.52,
+        "peakDBFS": -2.517,
+        "clippedSamples": 0,
+        "decodedFrames": 24000,
+        "peakTimeSeconds": 0.1586,
+        "quietest100msDBFS": -58.074
+      },
+      "listeningReview": "Crunch on contact with a short granular tail.",
+      "subjectiveSuitabilityOutOf10": 7.5,
+      "browserPlayback": "Untested"
+    },
+    "approvalStatus": "Approved",
+    "master": {
+      "filename": "SS3K-018_boot_gravel.wav",
+      "sizeBytes": 48044,
+      "format": "PCM16 WAV"
+    },
+    "sha256": "183223a044bc85b2b4130a4c7d82c96dd5deb71b2094ade13bccd400e579eb74",
+    "gameTrigger": "Switch to gravel when walking on the ridge."
+  },
+  {
+    "id": "SS3K-019",
+    "title": "Exposed ridge wind",
+    "categoryId": "01",
+    "category": "Environmental",
+    "subcategory": "Wind",
+    "description": "Wind moving across an exposed ridge.",
+    "durationSeconds": 20.0,
+    "filename": "SS3K-019_ridge_wind.mp3",
+    "relativePath": "assets/audio/scisounds3k/01-environmental/SS3K-019_ridge_wind.mp3",
+    "assetUrl": "https://scisims3000.github.io/SIAH/assets/audio/scisounds3k/01-environmental/SS3K-019_ridge_wind.mp3",
+    "published": true,
+    "format": "mp3",
+    "sizeBytes": 449252,
+    "sampleRateHz": 48000,
+    "channels": 2,
+    "channelConfiguration": "stereo",
+    "loopable": true,
+    "scientificContext": "Wind noise is illustrative and cannot measure speed.",
+    "accuracyClassification": "Realistic simulation (unvalidated)",
+    "suggestedApplications": [
+      "The Silent Station",
+      "Mystery Sounds"
+    ],
+    "curriculumConnections": [
+      "Weather"
+    ],
+    "tags": {
+      "stage": [
+        "7–8",
+        "9–10"
+      ],
+      "topic": [
+        "Weather"
+      ],
+      "workingScientifically": [
+        "Observing"
+      ],
+      "sourceDate": "27/12/2026",
+      "keywords": [
+        "wind",
+        "ridge",
+        "exposure",
+        "The Silent Station"
+      ]
+    },
+    "generationMethod": "OpenAI Sound, original text-to-audio",
+    "originalGenerationPrompt": "Open windswept mountain ridge, steady airy wind passing over exposed stone, slow soft gusts across the stereo field. Sheltered microphone. No trees, birds, whistles or microphone buffeting. Natural isolated realistic Foley. No music, narration, voices or cinematic effects. Continuous ambience, no fades, matching beginning and end for a seamless loop.",
+    "generationSeconds": 22,
+    "processing": "High-pass filter at 32 Hz, gain adjustment, 1 s crossfade and loop alignment.",
+    "source": "Generated for SciSounds3K without external recordings.",
+    "usage": "Intended for SIAH, SciSims and classroom reuse. No third-party licence assigned. Illustrative audio only.",
+    "created": "27/12/2026",
+    "modified": "27/12/2026",
+    "version": "0.1.0",
+    "qualityAssessment": {
+      "automated": {
+        "integratedLUFS": -25.02,
+        "truePeakDBTP": -7.09,
+        "peakDBFS": -7.089,
+        "clippedSamples": 0,
+        "decodedFrames": 960000,
+        "peakTimeSeconds": 2.8004,
+        "quietest100msDBFS": -32.531,
+        "mp3JoinStepDBFS": -47.71,
+        "mp3JoinLevelDifferenceDB": 0.53,
+        "wavJoinStepDBFS": -55.04,
+        "wavJoinLevelDifferenceDB": 0.56
+      },
+      "listeningReview": "Broad airy gusts with a few low swells.",
+      "subjectiveSuitabilityOutOf10": 8,
+      "browserPlayback": "Untested"
+    },
+    "approvalStatus": "Approved",
+    "master": {
+      "filename": "SS3K-019_ridge_wind.wav",
+      "sizeBytes": 3840044,
+      "format": "PCM16 WAV"
+    },
+    "sha256": "478286a34d6e16c58d1279362f90681a49a43d8369333f6537a49cc16c820598",
+    "gameTrigger": "Crossfade with indoor ventilation at the exit."
+  },
+  {
+    "id": "SS3K-020",
+    "title": "Field case latch",
+    "categoryId": "05",
+    "category": "Mechanical",
+    "subcategory": "Fasteners",
+    "description": "A hard equipment case latch flicks open.",
+    "durationSeconds": 0.7,
+    "filename": "SS3K-020_case_latch.mp3",
+    "relativePath": "assets/audio/scisounds3k/05-mechanical/SS3K-020_case_latch.mp3",
+    "assetUrl": "https://scisims3000.github.io/SIAH/assets/audio/scisounds3k/05-mechanical/SS3K-020_case_latch.mp3",
+    "published": true,
+    "format": "mp3",
+    "sizeBytes": 8828,
+    "sampleRateHz": 48000,
+    "channels": 1,
+    "channelConfiguration": "mono",
+    "loopable": false,
+    "scientificContext": "The latch uses leverage to apply force.",
+    "accuracyClassification": "Realistic simulation (unvalidated)",
+    "suggestedApplications": [
+      "The Silent Station",
+      "Mystery Sounds"
+    ],
+    "curriculumConnections": [
+      "Forces"
+    ],
+    "tags": {
+      "stage": [
+        "7–8",
+        "9–10"
+      ],
+      "topic": [
+        "Forces"
+      ],
+      "workingScientifically": [
+        "Observing"
+      ],
+      "sourceDate": "27/12/2026",
+      "keywords": [
+        "latch",
+        "case",
+        "field kit",
+        "The Silent Station"
+      ]
+    },
+    "generationMethod": "OpenAI Sound, original text-to-audio",
+    "originalGenerationPrompt": "One small metal over-centre draw latch on a hard plastic scientific equipment case flips open, with a crisp flick and tiny loose rattle. Natural isolated realistic Foley. No music, narration, voices or cinematic effects. Close dry recording. Prompt onset and natural decay to silence.",
+    "generationSeconds": 1.5,
+    "processing": "High-pass filter at 32 Hz, gain adjustment, trim and short edge fades.",
+    "source": "Generated for SciSounds3K without external recordings.",
+    "usage": "Intended for SIAH, SciSims and classroom reuse. No third-party licence assigned. Illustrative audio only.",
+    "created": "27/12/2026",
+    "modified": "27/12/2026",
+    "version": "0.1.0",
+    "qualityAssessment": {
+      "automated": {
+        "integratedLUFS": -30.8,
+        "truePeakDBTP": -2.27,
+        "peakDBFS": -2.6,
+        "clippedSamples": 0,
+        "decodedFrames": 33600,
+        "peakTimeSeconds": 0.1811,
+        "quietest100msDBFS": -79.897
+      },
+      "listeningReview": "Distinct snap and short return.",
+      "subjectiveSuitabilityOutOf10": 8,
+      "browserPlayback": "Untested"
+    },
+    "approvalStatus": "Approved",
+    "master": {
+      "filename": "SS3K-020_case_latch.wav",
+      "sizeBytes": 67244,
+      "format": "PCM16 WAV"
+    },
+    "sha256": "17c7ead115527249c8c2864670e6cbce0851f29c5feff659870f4476fc1fea13",
+    "gameTrigger": "Play when opening the portable kit."
+  },
+  {
+    "id": "SS3K-021",
+    "title": "Sample bag opening",
+    "categoryId": "04",
+    "category": "Laboratory",
+    "subcategory": "Sample handling",
+    "description": "Flexible sample bag crackling.",
+    "durationSeconds": 1.3,
+    "filename": "SS3K-021_sample_bag.mp3",
+    "relativePath": "assets/audio/scisounds3k/04-laboratory/SS3K-021_sample_bag.mp3",
+    "assetUrl": "https://scisims3000.github.io/SIAH/assets/audio/scisounds3k/04-laboratory/SS3K-021_sample_bag.mp3",
+    "published": true,
+    "format": "mp3",
+    "sizeBytes": 18428,
+    "sampleRateHz": 48000,
+    "channels": 1,
+    "channelConfiguration": "mono",
+    "loopable": false,
+    "scientificContext": "Deforming plastic film produces rapidly changing vibrations.",
+    "accuracyClassification": "Realistic simulation (unvalidated)",
+    "suggestedApplications": [
+      "The Silent Station",
+      "Mystery Sounds"
+    ],
+    "curriculumConnections": [
+      "Materials"
+    ],
+    "tags": {
+      "stage": [
+        "7–8",
+        "9–10"
+      ],
+      "topic": [
+        "Materials"
+      ],
+      "workingScientifically": [
+        "Observing"
+      ],
+      "sourceDate": "27/12/2026",
+      "keywords": [
+        "plastic",
+        "bag",
+        "sample",
+        "The Silent Station"
+      ]
+    },
+    "generationMethod": "OpenAI Sound, original text-to-audio",
+    "originalGenerationPrompt": "One small transparent plastic geological sample bag being pulled open by its zip seal, delicate crackling plastic and a short tearing-like zip sound. Natural isolated realistic Foley. No music, narration, voices or cinematic effects. Close dry recording. Prompt onset and natural decay to silence.",
+    "generationSeconds": 2,
+    "processing": "High-pass filter at 32 Hz, gain adjustment, trim and short edge fades.",
+    "source": "Generated for SciSounds3K without external recordings.",
+    "usage": "Intended for SIAH, SciSims and classroom reuse. No third-party licence assigned. Illustrative audio only.",
+    "created": "27/12/2026",
+    "modified": "27/12/2026",
+    "version": "0.1.0",
+    "qualityAssessment": {
+      "automated": {
+        "integratedLUFS": -25.92,
+        "truePeakDBTP": -2.58,
+        "peakDBFS": -2.586,
+        "clippedSamples": 0,
+        "decodedFrames": 62400,
+        "peakTimeSeconds": 0.7181,
+        "quietest100msDBFS": -63.247
+      },
+      "listeningReview": "Clear crackling plastic texture.",
+      "subjectiveSuitabilityOutOf10": 8.5,
+      "browserPlayback": "Untested"
+    },
+    "approvalStatus": "Approved",
+    "master": {
+      "filename": "SS3K-021_sample_bag.wav",
+      "sizeBytes": 124844,
+      "format": "PCM16 WAV"
+    },
+    "sha256": "aa3538d2af1b5dae3c7f53e05a5d31efd8a2473bf3d64c27e68c4c4a6040eeec",
+    "gameTrigger": "Play on unpacking any specimen."
+  },
+  {
+    "id": "SS3K-022",
+    "title": "Rock sample in tray",
+    "categoryId": "04",
+    "category": "Laboratory",
+    "subcategory": "Sample handling",
+    "description": "A rock taps and slides in a rigid tray.",
+    "durationSeconds": 0.8,
+    "filename": "SS3K-022_rock_tray.mp3",
+    "relativePath": "assets/audio/scisounds3k/04-laboratory/SS3K-022_rock_tray.mp3",
+    "assetUrl": "https://scisims3000.github.io/SIAH/assets/audio/scisounds3k/04-laboratory/SS3K-022_rock_tray.mp3",
+    "published": true,
+    "format": "mp3",
+    "sizeBytes": 10652,
+    "sampleRateHz": 48000,
+    "channels": 1,
+    "channelConfiguration": "mono",
+    "loopable": false,
+    "scientificContext": "Impact sound cannot identify mineral composition.",
+    "accuracyClassification": "Realistic simulation (unvalidated)",
+    "suggestedApplications": [
+      "The Silent Station",
+      "Mystery Sounds"
+    ],
+    "curriculumConnections": [
+      "Materials"
+    ],
+    "tags": {
+      "stage": [
+        "7–8",
+        "9–10"
+      ],
+      "topic": [
+        "Materials"
+      ],
+      "workingScientifically": [
+        "Observing"
+      ],
+      "sourceDate": "27/12/2026",
+      "keywords": [
+        "rock",
+        "tray",
+        "geology",
+        "The Silent Station"
+      ]
+    },
+    "generationMethod": "OpenAI Sound, original text-to-audio",
+    "originalGenerationPrompt": "A single rough walnut-sized stone gently placed into a shallow rigid plastic sample tray, short gritty clack with a tiny scrape as it settles. No other movement. Natural isolated realistic Foley. No music, narration, voices or cinematic effects. Close dry recording. Prompt onset and natural decay to silence.",
+    "generationSeconds": 2,
+    "processing": "High-pass filter at 32 Hz, gain adjustment, trim and short edge fades.",
+    "source": "Generated for SciSounds3K without external recordings.",
+    "usage": "Intended for SIAH, SciSims and classroom reuse. No third-party licence assigned. Illustrative audio only.",
+    "created": "27/12/2026",
+    "modified": "27/12/2026",
+    "version": "0.1.0",
+    "qualityAssessment": {
+      "automated": {
+        "integratedLUFS": -34.63,
+        "truePeakDBTP": -2.71,
+        "peakDBFS": -3.512,
+        "clippedSamples": 0,
+        "decodedFrames": 38400,
+        "peakTimeSeconds": 0.095,
+        "quietest100msDBFS": -80.899
+      },
+      "listeningReview": "Dry tap and scrape. The material is ambiguous.",
+      "subjectiveSuitabilityOutOf10": 7,
+      "browserPlayback": "Untested"
+    },
+    "approvalStatus": "Approved",
+    "master": {
+      "filename": "SS3K-022_rock_tray.wav",
+      "sizeBytes": 76844,
+      "format": "PCM16 WAV"
+    },
+    "sha256": "814e5c527f7f459df413e88e0033bb4966241a4ffbbd3b3047e46fb2362fca5c",
+    "gameTrigger": "Play when setting any rock in the tray."
+  },
+  {
+    "id": "SS3K-023",
+    "title": "Test hood lowering",
+    "categoryId": "04",
+    "category": "Laboratory",
+    "subcategory": "Optical equipment",
+    "description": "A short mechanical clunk as a hood seats.",
+    "durationSeconds": 1.0,
+    "filename": "SS3K-023_rig_hood.mp3",
+    "relativePath": "assets/audio/scisounds3k/04-laboratory/SS3K-023_rig_hood.mp3",
+    "assetUrl": "https://scisims3000.github.io/SIAH/assets/audio/scisounds3k/04-laboratory/SS3K-023_rig_hood.mp3",
+    "published": true,
+    "format": "mp3",
+    "sizeBytes": 10868,
+    "sampleRateHz": 48000,
+    "channels": 1,
+    "channelConfiguration": "mono",
+    "loopable": false,
+    "scientificContext": "The hood changes both visible and UV exposure.",
+    "accuracyClassification": "Artistic interpretation",
+    "suggestedApplications": [
+      "The Silent Station",
+      "Mystery Sounds"
+    ],
+    "curriculumConnections": [
+      "Light"
+    ],
+    "tags": {
+      "stage": [
+        "7–8",
+        "9–10"
+      ],
+      "topic": [
+        "Light"
+      ],
+      "workingScientifically": [
+        "Observing"
+      ],
+      "sourceDate": "27/12/2026",
+      "keywords": [
+        "shade",
+        "hood",
+        "portable rig",
+        "The Silent Station"
+      ]
+    },
+    "generationMethod": "OpenAI Sound, original text-to-audio",
+    "originalGenerationPrompt": "A small hinged rigid opaque plastic cover on a portable optical instrument folds down once with a soft hinge rub then seats on a rubber gasket with a muted clack. Natural isolated realistic Foley. No music, narration, voices or cinematic effects. Close dry recording. Prompt onset and natural decay to silence.",
+    "generationSeconds": 2.5,
+    "processing": "High-pass filter at 32 Hz, gain adjustment, trim and short edge fades.",
+    "source": "Generated for SciSounds3K without external recordings.",
+    "usage": "Intended for SIAH, SciSims and classroom reuse. No third-party licence assigned. Illustrative audio only.",
+    "created": "27/12/2026",
+    "modified": "27/12/2026",
+    "version": "0.1.0",
+    "qualityAssessment": {
+      "automated": {
+        "integratedLUFS": -29.03,
+        "truePeakDBTP": -2.49,
+        "peakDBFS": -2.658,
+        "clippedSamples": 0,
+        "decodedFrames": 48000,
+        "peakTimeSeconds": 0.2145,
+        "quietest100msDBFS": -86.717
+      },
+      "listeningReview": "Short closing clunk with a compact decay.",
+      "subjectiveSuitabilityOutOf10": 8,
+      "browserPlayback": "Untested"
+    },
+    "approvalStatus": "Approved",
+    "master": {
+      "filename": "SS3K-023_rig_hood.wav",
+      "sizeBytes": 96044,
+      "format": "PCM16 WAV"
+    },
+    "sha256": "432b94b49468d19fc9ae78c6fdd4a1e3d937f1a9cb29497be4e668527dc44e89",
+    "gameTrigger": "Use when lowering the shade in the field."
+  },
+  {
+    "id": "SS3K-024",
+    "title": "Research terminal keys",
+    "categoryId": "09",
+    "category": "Mystery Sounds",
+    "subcategory": "Keyboard",
+    "description": "A short sequence of keyboard taps.",
+    "durationSeconds": 1.4,
+    "filename": "SS3K-024_terminal_keys.mp3",
+    "relativePath": "assets/audio/scisounds3k/09-mystery-sounds/SS3K-024_terminal_keys.mp3",
+    "assetUrl": "https://scisims3000.github.io/SIAH/assets/audio/scisounds3k/09-mystery-sounds/SS3K-024_terminal_keys.mp3",
+    "published": true,
+    "format": "mp3",
+    "sizeBytes": 21044,
+    "sampleRateHz": 48000,
+    "channels": 1,
+    "channelConfiguration": "mono",
+    "loopable": false,
+    "scientificContext": "Mechanical keys produce brief impacts.",
+    "accuracyClassification": "Realistic simulation (unvalidated)",
+    "suggestedApplications": [
+      "The Silent Station",
+      "Mystery Sounds"
+    ],
+    "curriculumConnections": [
+      "Recording observations"
+    ],
+    "tags": {
+      "stage": [
+        "7–8",
+        "9–10"
+      ],
+      "topic": [
+        "Recording observations"
+      ],
+      "workingScientifically": [
+        "Observing"
+      ],
+      "sourceDate": "27/12/2026",
+      "keywords": [
+        "keyboard",
+        "terminal",
+        "typing",
+        "The Silent Station"
+      ]
+    },
+    "generationMethod": "OpenAI Sound, original text-to-audio",
+    "originalGenerationPrompt": "Loud clearly audible close-miked physical typing Foley, mechanical computer keyboard on a desk, five crisp chunky click-clack keystrokes in quick succession then a hard spacebar tap, prominent springy double clicks of key down and up. No speech, no music, no electronic tones, dry recording.",
+    "generationSeconds": 2,
+    "processing": "High-pass filter at 32 Hz, gain adjustment, trim and short edge fades.",
+    "source": "Generated for SciSounds3K without external recordings.",
+    "usage": "Intended for SIAH, SciSims and classroom reuse. No third-party licence assigned. Illustrative audio only.",
+    "created": "27/12/2026",
+    "modified": "27/12/2026",
+    "version": "0.1.0",
+    "qualityAssessment": {
+      "automated": {
+        "integratedLUFS": -27.57,
+        "truePeakDBTP": -2.62,
+        "peakDBFS": -2.617,
+        "clippedSamples": 0,
+        "decodedFrames": 67200,
+        "peakTimeSeconds": 1.0082,
+        "quietest100msDBFS": -92.983
+      },
+      "listeningReview": "Distinct key movement.",
+      "subjectiveSuitabilityOutOf10": 8,
+      "browserPlayback": "Untested"
+    },
+    "approvalStatus": "Approved",
+    "master": {
+      "filename": "SS3K-024_terminal_keys.wav",
+      "sizeBytes": 134444,
+      "format": "PCM16 WAV"
+    },
+    "sha256": "c1ed3f78947601cc2f7bb6b694de32a13aca8c7c3d9dcbccc4d40e5f506f7fcd",
+    "gameTrigger": "Trigger once on a terminal command."
+  },
+  {
+    "id": "SS3K-025",
+    "title": "Radio transmit button",
+    "categoryId": "10",
+    "category": "Specialised",
+    "subcategory": "Communications",
+    "description": "A compact radio button click.",
+    "durationSeconds": 0.5,
+    "filename": "SS3K-025_radio_ptt.mp3",
+    "relativePath": "assets/audio/scisounds3k/10-specialised/SS3K-025_radio_ptt.mp3",
+    "assetUrl": "https://scisims3000.github.io/SIAH/assets/audio/scisounds3k/10-specialised/SS3K-025_radio_ptt.mp3",
+    "published": true,
+    "format": "mp3",
+    "sizeBytes": 5492,
+    "sampleRateHz": 48000,
+    "channels": 1,
+    "channelConfiguration": "mono",
+    "loopable": false,
+    "scientificContext": "Button action does not establish signal delivery.",
+    "accuracyClassification": "Realistic simulation (unvalidated)",
+    "suggestedApplications": [
+      "The Silent Station",
+      "Mystery Sounds"
+    ],
+    "curriculumConnections": [
+      "Waves"
+    ],
+    "tags": {
+      "stage": [
+        "7–8",
+        "9–10"
+      ],
+      "topic": [
+        "Waves"
+      ],
+      "workingScientifically": [
+        "Observing"
+      ],
+      "sourceDate": "27/12/2026",
+      "keywords": [
+        "radio",
+        "transmitter",
+        "button",
+        "The Silent Station"
+      ]
+    },
+    "generationMethod": "OpenAI Sound, original text-to-audio",
+    "originalGenerationPrompt": "Close small handheld two-way radio transmit button pressed and released once, plastic tactile click, short faint breath of radio hiss, softer release click. No messages or beeps. Natural isolated realistic Foley. No music, narration, voices or cinematic effects. Close dry recording. Prompt onset and natural decay to silence.",
+    "generationSeconds": 1.5,
+    "processing": "High-pass filter at 32 Hz, gain adjustment, trim and short edge fades.",
+    "source": "Generated for SciSounds3K without external recordings.",
+    "usage": "Intended for SIAH, SciSims and classroom reuse. No third-party licence assigned. Illustrative audio only.",
+    "created": "27/12/2026",
+    "modified": "27/12/2026",
+    "version": "0.1.0",
+    "qualityAssessment": {
+      "automated": {
+        "integratedLUFS": -28.55,
+        "truePeakDBTP": -2.41,
+        "peakDBFS": -2.405,
+        "clippedSamples": 0,
+        "decodedFrames": 24000,
+        "peakTimeSeconds": 0.0941,
+        "quietest100msDBFS": -200.0
+      },
+      "listeningReview": "Brief tactile click. No clear radio hiss.",
+      "subjectiveSuitabilityOutOf10": 7,
+      "browserPlayback": "Untested"
+    },
+    "approvalStatus": "Approved",
+    "master": {
+      "filename": "SS3K-025_radio_ptt.wav",
+      "sizeBytes": 48044,
+      "format": "PCM16 WAV"
+    },
+    "sha256": "1af0aa9e4006b3fade0367acf38f70d3ae8a7957cefa0f418fe662a57ddd11dd",
+    "gameTrigger": "Play on pressing transmit regardless of success."
+  },
+  {
+    "id": "SS3K-026",
+    "title": "Metal roof rattling",
+    "categoryId": "07",
+    "category": "Atmospheric",
+    "subcategory": "Building ambience",
+    "description": "Irregular metal knocks and rattling over a wash of weather noise..",
+    "durationSeconds": 20.0,
+    "filename": "SS3K-026_roof_rattle.mp3",
+    "relativePath": "assets/audio/scisounds3k/07-atmospheric/SS3K-026_roof_rattle.mp3",
+    "assetUrl": "https://scisims3000.github.io/SIAH/assets/audio/scisounds3k/07-atmospheric/SS3K-026_roof_rattle.mp3",
+    "published": true,
+    "format": "mp3",
+    "sizeBytes": 444428,
+    "sampleRateHz": 48000,
+    "channels": 2,
+    "channelConfiguration": "stereo",
+    "loopable": true,
+    "scientificContext": "Simulated roof movement is not evidence of rainfall.",
+    "accuracyClassification": "Realistic simulation (unvalidated)",
+    "suggestedApplications": [
+      "The Silent Station",
+      "Mystery Sounds"
+    ],
+    "curriculumConnections": [
+      "Vibrations"
+    ],
+    "tags": {
+      "stage": [
+        "7–8",
+        "9–10"
+      ],
+      "topic": [
+        "Vibrations"
+      ],
+      "workingScientifically": [
+        "Observing"
+      ],
+      "sourceDate": "27/12/2026",
+      "keywords": [
+        "roof",
+        "rattle",
+        "weather",
+        "metal",
+        "The Silent Station"
+      ]
+    },
+    "generationMethod": "OpenAI Sound, original text-to-audio",
+    "originalGenerationPrompt": "Light steady rain on a corrugated metal roof heard indoors from the quiet room below, wide stereo scatter of small irregular soft pattering impacts, no thunder, wind, voices or dripping indoors. Natural isolated realistic Foley. No music, narration, voices or cinematic effects. Continuous ambience, no fades, matching beginning and end for a seamless loop.",
+    "generationSeconds": 22,
+    "processing": "High-pass filter at 32 Hz, gain adjustment, 1 s crossfade and loop alignment. Narrowed the stereo image.",
+    "source": "Generated for SciSounds3K without external recordings.",
+    "usage": "Intended for SIAH, SciSims and classroom reuse. No third-party licence assigned. Illustrative audio only.",
+    "created": "27/12/2026",
+    "modified": "27/12/2026",
+    "version": "0.1.0",
+    "qualityAssessment": {
+      "automated": {
+        "integratedLUFS": -25.01,
+        "truePeakDBTP": -7.66,
+        "peakDBFS": -7.925,
+        "clippedSamples": 0,
+        "decodedFrames": 960000,
+        "peakTimeSeconds": 0.3276,
+        "quietest100msDBFS": -33.013,
+        "mp3JoinStepDBFS": -46.791,
+        "mp3JoinLevelDifferenceDB": 0.75,
+        "wavJoinStepDBFS": -55.04,
+        "wavJoinLevelDifferenceDB": 0.77
+      },
+      "listeningReview": "Metallic knocks dominate. Useful for a rattling roof, unconvincing as light rain.",
+      "subjectiveSuitabilityOutOf10": 7,
+      "browserPlayback": "Untested"
+    },
+    "approvalStatus": "Approved",
+    "master": {
+      "filename": "SS3K-026_roof_rattle.wav",
+      "sizeBytes": 3840044,
+      "format": "PCM16 WAV"
+    },
+    "sha256": "f27ed3efc7c4c907438ce5748172ddbf6f345f3324d1cf1dfeb098e19e45b1d6",
+    "gameTrigger": "Use sparingly inside an exposed structure during rough weather."
+  },
+  {
+    "id": "SS3K-027",
+    "title": "Distant metal impact",
+    "categoryId": "07",
+    "category": "Atmospheric",
+    "subcategory": "Industrial ambience",
+    "description": "Distant impact with a long hollow corridor echo.",
+    "durationSeconds": 3.8,
+    "filename": "SS3K-027_distant_clang.mp3",
+    "relativePath": "assets/audio/scisounds3k/07-atmospheric/SS3K-027_distant_clang.mp3",
+    "assetUrl": "https://scisims3000.github.io/SIAH/assets/audio/scisounds3k/07-atmospheric/SS3K-027_distant_clang.mp3",
+    "published": true,
+    "format": "mp3",
+    "sizeBytes": 86156,
+    "sampleRateHz": 48000,
+    "channels": 2,
+    "channelConfiguration": "stereo",
+    "loopable": false,
+    "scientificContext": "Reflections can alter the apparent distance of an impact.",
+    "accuracyClassification": "Realistic simulation (unvalidated)",
+    "suggestedApplications": [
+      "The Silent Station",
+      "Mystery Sounds"
+    ],
+    "curriculumConnections": [
+      "Sound reflection"
+    ],
+    "tags": {
+      "stage": [
+        "7–8",
+        "9–10"
+      ],
+      "topic": [
+        "Sound reflection"
+      ],
+      "workingScientifically": [
+        "Observing"
+      ],
+      "sourceDate": "27/12/2026",
+      "keywords": [
+        "metal",
+        "impact",
+        "echo",
+        "The Silent Station"
+      ]
+    },
+    "generationMethod": "OpenAI Sound, original text-to-audio",
+    "originalGenerationPrompt": "One distant dull steel clang far down an empty concrete service corridor, muffled attack and hollow natural echoes fading away. Isolated realistic location sound effect, prompt onset, quiet background, no music, people, voices, cinematic effects or other activity.",
+    "generationSeconds": 4,
+    "processing": "High-pass filter at 32 Hz, gain adjustment, trim and short edge fades.",
+    "source": "Generated for SciSounds3K without external recordings.",
+    "usage": "Intended for SIAH, SciSims and classroom reuse. No third-party licence assigned. Illustrative audio only.",
+    "created": "27/12/2026",
+    "modified": "27/12/2026",
+    "version": "0.1.0",
+    "qualityAssessment": {
+      "automated": {
+        "integratedLUFS": -21.0,
+        "truePeakDBTP": -2.91,
+        "peakDBFS": -2.945,
+        "clippedSamples": 0,
+        "decodedFrames": 182400,
+        "peakTimeSeconds": 0.3659,
+        "quietest100msDBFS": -78.83
+      },
+      "listeningReview": "Long hollow echo. Use sparingly at low volume.",
+      "subjectiveSuitabilityOutOf10": 8,
+      "browserPlayback": "Untested"
+    },
+    "approvalStatus": "Approved",
+    "master": {
+      "filename": "SS3K-027_distant_clang.wav",
+      "sizeBytes": 729644,
+      "format": "PCM16 WAV"
+    },
+    "sha256": "62d344e997f68ea4ac6c9faa78351e46919a1195ac920dbb6845cf5e006583f3",
+    "gameTrigger": "Once at a corridor junction, away from objectives."
+  },
+  {
+    "id": "SS3K-028",
+    "title": "Pipe expansion ticks",
+    "categoryId": "05",
+    "category": "Mechanical",
+    "subcategory": "Pipework",
+    "description": "Two sharp metallic ticks in quick succession.",
+    "durationSeconds": 1.4,
+    "filename": "SS3K-028_pipe_ticks.mp3",
+    "relativePath": "assets/audio/scisounds3k/05-mechanical/SS3K-028_pipe_ticks.mp3",
+    "assetUrl": "https://scisims3000.github.io/SIAH/assets/audio/scisounds3k/05-mechanical/SS3K-028_pipe_ticks.mp3",
+    "published": true,
+    "format": "mp3",
+    "sizeBytes": 17012,
+    "sampleRateHz": 48000,
+    "channels": 1,
+    "channelConfiguration": "mono",
+    "loopable": false,
+    "scientificContext": "Constrained thermal expansion can cause slip at supports.",
+    "accuracyClassification": "Realistic simulation (unvalidated)",
+    "suggestedApplications": [
+      "The Silent Station",
+      "Mystery Sounds"
+    ],
+    "curriculumConnections": [
+      "Thermal expansion"
+    ],
+    "tags": {
+      "stage": [
+        "7–8",
+        "9–10"
+      ],
+      "topic": [
+        "Thermal expansion"
+      ],
+      "workingScientifically": [
+        "Observing"
+      ],
+      "sourceDate": "27/12/2026",
+      "keywords": [
+        "pipe",
+        "ticking",
+        "metal",
+        "The Silent Station"
+      ]
+    },
+    "generationMethod": "OpenAI Sound, original text-to-audio",
+    "originalGenerationPrompt": "A short cluster of three uneven dry metallic ticks as a hot water pipe expands against its bracket behind a wall. Small realistic clicks, no water flow. Isolated realistic location sound effect, prompt onset, quiet background, no music, people, voices, cinematic effects or other activity.",
+    "generationSeconds": 4,
+    "processing": "High-pass filter at 32 Hz, gain adjustment, trim and short edge fades.",
+    "source": "Generated for SciSounds3K without external recordings.",
+    "usage": "Intended for SIAH, SciSims and classroom reuse. No third-party licence assigned. Illustrative audio only.",
+    "created": "27/12/2026",
+    "modified": "27/12/2026",
+    "version": "0.1.0",
+    "qualityAssessment": {
+      "automated": {
+        "integratedLUFS": -27.34,
+        "truePeakDBTP": -2.95,
+        "peakDBFS": -3.625,
+        "clippedSamples": 0,
+        "decodedFrames": 67200,
+        "peakTimeSeconds": 0.3574,
+        "quietest100msDBFS": -83.15
+      },
+      "listeningReview": "A clear pair of sharp ticks. The pipe source is ambiguous.",
+      "subjectiveSuitabilityOutOf10": 7.5,
+      "browserPlayback": "Untested"
+    },
+    "approvalStatus": "Approved",
+    "master": {
+      "filename": "SS3K-028_pipe_ticks.wav",
+      "sizeBytes": 134444,
+      "format": "PCM16 WAV"
+    },
+    "sha256": "a2c08e5ad90ca821391317b18ba9bf4258f241b76b670866bab32004e3c7eacb",
+    "gameTrigger": "Occasionally near pipes after equipment warms up."
+  },
+  {
+    "id": "SS3K-029",
+    "title": "Electrical panel crackle",
+    "categoryId": "06",
+    "category": "Physics",
+    "subcategory": "Electrical phenomena",
+    "description": "Two brief bursts of dry electrical crackling.",
+    "durationSeconds": 1.6,
+    "filename": "SS3K-029_panel_crackle.mp3",
+    "relativePath": "assets/audio/scisounds3k/06-physics/SS3K-029_panel_crackle.mp3",
+    "assetUrl": "https://scisims3000.github.io/SIAH/assets/audio/scisounds3k/06-physics/SS3K-029_panel_crackle.mp3",
+    "published": true,
+    "format": "mp3",
+    "sizeBytes": 26348,
+    "sampleRateHz": 48000,
+    "channels": 1,
+    "channelConfiguration": "mono",
+    "loopable": false,
+    "scientificContext": "Crackling is not a measurement of electrical load.",
+    "accuracyClassification": "Artistic interpretation",
+    "suggestedApplications": [
+      "The Silent Station",
+      "Mystery Sounds"
+    ],
+    "curriculumConnections": [
+      "Electric circuits"
+    ],
+    "tags": {
+      "stage": [
+        "7–8",
+        "9–10"
+      ],
+      "topic": [
+        "Electric circuits"
+      ],
+      "workingScientifically": [
+        "Observing"
+      ],
+      "sourceDate": "27/12/2026",
+      "keywords": [
+        "electricity",
+        "crackle",
+        "panel",
+        "The Silent Station"
+      ]
+    },
+    "generationMethod": "OpenAI Sound, original text-to-audio",
+    "originalGenerationPrompt": "Brief uneven sputter of sharp dry electrical crackling from inside a metal cabinet, two short clusters of tiny sharp snaps then quiet. No explosion or alarm. Isolated realistic location sound effect, prompt onset, quiet background, no music, people, voices, cinematic effects or other activity.",
+    "generationSeconds": 2,
+    "processing": "High-pass filter at 32 Hz, gain adjustment, trim and short edge fades.",
+    "source": "Generated for SciSounds3K without external recordings.",
+    "usage": "Intended for SIAH, SciSims and classroom reuse. No third-party licence assigned. Illustrative audio only.",
+    "created": "27/12/2026",
+    "modified": "27/12/2026",
+    "version": "0.1.0",
+    "qualityAssessment": {
+      "automated": {
+        "integratedLUFS": -23.69,
+        "truePeakDBTP": -2.74,
+        "peakDBFS": -2.828,
+        "clippedSamples": 0,
+        "decodedFrames": 76800,
+        "peakTimeSeconds": 0.1404,
+        "quietest100msDBFS": -59.51
+      },
+      "listeningReview": "Short distinct bursts with a dry rattling texture.",
+      "subjectiveSuitabilityOutOf10": 7.5,
+      "browserPlayback": "Untested"
+    },
+    "approvalStatus": "Approved",
+    "master": {
+      "filename": "SS3K-029_panel_crackle.wav",
+      "sizeBytes": 153644,
+      "format": "PCM16 WAV"
+    },
+    "sha256": "b1f6fe350f309e04ac31e2faa7164ebec41613a944aaf058708f6593a652341a",
+    "gameTrigger": "Reserve for an explicit electrical fault scene. Omit in normal operation."
+  },
+  {
+    "id": "SS3K-030",
+    "title": "Water drop in a puddle",
+    "categoryId": "01",
+    "category": "Environmental",
+    "subcategory": "Water",
+    "description": "A single water drop with a short splash.",
+    "durationSeconds": 1.0,
+    "filename": "SS3K-030_water_drip.mp3",
+    "relativePath": "assets/audio/scisounds3k/01-environmental/SS3K-030_water_drip.mp3",
+    "assetUrl": "https://scisims3000.github.io/SIAH/assets/audio/scisounds3k/01-environmental/SS3K-030_water_drip.mp3",
+    "published": true,
+    "format": "mp3",
+    "sizeBytes": 14300,
+    "sampleRateHz": 48000,
+    "channels": 1,
+    "channelConfiguration": "mono",
+    "loopable": false,
+    "scientificContext": "Droplets deform the surface and can trap air.",
+    "accuracyClassification": "Realistic simulation (unvalidated)",
+    "suggestedApplications": [
+      "The Silent Station",
+      "Mystery Sounds"
+    ],
+    "curriculumConnections": [
+      "Surface tension"
+    ],
+    "tags": {
+      "stage": [
+        "7–8",
+        "9–10"
+      ],
+      "topic": [
+        "Surface tension"
+      ],
+      "workingScientifically": [
+        "Observing"
+      ],
+      "sourceDate": "27/12/2026",
+      "keywords": [
+        "water",
+        "drop",
+        "puddle",
+        "The Silent Station"
+      ]
+    },
+    "generationMethod": "OpenAI Sound, original text-to-audio",
+    "originalGenerationPrompt": "One isolated drop of water falling into a shallow puddle on concrete, clear delicate plip with a short hollow room reflection, no running water or second drop. Isolated realistic location sound effect, prompt onset, quiet background, no music, people, voices, cinematic effects or other activity.",
+    "generationSeconds": 2,
+    "processing": "High-pass filter at 32 Hz, gain adjustment, trim and short edge fades.",
+    "source": "Generated for SciSounds3K without external recordings.",
+    "usage": "Intended for SIAH, SciSims and classroom reuse. No third-party licence assigned. Illustrative audio only.",
+    "created": "27/12/2026",
+    "modified": "27/12/2026",
+    "version": "0.1.0",
+    "qualityAssessment": {
+      "automated": {
+        "integratedLUFS": -24.94,
+        "truePeakDBTP": -2.4,
+        "peakDBFS": -2.417,
+        "clippedSamples": 0,
+        "decodedFrames": 48000,
+        "peakTimeSeconds": 0.109,
+        "quietest100msDBFS": -64.621
+      },
+      "listeningReview": "Clear droplet and a delicate secondary splash.",
+      "subjectiveSuitabilityOutOf10": 9,
+      "browserPlayback": "Untested"
+    },
+    "approvalStatus": "Approved",
+    "master": {
+      "filename": "SS3K-030_water_drip.wav",
+      "sizeBytes": 96044,
+      "format": "PCM16 WAV"
+    },
+    "sha256": "34e8c71e7ada6679ac585528057fef645fb8133194413b27c0073dca17fa2a43",
+    "gameTrigger": "Vary spacing near a damp floor."
+  },
+  {
+    "id": "SS3K-031",
+    "title": "Steel frame creak",
+    "categoryId": "07",
+    "category": "Atmospheric",
+    "subcategory": "Building ambience",
+    "description": "A resonant metal groan and rattle.",
+    "durationSeconds": 2.7,
+    "filename": "SS3K-031_steel_creak.mp3",
+    "relativePath": "assets/audio/scisounds3k/07-atmospheric/SS3K-031_steel_creak.mp3",
+    "assetUrl": "https://scisims3000.github.io/SIAH/assets/audio/scisounds3k/07-atmospheric/SS3K-031_steel_creak.mp3",
+    "published": true,
+    "format": "mp3",
+    "sizeBytes": 56588,
+    "sampleRateHz": 48000,
+    "channels": 2,
+    "channelConfiguration": "stereo",
+    "loopable": false,
+    "scientificContext": "The sound cannot establish structural integrity.",
+    "accuracyClassification": "Artistic interpretation",
+    "suggestedApplications": [
+      "The Silent Station",
+      "Mystery Sounds"
+    ],
+    "curriculumConnections": [
+      "Forces"
+    ],
+    "tags": {
+      "stage": [
+        "7–8",
+        "9–10"
+      ],
+      "topic": [
+        "Forces"
+      ],
+      "workingScientifically": [
+        "Observing"
+      ],
+      "sourceDate": "27/12/2026",
+      "keywords": [
+        "steel",
+        "creak",
+        "frame",
+        "The Silent Station"
+      ]
+    },
+    "generationMethod": "OpenAI Sound, original text-to-audio",
+    "originalGenerationPrompt": "A short slow low creaking flex of a structural steel beam in a gust, slight metal strain then release, distant in a large room. No wind itself. Isolated realistic location sound effect, prompt onset, quiet background, no music, people, voices, cinematic effects or other activity.",
+    "generationSeconds": 4,
+    "processing": "High-pass filter at 32 Hz, gain adjustment, trim and short edge fades.",
+    "source": "Generated for SciSounds3K without external recordings.",
+    "usage": "Intended for SIAH, SciSims and classroom reuse. No third-party licence assigned. Illustrative audio only.",
+    "created": "27/12/2026",
+    "modified": "27/12/2026",
+    "version": "0.1.0",
+    "qualityAssessment": {
+      "automated": {
+        "integratedLUFS": -20.99,
+        "truePeakDBTP": -7.37,
+        "peakDBFS": -7.377,
+        "clippedSamples": 0,
+        "decodedFrames": 129600,
+        "peakTimeSeconds": 1.1034,
+        "quietest100msDBFS": -62.579
+      },
+      "listeningReview": "Low metal groan with a brief rattle. Could also suit a heavy hinge.",
+      "subjectiveSuitabilityOutOf10": 8,
+      "browserPlayback": "Untested"
+    },
+    "approvalStatus": "Approved",
+    "master": {
+      "filename": "SS3K-031_steel_creak.wav",
+      "sizeBytes": 518444,
+      "format": "PCM16 WAV"
+    },
+    "sha256": "da46f0db47a8763b99e5760d47cff92041f84b7c353595c8a25a27fda7e677e2",
+    "gameTrigger": "Occasionally during a gust indoors."
+  },
+  {
+    "id": "SS3K-032",
+    "title": "Extractor fan winding down",
+    "categoryId": "05",
+    "category": "Mechanical",
+    "subcategory": "Motors",
+    "description": "A mechanical click and the gradual slowing of a fan.",
+    "durationSeconds": 5.8,
+    "filename": "SS3K-032_fan_coast.mp3",
+    "relativePath": "assets/audio/scisounds3k/05-mechanical/SS3K-032_fan_coast.mp3",
+    "assetUrl": "https://scisims3000.github.io/SIAH/assets/audio/scisounds3k/05-mechanical/SS3K-032_fan_coast.mp3",
+    "published": true,
+    "format": "mp3",
+    "sizeBytes": 58892,
+    "sampleRateHz": 48000,
+    "channels": 1,
+    "channelConfiguration": "mono",
+    "loopable": false,
+    "scientificContext": "Friction and air resistance slow a freely rotating fan.",
+    "accuracyClassification": "Realistic simulation (unvalidated)",
+    "suggestedApplications": [
+      "The Silent Station",
+      "Mystery Sounds"
+    ],
+    "curriculumConnections": [
+      "Energy transfers"
+    ],
+    "tags": {
+      "stage": [
+        "7–8",
+        "9–10"
+      ],
+      "topic": [
+        "Energy transfers"
+      ],
+      "workingScientifically": [
+        "Observing"
+      ],
+      "sourceDate": "27/12/2026",
+      "keywords": [
+        "fan",
+        "motor",
+        "coast",
+        "The Silent Station"
+      ]
+    },
+    "generationMethod": "OpenAI Sound, original text-to-audio",
+    "originalGenerationPrompt": "An electric extractor fan already running at the start loses power and coasts smoothly down, spinning vanes and motor pitch audibly decelerating to a gentle stop by five seconds. No restart. Isolated realistic location sound effect, prompt onset, quiet background, no music, people, voices, cinematic effects or other activity.",
+    "generationSeconds": 6,
+    "processing": "High-pass filter at 32 Hz, gain adjustment, trim and short edge fades. Layered with progressively slowed SS3K-008 ventilation.",
+    "source": "Generated for SciSounds3K without external recordings.",
+    "usage": "Intended for SIAH, SciSims and classroom reuse. No third-party licence assigned. Illustrative audio only.",
+    "created": "27/12/2026",
+    "modified": "27/12/2026",
+    "version": "0.1.0",
+    "qualityAssessment": {
+      "automated": {
+        "integratedLUFS": -21.0,
+        "truePeakDBTP": -3.54,
+        "peakDBFS": -3.537,
+        "clippedSamples": 0,
+        "decodedFrames": 278400,
+        "peakTimeSeconds": 0.4745,
+        "quietest100msDBFS": -58.555
+      },
+      "listeningReview": "Strong deceleration and gradual fall in airflow after the switch.",
+      "subjectiveSuitabilityOutOf10": 8.5,
+      "browserPlayback": "Untested"
+    },
+    "approvalStatus": "Approved",
+    "master": {
+      "filename": "SS3K-032_fan_coast.wav",
+      "sizeBytes": 556844,
+      "format": "PCM16 WAV"
+    },
+    "sha256": "a7bdd8ba3d8e0a8eaa7959d2a1ac8b21dbc9f6ae1e4b353c2a22a7d3766dd6f3",
+    "gameTrigger": "Fade local extractor ambience into this on shutdown. Keep life support separate.",
+    "derivedFrom": [
+      "SS3K-008"
+    ]
+  },
+  {
+    "id": "SS3K-033",
+    "title": "Duct panel flex",
+    "categoryId": "05",
+    "category": "Mechanical",
+    "subcategory": "Ventilation",
+    "description": "A short hollow metal pop.",
+    "durationSeconds": 1.2,
+    "filename": "SS3K-033_duct_pop.mp3",
+    "relativePath": "assets/audio/scisounds3k/05-mechanical/SS3K-033_duct_pop.mp3",
+    "assetUrl": "https://scisims3000.github.io/SIAH/assets/audio/scisounds3k/05-mechanical/SS3K-033_duct_pop.mp3",
+    "published": true,
+    "format": "mp3",
+    "sizeBytes": 13052,
+    "sampleRateHz": 48000,
+    "channels": 1,
+    "channelConfiguration": "mono",
+    "loopable": false,
+    "scientificContext": "A pressure difference can flex a thin panel.",
+    "accuracyClassification": "Realistic simulation (unvalidated)",
+    "suggestedApplications": [
+      "The Silent Station",
+      "Mystery Sounds"
+    ],
+    "curriculumConnections": [
+      "Pressure"
+    ],
+    "tags": {
+      "stage": [
+        "7–8",
+        "9–10"
+      ],
+      "topic": [
+        "Pressure"
+      ],
+      "workingScientifically": [
+        "Observing"
+      ],
+      "sourceDate": "27/12/2026",
+      "keywords": [
+        "duct",
+        "metal",
+        "pressure",
+        "The Silent Station"
+      ]
+    },
+    "generationMethod": "OpenAI Sound, original text-to-audio",
+    "originalGenerationPrompt": "A thin sheet metal air duct flexes inward once under changing pressure, one hollow metallic pop with a short rattling decay overhead. Isolated realistic location sound effect, prompt onset, quiet background, no music, people, voices, cinematic effects or other activity.",
+    "generationSeconds": 2,
+    "processing": "High-pass filter at 32 Hz, gain adjustment, trim and short edge fades.",
+    "source": "Generated for SciSounds3K without external recordings.",
+    "usage": "Intended for SIAH, SciSims and classroom reuse. No third-party licence assigned. Illustrative audio only.",
+    "created": "27/12/2026",
+    "modified": "27/12/2026",
+    "version": "0.1.0",
+    "qualityAssessment": {
+      "automated": {
+        "integratedLUFS": -24.4,
+        "truePeakDBTP": -2.46,
+        "peakDBFS": -2.458,
+        "clippedSamples": 0,
+        "decodedFrames": 57600,
+        "peakTimeSeconds": 0.0867,
+        "quietest100msDBFS": -75.746
+      },
+      "listeningReview": "Bright hollow pop with brief resonance.",
+      "subjectiveSuitabilityOutOf10": 8,
+      "browserPlayback": "Untested"
+    },
+    "approvalStatus": "Approved",
+    "master": {
+      "filename": "SS3K-033_duct_pop.wav",
+      "sizeBytes": 115244,
+      "format": "PCM16 WAV"
+    },
+    "sha256": "1a48b49759ea3e7fb83462c6ec4bf980ae816040bdc6d7ce3fc1a73c9c1d56c3",
+    "gameTrigger": "Occasionally after a ventilation change."
+  },
+  {
+    "id": "SS3K-034",
+    "title": "Drain trickle",
+    "categoryId": "04",
+    "category": "Laboratory",
+    "subcategory": "Laboratory plumbing",
+    "description": "A series of small drips and wet bubbles over soft running water.",
+    "durationSeconds": 2.6,
+    "filename": "SS3K-034_drain_gurgle.mp3",
+    "relativePath": "assets/audio/scisounds3k/04-laboratory/SS3K-034_drain_gurgle.mp3",
+    "assetUrl": "https://scisims3000.github.io/SIAH/assets/audio/scisounds3k/04-laboratory/SS3K-034_drain_gurgle.mp3",
+    "published": true,
+    "format": "mp3",
+    "sizeBytes": 37436,
+    "sampleRateHz": 48000,
+    "channels": 1,
+    "channelConfiguration": "mono",
+    "loopable": false,
+    "scientificContext": "Air and liquid can share a drain.",
+    "accuracyClassification": "Realistic simulation (unvalidated)",
+    "suggestedApplications": [
+      "The Silent Station",
+      "Mystery Sounds"
+    ],
+    "curriculumConnections": [
+      "Fluid flow"
+    ],
+    "tags": {
+      "stage": [
+        "7–8",
+        "9–10"
+      ],
+      "topic": [
+        "Fluid flow"
+      ],
+      "workingScientifically": [
+        "Observing"
+      ],
+      "sourceDate": "27/12/2026",
+      "keywords": [
+        "water",
+        "sink",
+        "drain",
+        "The Silent Station"
+      ]
+    },
+    "generationMethod": "OpenAI Sound, original text-to-audio",
+    "originalGenerationPrompt": "Very clear close-up wet glug-glug-glug, a small quantity of water swirling down a plughole, a series of large irregular popping air bubbles in the drain trap, distinct hollow liquid burbles dying away to quiet. Isolated realistic Foley recording, no running tap, no hiss, no music or voices.",
+    "generationSeconds": 3,
+    "processing": "High-pass filter at 180 Hz, gain adjustment, trim and short edge fades.",
+    "source": "Generated for SciSounds3K without external recordings.",
+    "usage": "Intended for SIAH, SciSims and classroom reuse. No third-party licence assigned. Illustrative audio only.",
+    "created": "27/12/2026",
+    "modified": "27/12/2026",
+    "version": "0.1.0",
+    "qualityAssessment": {
+      "automated": {
+        "integratedLUFS": -28.81,
+        "truePeakDBTP": -2.62,
+        "peakDBFS": -2.679,
+        "clippedSamples": 0,
+        "decodedFrames": 124800,
+        "peakTimeSeconds": 1.1104,
+        "quietest100msDBFS": -37.442
+      },
+      "listeningReview": "Wet bubbling.",
+      "subjectiveSuitabilityOutOf10": 8,
+      "browserPlayback": "Untested"
+    },
+    "approvalStatus": "Approved",
+    "master": {
+      "filename": "SS3K-034_drain_gurgle.wav",
+      "sizeBytes": 249644,
+      "format": "PCM16 WAV"
+    },
+    "sha256": "c58b4861bb62c819b25e763659b25ef265d2e02bc3041ba1b5b1407ee42aee7b",
+    "gameTrigger": "Use at a laboratory sink after drainage."
+  },
+  {
+    "id": "SS3K-035",
+    "title": "Hollow mast knocks",
+    "categoryId": "07",
+    "category": "Atmospheric",
+    "subcategory": "Outdoor structures",
+    "description": "Uneven hollow knocks on a metal structure.",
+    "durationSeconds": 2.9,
+    "filename": "SS3K-035_loose_cable.mp3",
+    "relativePath": "assets/audio/scisounds3k/07-atmospheric/SS3K-035_loose_cable.mp3",
+    "assetUrl": "https://scisims3000.github.io/SIAH/assets/audio/scisounds3k/07-atmospheric/SS3K-035_loose_cable.mp3",
+    "published": true,
+    "format": "mp3",
+    "sizeBytes": 54524,
+    "sampleRateHz": 48000,
+    "channels": 2,
+    "channelConfiguration": "stereo",
+    "loopable": false,
+    "scientificContext": "Wind can drive a cable into intermittent contact with a mast.",
+    "accuracyClassification": "Artistic interpretation",
+    "suggestedApplications": [
+      "The Silent Station",
+      "Mystery Sounds"
+    ],
+    "curriculumConnections": [
+      "Vibration"
+    ],
+    "tags": {
+      "stage": [
+        "7–8",
+        "9–10"
+      ],
+      "topic": [
+        "Vibration"
+      ],
+      "workingScientifically": [
+        "Observing"
+      ],
+      "sourceDate": "27/12/2026",
+      "keywords": [
+        "mast",
+        "cable",
+        "tapping",
+        "The Silent Station"
+      ]
+    },
+    "generationMethod": "OpenAI Sound, original text-to-audio",
+    "originalGenerationPrompt": "A loose cable lightly strikes a hollow metal mast outside, several uneven soft taps with a little cable scrape in between. No background wind. Isolated realistic location sound effect, prompt onset, quiet background, no music, people, voices, cinematic effects or other activity.",
+    "generationSeconds": 4,
+    "processing": "High-pass filter at 32 Hz, gain adjustment, trim and short edge fades.",
+    "source": "Generated for SciSounds3K without external recordings.",
+    "usage": "Intended for SIAH, SciSims and classroom reuse. No third-party licence assigned. Illustrative audio only.",
+    "created": "27/12/2026",
+    "modified": "27/12/2026",
+    "version": "0.1.0",
+    "qualityAssessment": {
+      "automated": {
+        "integratedLUFS": -24.61,
+        "truePeakDBTP": -2.56,
+        "peakDBFS": -2.563,
+        "clippedSamples": 0,
+        "decodedFrames": 139200,
+        "peakTimeSeconds": 0.1112,
+        "quietest100msDBFS": -68.625
+      },
+      "listeningReview": "Sounds like hollow knocks. The cable source is difficult to identify.",
+      "subjectiveSuitabilityOutOf10": 6.5,
+      "browserPlayback": "Untested"
+    },
+    "approvalStatus": "Approved",
+    "master": {
+      "filename": "SS3K-035_loose_cable.wav",
+      "sizeBytes": 556844,
+      "format": "PCM16 WAV"
+    },
+    "sha256": "9c0c1d9001fe662f14751f8644b7337974d1ac05c9f16f4cb96d2921ceab60d9",
+    "gameTrigger": "Near the ridge mast during wind."
+  },
+  {
+    "id": "SS3K-036",
+    "title": "Coolant pump starting",
+    "categoryId": "05",
+    "category": "Mechanical",
+    "subcategory": "Pumps",
+    "description": "Mechanical engagement and a rising motor whir.",
+    "durationSeconds": 5.0,
+    "filename": "SS3K-036_pump_start.mp3",
+    "relativePath": "assets/audio/scisounds3k/05-mechanical/SS3K-036_pump_start.mp3",
+    "assetUrl": "https://scisims3000.github.io/SIAH/assets/audio/scisounds3k/05-mechanical/SS3K-036_pump_start.mp3",
+    "published": true,
+    "format": "mp3",
+    "sizeBytes": 111884,
+    "sampleRateHz": 48000,
+    "channels": 2,
+    "channelConfiguration": "stereo",
+    "loopable": false,
+    "scientificContext": "A running motor does not establish that liquid is flowing.",
+    "accuracyClassification": "Artistic interpretation",
+    "suggestedApplications": [
+      "The Silent Station",
+      "Mystery Sounds"
+    ],
+    "curriculumConnections": [
+      "Energy transfers"
+    ],
+    "tags": {
+      "stage": [
+        "7–8",
+        "9–10"
+      ],
+      "topic": [
+        "Energy transfers"
+      ],
+      "workingScientifically": [
+        "Observing"
+      ],
+      "sourceDate": "27/12/2026",
+      "keywords": [
+        "motor",
+        "pump",
+        "coolant",
+        "The Silent Station"
+      ]
+    },
+    "generationMethod": "OpenAI Sound, original text-to-audio",
+    "originalGenerationPrompt": "A small industrial centrifugal pump starting up, a relay clack then the motor spins up and water rushes through a nearby pipe. Settle into a steady motor sound. Isolated realistic location sound effect, prompt onset, quiet background, no music, people, voices, cinematic effects or other activity.",
+    "generationSeconds": 5,
+    "processing": "High-pass filter at 32 Hz, gain adjustment, trim and short edge fades. Balanced the initial impact against the motor and faded the end.",
+    "source": "Generated for SciSounds3K without external recordings.",
+    "usage": "Intended for SIAH, SciSims and classroom reuse. No third-party licence assigned. Illustrative audio only.",
+    "created": "27/12/2026",
+    "modified": "27/12/2026",
+    "version": "0.1.0",
+    "qualityAssessment": {
+      "automated": {
+        "integratedLUFS": -24.1,
+        "truePeakDBTP": -2.81,
+        "peakDBFS": -3.174,
+        "clippedSamples": 0,
+        "decodedFrames": 240000,
+        "peakTimeSeconds": 0.2808,
+        "quietest100msDBFS": -67.077
+      },
+      "listeningReview": "Clear mechanical engagement followed by a sustained whir. The motor is more obvious than water.",
+      "subjectiveSuitabilityOutOf10": 8,
+      "browserPlayback": "Untested"
+    },
+    "approvalStatus": "Approved",
+    "master": {
+      "filename": "SS3K-036_pump_start.wav",
+      "sizeBytes": 960044,
+      "format": "PCM16 WAV"
+    },
+    "sha256": "4ae6ff5f08932702714eeb962b35e51ceffb3bf238cc3c89e0ae172b53421fc9",
+    "gameTrigger": "Use on pump start only. Crossfade into steady machinery."
+  },
+  {
+    "id": "SS3K-037",
+    "title": "Ignition and start",
+    "categoryId": "05",
+    "category": "Mechanical",
+    "subcategory": "Vehicles",
+    "description": "Key movement, starter cranking, engine catch and idle.",
+    "durationSeconds": 9.0,
+    "filename": "SS3K-037_ignition.mp3",
+    "relativePath": "assets/audio/scisounds3k/05-mechanical/SS3K-037_ignition.mp3",
+    "assetUrl": "https://scisims3000.github.io/SIAH/assets/audio/scisounds3k/05-mechanical/SS3K-037_ignition.mp3",
+    "published": true,
+    "format": "mp3",
+    "sizeBytes": 201356,
+    "sampleRateHz": 48000,
+    "channels": 2,
+    "channelConfiguration": "stereo",
+    "loopable": false,
+    "scientificContext": "Starting the engine does not imply motion.",
+    "accuracyClassification": "Realistic simulation (unvalidated)",
+    "suggestedApplications": [
+      "Kinematics Drive 3000",
+      "Mystery Sounds"
+    ],
+    "curriculumConnections": [
+      "Motion",
+      "Sound"
+    ],
+    "tags": {
+      "stage": [
+        "7–8",
+        "9–10"
+      ],
+      "topic": [
+        "Motion",
+        "Sound"
+      ],
+      "workingScientifically": [
+        "Observing"
+      ],
+      "sourceDate": "28/12/2026",
+      "keywords": [
+        "car",
+        "vehicle",
+        "ignition"
+      ]
+    },
+    "generationMethod": "OpenAI Sound and audio editing",
+    "originalGenerationPrompt": "Original Sound effect: Key movement, starter cranking, engine catch and idle. Authentic isolated vehicle audio, no voices or music.",
+    "generationSeconds": 9,
+    "processing": "Softened opening ignition click relative to engine; increased cranking and idle levels.",
+    "source": "Original Sound generation for SciSounds3K; revised and approved by Bill on 28/12/2026.",
+    "usage": "Intended for SIAH, SciSims and classroom reuse. No third-party licence assigned. Illustrative audio only.",
+    "created": "27/12/2026",
+    "modified": "28/12/2026",
+    "version": "1.0.0",
+    "qualityAssessment": {
+      "automated": {
+        "integratedLUFS": -23.1,
+        "truePeakDBTP": -4.9,
+        "peakDBFS": -4.864,
+        "clippedSamples": 0,
+        "decodedFrames": 432000,
+        "peakTimeSeconds": 1.8892,
+        "quietest100msDBFS": -56.787
+      },
+      "listeningReview": "Approved by Bill after listening to revised clip. No numerical score supplied for this revision.",
+      "subjectiveSuitabilityOutOf10": 7.5,
+      "subjectiveScoreAppliesToPreviousVersion": true,
+      "browserPlayback": "Untested"
+    },
+    "approvalStatus": "Approved",
+    "master": {
+      "filename": "SciSounds3K_CAR_002_Engine_Ignition_v5.wav",
+      "sizeBytes": 1728044,
+      "format": "PCM16 WAV"
+    },
+    "sha256": "ac2cab117c99bfbf7ab0d462a92f00caa3db9b78a0ea841b7567b9c07a827de8",
+    "gameTrigger": "Play once before the idle loop.",
+    "vehicleId": "CAR-002",
+    "previousGenerationPrompt": "Realistic isolated automotive Foley from the driver seat of a small ordinary four-cylinder petrol hatchback with windows closed. From quiet, starter motor cranks briefly, engine catches, revs rise slightly then settle into a gentle idle. No chime or door. No music, speech, other traffic, dramatic effects or radio."
+  },
+  {
+    "id": "SS3K-038",
+    "title": "Petrol idle",
+    "categoryId": "05",
+    "category": "Mechanical",
+    "subcategory": "Vehicles",
+    "description": "Petrol idle. Steady low engine pulses.",
+    "durationSeconds": 8.0,
+    "filename": "SS3K-038_idle.mp3",
+    "relativePath": "assets/audio/scisounds3k/05-mechanical/SS3K-038_idle.mp3",
+    "assetUrl": "https://scisims3000.github.io/SIAH/assets/audio/scisounds3k/05-mechanical/SS3K-038_idle.mp3",
+    "published": true,
+    "format": "mp3",
+    "sizeBytes": 93405,
+    "sampleRateHz": 44100,
+    "channels": 1,
+    "channelConfiguration": "mono",
+    "loopable": true,
+    "scientificContext": "Zero velocity is possible with a running engine.",
+    "accuracyClassification": "Realistic simulation (unvalidated)",
+    "suggestedApplications": [
+      "Kinematics Drive 3000",
+      "Mystery Sounds"
+    ],
+    "curriculumConnections": [
+      "Motion",
+      "Sound"
+    ],
+    "tags": {
+      "stage": [
+        "7–8",
+        "9–10"
+      ],
+      "topic": [
+        "Motion",
+        "Sound"
+      ],
+      "workingScientifically": [
+        "Observing"
+      ],
+      "sourceDate": "27/12/2026",
+      "keywords": [
+        "car",
+        "vehicle",
+        "idle"
+      ]
+    },
+    "generationMethod": "Earlier SciSounds3K vehicle recording",
+    "originalGenerationPrompt": "Unavailable in the archived WAV.",
+    "generationSeconds": 8.0,
+    "processing": "Original approved WAV preserved byte for byte. MP3 gain adjusted to −23 LUFS for web use.",
+    "source": "SciSounds3K_CAR_003_Engine_Idle.wav",
+    "usage": "Intended for SIAH, SciSims and classroom reuse. No third-party licence assigned. Illustrative audio only.",
+    "created": "27/12/2026",
+    "modified": "27/12/2026",
+    "version": "1.0.0",
+    "qualityAssessment": {
+      "automated": {
+        "integratedLUFS": -23.0,
+        "truePeakDBTP": -10.35,
+        "peakDBFS": -10.367,
+        "clippedSamples": 0,
+        "decodedFrames": 352800,
+        "peakTimeSeconds": 7.5739,
+        "quietest100msDBFS": -23.453,
+        "mp3JoinStepDBFS": -84.088,
+        "mp3JoinLevelDifferenceDB": 1.05
+      },
+      "listeningReview": "Steady low engine pulses.",
+      "browserPlayback": "Untested",
+      "subjectiveSuitabilityOutOf10": 8
+    },
+    "approvalStatus": "Approved",
+    "master": {
+      "filename": "SS3K-038_idle.wav",
+      "sizeBytes": 705644,
+      "format": "PCM16 WAV"
+    },
+    "sha256": "0f260e9de1ab679eb7ae3728fc8bd999c1ea12b277501e40fb1dc57a79dc6a12",
+    "gameTrigger": "Loop when stationary with engine running. Crossfade at the seam.",
+    "vehicleId": "CAR-003"
+  },
+  {
+    "id": "SS3K-039",
+    "title": "Hard acceleration",
+    "categoryId": "05",
+    "category": "Mechanical",
+    "subcategory": "Vehicles",
+    "description": "Hard acceleration. Sustained rising engine note.",
+    "durationSeconds": 7.0,
+    "filename": "SS3K-039_hard_acceleration.mp3",
+    "relativePath": "assets/audio/scisounds3k/05-mechanical/SS3K-039_hard_acceleration.mp3",
+    "assetUrl": "https://scisims3000.github.io/SIAH/assets/audio/scisounds3k/05-mechanical/SS3K-039_hard_acceleration.mp3",
+    "published": true,
+    "format": "mp3",
+    "sizeBytes": 80003,
+    "sampleRateHz": 44100,
+    "channels": 1,
+    "channelConfiguration": "mono",
+    "loopable": false,
+    "scientificContext": "Engine pitch is not a speed measurement.",
+    "accuracyClassification": "Realistic simulation (unvalidated)",
+    "suggestedApplications": [
+      "Kinematics Drive 3000",
+      "Mystery Sounds"
+    ],
+    "curriculumConnections": [
+      "Motion",
+      "Sound"
+    ],
+    "tags": {
+      "stage": [
+        "7–8",
+        "9–10"
+      ],
+      "topic": [
+        "Motion",
+        "Sound"
+      ],
+      "workingScientifically": [
+        "Observing"
+      ],
+      "sourceDate": "27/12/2026",
+      "keywords": [
+        "car",
+        "vehicle",
+        "hard",
+        "acceleration"
+      ]
+    },
+    "generationMethod": "Earlier SciSounds3K vehicle recording",
+    "originalGenerationPrompt": "Unavailable in the archived WAV.",
+    "generationSeconds": 7.0,
+    "processing": "Original approved WAV preserved byte for byte. MP3 gain adjusted to −23 LUFS for web use.",
+    "source": "SciSounds3K_CAR_004_Hard_Acceleration.wav",
+    "usage": "Intended for SIAH, SciSims and classroom reuse. No third-party licence assigned. Illustrative audio only.",
+    "created": "27/12/2026",
+    "modified": "27/12/2026",
+    "version": "1.0.0",
+    "qualityAssessment": {
+      "automated": {
+        "integratedLUFS": -22.98,
+        "truePeakDBTP": -13.89,
+        "peakDBFS": -13.891,
+        "clippedSamples": 0,
+        "decodedFrames": 308700,
+        "peakTimeSeconds": 6.6911,
+        "quietest100msDBFS": -27.827
+      },
+      "listeningReview": "Sustained rising engine note.",
+      "browserPlayback": "Untested",
+      "subjectiveSuitabilityOutOf10": 8
+    },
+    "approvalStatus": "Approved",
+    "master": {
+      "filename": "SS3K-039_hard_acceleration.wav",
+      "sizeBytes": 617444,
+      "format": "PCM16 WAV"
+    },
+    "sha256": "cfb3a07d530e440b7b2daae2331cd4c71dd2dc5d20a9b0a6042c5816109c02ef",
+    "gameTrigger": "Fade in for sustained throttle. Stop on release.",
+    "vehicleId": "CAR-004"
+  },
+  {
+    "id": "SS3K-040",
+    "title": "Manual upshift",
+    "categoryId": "05",
+    "category": "Mechanical",
+    "subcategory": "Vehicles",
+    "description": "Acceleration followed by one manual upshift and a fall in engine RPM.",
+    "durationSeconds": 4.5,
+    "filename": "SS3K-040_upshift_1.mp3",
+    "relativePath": "assets/audio/scisounds3k/05-mechanical/SS3K-040_upshift_1.mp3",
+    "assetUrl": "https://scisims3000.github.io/SIAH/assets/audio/scisounds3k/05-mechanical/SS3K-040_upshift_1.mp3",
+    "published": true,
+    "format": "mp3",
+    "sizeBytes": 75308,
+    "sampleRateHz": 48000,
+    "channels": 2,
+    "channelConfiguration": "stereo",
+    "loopable": false,
+    "scientificContext": "Engine speed can fall while the car still accelerates.",
+    "accuracyClassification": "Realistic simulation (unvalidated)",
+    "suggestedApplications": [
+      "Kinematics Drive 3000",
+      "Mystery Sounds"
+    ],
+    "curriculumConnections": [
+      "Motion",
+      "Sound"
+    ],
+    "tags": {
+      "stage": [
+        "7–8",
+        "9–10"
+      ],
+      "topic": [
+        "Motion",
+        "Sound"
+      ],
+      "workingScientifically": [
+        "Observing"
+      ],
+      "sourceDate": "28/12/2026",
+      "keywords": [
+        "car",
+        "vehicle",
+        "upshift",
+        "1"
+      ]
+    },
+    "generationMethod": "OpenAI Sound and audio editing",
+    "originalGenerationPrompt": "Original Sound effect: Acceleration followed by one manual upshift and a fall in engine RPM. Authentic isolated vehicle audio, no voices or music.",
+    "generationSeconds": 4.5,
+    "processing": "Gain balancing and suppression of prominent mechanical transients.",
+    "source": "Original Sound generation for SciSounds3K; revised and approved by Bill on 28/12/2026.",
+    "usage": "Intended for SIAH, SciSims and classroom reuse. No third-party licence assigned. Illustrative audio only.",
+    "created": "27/12/2026",
+    "modified": "28/12/2026",
+    "version": "1.0.0",
+    "qualityAssessment": {
+      "automated": {
+        "integratedLUFS": -19.5,
+        "truePeakDBTP": -5.0,
+        "peakDBFS": -5.036,
+        "clippedSamples": 0,
+        "decodedFrames": 216000,
+        "peakTimeSeconds": 1.9644,
+        "quietest100msDBFS": -50.692
+      },
+      "listeningReview": "Approved by Bill after listening to revised clip. No numerical score supplied for this revision.",
+      "subjectiveSuitabilityOutOf10": 8,
+      "subjectiveScoreAppliesToPreviousVersion": true,
+      "browserPlayback": "Untested"
+    },
+    "approvalStatus": "Approved",
+    "master": {
+      "filename": "SciSounds3K_CAR_005A_Manual_Upshift_v2.wav",
+      "sizeBytes": 864044,
+      "format": "PCM16 WAV"
+    },
+    "sha256": "69f828dea72cbf55393e9a0ba30086022568cdfc644b6e161000b4ddb6c95bc4",
+    "gameTrigger": "Play once when shifting to a higher gear.",
+    "vehicleId": "CAR-005A",
+    "previousGenerationPrompt": "Unavailable in the archived WAV."
+  },
+  {
+    "id": "SS3K-041",
+    "title": "Manual downshift",
+    "categoryId": "05",
+    "category": "Mechanical",
+    "subcategory": "Vehicles",
+    "description": "One manual downshift with an increase in engine RPM and engine braking.",
+    "durationSeconds": 4.5,
+    "filename": "SS3K-041_upshift_2.mp3",
+    "relativePath": "assets/audio/scisounds3k/05-mechanical/SS3K-041_upshift_2.mp3",
+    "assetUrl": "https://scisims3000.github.io/SIAH/assets/audio/scisounds3k/05-mechanical/SS3K-041_upshift_2.mp3",
+    "published": true,
+    "format": "mp3",
+    "sizeBytes": 76340,
+    "sampleRateHz": 48000,
+    "channels": 2,
+    "channelConfiguration": "stereo",
+    "loopable": false,
+    "scientificContext": "Engine speed can fall while the car still accelerates.",
+    "accuracyClassification": "Realistic simulation (unvalidated)",
+    "suggestedApplications": [
+      "Kinematics Drive 3000",
+      "Mystery Sounds"
+    ],
+    "curriculumConnections": [
+      "Motion",
+      "Sound"
+    ],
+    "tags": {
+      "stage": [
+        "7–8",
+        "9–10"
+      ],
+      "topic": [
+        "Motion",
+        "Sound"
+      ],
+      "workingScientifically": [
+        "Observing"
+      ],
+      "sourceDate": "28/12/2026",
+      "keywords": [
+        "car",
+        "vehicle",
+        "upshift",
+        "2"
+      ]
+    },
+    "generationMethod": "OpenAI Sound and audio editing",
+    "originalGenerationPrompt": "Original Sound effect: One manual downshift with an increase in engine RPM and engine braking. Authentic isolated vehicle audio, no voices or music.",
+    "generationSeconds": 4.5,
+    "processing": "Gain balancing and suppression of prominent mechanical transients.",
+    "source": "Original Sound generation for SciSounds3K; revised and approved by Bill on 28/12/2026.",
+    "usage": "Intended for SIAH, SciSims and classroom reuse. No third-party licence assigned. Illustrative audio only.",
+    "created": "27/12/2026",
+    "modified": "28/12/2026",
+    "version": "1.0.0",
+    "qualityAssessment": {
+      "automated": {
+        "integratedLUFS": -21.3,
+        "truePeakDBTP": -4.9,
+        "peakDBFS": -5.036,
+        "clippedSamples": 0,
+        "decodedFrames": 216000,
+        "peakTimeSeconds": 2.844,
+        "quietest100msDBFS": -41.015
+      },
+      "listeningReview": "Approved by Bill after listening to revised clip. No numerical score supplied for this revision.",
+      "subjectiveSuitabilityOutOf10": 8,
+      "subjectiveScoreAppliesToPreviousVersion": true,
+      "browserPlayback": "Untested"
+    },
+    "approvalStatus": "Approved",
+    "master": {
+      "filename": "SciSounds3K_CAR_005B_Manual_Downshift_v2.wav",
+      "sizeBytes": 864044,
+      "format": "PCM16 WAV"
+    },
+    "sha256": "c6ecce28ab07ad5e553241811b1fcf6e2c78b1e29d1b8a7e8a59036f3d29c330",
+    "gameTrigger": "Play once when shifting to a lower gear.",
+    "vehicleId": "CAR-005B",
+    "previousGenerationPrompt": "Unavailable in the archived WAV."
+  },
+  {
+    "id": "SS3K-042",
+    "title": "Tyres on asphalt",
+    "categoryId": "05",
+    "category": "Mechanical",
+    "subcategory": "Vehicles",
+    "description": "Tyres on asphalt. Broad steady road hiss.",
+    "durationSeconds": 7.0,
+    "filename": "SS3K-042_asphalt.mp3",
+    "relativePath": "assets/audio/scisounds3k/05-mechanical/SS3K-042_asphalt.mp3",
+    "assetUrl": "https://scisims3000.github.io/SIAH/assets/audio/scisounds3k/05-mechanical/SS3K-042_asphalt.mp3",
+    "published": true,
+    "format": "mp3",
+    "sizeBytes": 80525,
+    "sampleRateHz": 44100,
+    "channels": 1,
+    "channelConfiguration": "mono",
+    "loopable": true,
+    "scientificContext": "The sound is a qualitative speed cue.",
+    "accuracyClassification": "Realistic simulation (unvalidated)",
+    "suggestedApplications": [
+      "Kinematics Drive 3000",
+      "Mystery Sounds"
+    ],
+    "curriculumConnections": [
+      "Motion",
+      "Sound"
+    ],
+    "tags": {
+      "stage": [
+        "7–8",
+        "9–10"
+      ],
+      "topic": [
+        "Motion",
+        "Sound"
+      ],
+      "workingScientifically": [
+        "Observing"
+      ],
+      "sourceDate": "27/12/2026",
+      "keywords": [
+        "car",
+        "vehicle",
+        "asphalt"
+      ]
+    },
+    "generationMethod": "Earlier SciSounds3K vehicle recording",
+    "originalGenerationPrompt": "Unavailable in the archived WAV.",
+    "generationSeconds": 7.0,
+    "processing": "Original approved WAV preserved byte for byte. MP3 gain adjusted to −23 LUFS for web use.",
+    "source": "SciSounds3K_CAR_006_Tyres_Asphalt.wav",
+    "usage": "Intended for SIAH, SciSims and classroom reuse. No third-party licence assigned. Illustrative audio only.",
+    "created": "27/12/2026",
+    "modified": "27/12/2026",
+    "version": "1.0.0",
+    "qualityAssessment": {
+      "automated": {
+        "integratedLUFS": -23.01,
+        "truePeakDBTP": -10.83,
+        "peakDBFS": -10.83,
+        "clippedSamples": 0,
+        "decodedFrames": 308700,
+        "peakTimeSeconds": 3.5842,
+        "quietest100msDBFS": -30.346,
+        "mp3JoinStepDBFS": -75.8,
+        "mp3JoinLevelDifferenceDB": 0.78
+      },
+      "listeningReview": "Broad steady road hiss.",
+      "browserPlayback": "Untested",
+      "subjectiveSuitabilityOutOf10": 8
+    },
+    "approvalStatus": "Approved",
+    "master": {
+      "filename": "SS3K-042_asphalt.wav",
+      "sizeBytes": 617444,
+      "format": "PCM16 WAV"
+    },
+    "sha256": "a3e7b6c1c1861ca8d172c297965d582d05ae49f160a04b034c492444c3ee3d0d",
+    "gameTrigger": "Control gain with absolute speed. Mute at rest.",
+    "vehicleId": "CAR-006"
+  },
+  {
+    "id": "SS3K-043",
+    "title": "Car passing",
+    "categoryId": "05",
+    "category": "Mechanical",
+    "subcategory": "Vehicles",
+    "description": "Car passing. Distinct approach and departure.",
+    "durationSeconds": 6.0,
+    "filename": "SS3K-043_pass_by.mp3",
+    "relativePath": "assets/audio/scisounds3k/05-mechanical/SS3K-043_pass_by.mp3",
+    "assetUrl": "https://scisims3000.github.io/SIAH/assets/audio/scisounds3k/05-mechanical/SS3K-043_pass_by.mp3",
+    "published": true,
+    "format": "mp3",
+    "sizeBytes": 64466,
+    "sampleRateHz": 44100,
+    "channels": 1,
+    "channelConfiguration": "mono",
+    "loopable": false,
+    "scientificContext": "Doppler demonstration only. No calibrated velocity.",
+    "accuracyClassification": "Realistic simulation (unvalidated)",
+    "suggestedApplications": [
+      "Kinematics Drive 3000",
+      "Mystery Sounds"
+    ],
+    "curriculumConnections": [
+      "Motion",
+      "Sound"
+    ],
+    "tags": {
+      "stage": [
+        "7–8",
+        "9–10"
+      ],
+      "topic": [
+        "Motion",
+        "Sound"
+      ],
+      "workingScientifically": [
+        "Observing"
+      ],
+      "sourceDate": "27/12/2026",
+      "keywords": [
+        "car",
+        "vehicle",
+        "pass",
+        "by"
+      ]
+    },
+    "generationMethod": "Earlier SciSounds3K vehicle recording",
+    "originalGenerationPrompt": "Unavailable in the archived WAV.",
+    "generationSeconds": 6.0,
+    "processing": "Original approved WAV preserved byte for byte. MP3 gain adjusted to −23 LUFS for web use.",
+    "source": "SciSounds3K_CAR_009_Car_Passing.wav",
+    "usage": "Intended for SIAH, SciSims and classroom reuse. No third-party licence assigned. Illustrative audio only.",
+    "created": "27/12/2026",
+    "modified": "27/12/2026",
+    "version": "1.0.0",
+    "qualityAssessment": {
+      "automated": {
+        "integratedLUFS": -23.0,
+        "truePeakDBTP": -9.71,
+        "peakDBFS": -9.707,
+        "clippedSamples": 0,
+        "decodedFrames": 264600,
+        "peakTimeSeconds": 2.9936,
+        "quietest100msDBFS": -40.681
+      },
+      "listeningReview": "Distinct approach and departure.",
+      "browserPlayback": "Untested",
+      "subjectiveSuitabilityOutOf10": 8
+    },
+    "approvalStatus": "Approved",
+    "master": {
+      "filename": "SS3K-043_pass_by.wav",
+      "sizeBytes": 529244,
+      "format": "PCM16 WAV"
+    },
+    "sha256": "90ae4f27a71ffa932a449789aceb77be49c0b0d9932e3b0785fa5b5649c25701",
+    "gameTrigger": "Use for a stationary observer, not cockpit playback.",
+    "vehicleId": "CAR-009"
+  },
+  {
+    "id": "SS3K-044",
+    "title": "Engine shutdown",
+    "categoryId": "05",
+    "category": "Mechanical",
+    "subcategory": "Vehicles",
+    "description": "Idling followed by engine rundown and quiet tail.",
+    "durationSeconds": 8.0,
+    "filename": "SS3K-044_shutdown.mp3",
+    "relativePath": "assets/audio/scisounds3k/05-mechanical/SS3K-044_shutdown.mp3",
+    "assetUrl": "https://scisims3000.github.io/SIAH/assets/audio/scisounds3k/05-mechanical/SS3K-044_shutdown.mp3",
+    "published": true,
+    "format": "mp3",
+    "sizeBytes": 176996,
+    "sampleRateHz": 48000,
+    "channels": 2,
+    "channelConfiguration": "stereo",
+    "loopable": false,
+    "scientificContext": "Rotating components retain energy.",
+    "accuracyClassification": "Realistic simulation (unvalidated)",
+    "suggestedApplications": [
+      "Kinematics Drive 3000",
+      "Mystery Sounds"
+    ],
+    "curriculumConnections": [
+      "Motion",
+      "Sound"
+    ],
+    "tags": {
+      "stage": [
+        "7–8",
+        "9–10"
+      ],
+      "topic": [
+        "Motion",
+        "Sound"
+      ],
+      "workingScientifically": [
+        "Observing"
+      ],
+      "sourceDate": "28/12/2026",
+      "keywords": [
+        "car",
+        "vehicle",
+        "shutdown"
+      ]
+    },
+    "generationMethod": "OpenAI Sound and audio editing",
+    "originalGenerationPrompt": "Original Sound effect: Idling followed by engine rundown and quiet tail. Authentic isolated vehicle audio, no voices or music.",
+    "generationSeconds": 8,
+    "processing": "Gain balancing, reduced late mechanical transient and short edge fades.",
+    "source": "Original Sound generation for SciSounds3K; revised and approved by Bill on 28/12/2026.",
+    "usage": "Intended for SIAH, SciSims and classroom reuse. No third-party licence assigned. Illustrative audio only.",
+    "created": "27/12/2026",
+    "modified": "28/12/2026",
+    "version": "1.0.0",
+    "qualityAssessment": {
+      "automated": {
+        "integratedLUFS": -23.4,
+        "truePeakDBTP": -6.8,
+        "peakDBFS": -6.758,
+        "clippedSamples": 0,
+        "decodedFrames": 384000,
+        "peakTimeSeconds": 0.6595,
+        "quietest100msDBFS": -68.711
+      },
+      "listeningReview": "Approved by Bill after listening to revised clip. No numerical score supplied for this revision.",
+      "subjectiveSuitabilityOutOf10": 7,
+      "subjectiveScoreAppliesToPreviousVersion": true,
+      "browserPlayback": "Untested"
+    },
+    "approvalStatus": "Approved",
+    "master": {
+      "filename": "SciSounds3K_CAR_010_Engine_Shutdown_v2.wav",
+      "sizeBytes": 1536044,
+      "format": "PCM16 WAV"
+    },
+    "sha256": "e12947ae382ecc49fcbf00cffc4163b86c69989e2f72e4972aad3283a9d200c1",
+    "gameTrigger": "Play once on ignition off.",
+    "vehicleId": "CAR-010",
+    "previousGenerationPrompt": "Unavailable in the archived WAV."
+  },
+  {
+    "id": "SS3K-045",
+    "title": "Gravel under tyres",
+    "categoryId": "05",
+    "category": "Mechanical",
+    "subcategory": "Vehicles",
+    "description": "Dry irregular stone crunch and rolling tyres on coarse gravel.",
+    "durationSeconds": 7.0,
+    "filename": "SS3K-045_gravel.mp3",
+    "relativePath": "assets/audio/scisounds3k/05-mechanical/SS3K-045_gravel.mp3",
+    "assetUrl": "https://scisims3000.github.io/SIAH/assets/audio/scisounds3k/05-mechanical/SS3K-045_gravel.mp3",
+    "published": true,
+    "format": "mp3",
+    "sizeBytes": 195356,
+    "sampleRateHz": 48000,
+    "channels": 2,
+    "channelConfiguration": "stereo",
+    "loopable": false,
+    "scientificContext": "Loose surface sound alone does not measure friction.",
+    "accuracyClassification": "Realistic simulation (unvalidated)",
+    "suggestedApplications": [
+      "Kinematics Drive 3000",
+      "Mystery Sounds"
+    ],
+    "curriculumConnections": [
+      "Motion",
+      "Sound"
+    ],
+    "tags": {
+      "stage": [
+        "7–8",
+        "9–10"
+      ],
+      "topic": [
+        "Motion",
+        "Sound"
+      ],
+      "workingScientifically": [
+        "Observing"
+      ],
+      "sourceDate": "28/12/2026",
+      "keywords": [
+        "car",
+        "vehicle",
+        "gravel"
+      ]
+    },
+    "generationMethod": "OpenAI Sound and audio editing",
+    "originalGenerationPrompt": "Original Sound effect: Dry irregular stone crunch and rolling tyres on coarse gravel. Authentic isolated vehicle audio, no voices or music.",
+    "generationSeconds": 7,
+    "processing": "Gain balancing, peak control and short edge fades; not verified as a seamless loop.",
+    "source": "Original Sound generation for SciSounds3K; revised and approved by Bill on 28/12/2026.",
+    "usage": "Intended for SIAH, SciSims and classroom reuse. No third-party licence assigned. Illustrative audio only.",
+    "created": "27/12/2026",
+    "modified": "28/12/2026",
+    "version": "1.0.0",
+    "qualityAssessment": {
+      "automated": {
+        "integratedLUFS": -28.7,
+        "truePeakDBTP": -4.8,
+        "peakDBFS": -5.036,
+        "clippedSamples": 0,
+        "decodedFrames": 336000,
+        "peakTimeSeconds": 4.4244,
+        "quietest100msDBFS": -57.124
+      },
+      "listeningReview": "Approved by Bill after listening to revised clip. No numerical score supplied for this revision.",
+      "subjectiveSuitabilityOutOf10": 7,
+      "subjectiveScoreAppliesToPreviousVersion": true,
+      "browserPlayback": "Untested"
+    },
+    "approvalStatus": "Approved",
+    "master": {
+      "filename": "SciSounds3K_CAR_007_Tyres_On_Gravel_v2.wav",
+      "sizeBytes": 1344044,
+      "format": "PCM16 WAV"
+    },
+    "sha256": "ed55b645eaa8190a62625ee1108a4b5be4c479f829ad00816feeee23e64ae84b",
+    "gameTrigger": "Crossfade from asphalt on gravel; overlap/retrigger if needed.",
+    "vehicleId": "CAR-007",
+    "previousGenerationPrompt": "Low speed car tyre rolling continuously through loose coarse dry gravel. Close wheel arch perspective. Distinct irregular crunchy stone crackles and tiny rocks flicking against the underside over low gritty rumble, constant pace throughout. No rain, hiss, wind or engine. Realistic isolated automotive sound, no music, speech or other traffic."
+  },
+  {
+    "id": "SS3K-046",
+    "title": "Emergency braking",
+    "categoryId": "05",
+    "category": "Mechanical",
+    "subcategory": "Vehicles",
+    "description": "Hard braking on dry asphalt with tyre friction and braking shudder.",
+    "durationSeconds": 5.0,
+    "filename": "SS3K-046_emergency_braking.mp3",
+    "relativePath": "assets/audio/scisounds3k/05-mechanical/SS3K-046_emergency_braking.mp3",
+    "assetUrl": "https://scisims3000.github.io/SIAH/assets/audio/scisounds3k/05-mechanical/SS3K-046_emergency_braking.mp3",
+    "published": true,
+    "format": "mp3",
+    "sizeBytes": 112460,
+    "sampleRateHz": 48000,
+    "channels": 2,
+    "channelConfiguration": "stereo",
+    "loopable": false,
+    "scientificContext": "Illustrative pulse and stopping time only.",
+    "accuracyClassification": "Realistic simulation (unvalidated)",
+    "suggestedApplications": [
+      "Kinematics Drive 3000",
+      "Mystery Sounds"
+    ],
+    "curriculumConnections": [
+      "Motion",
+      "Sound"
+    ],
+    "tags": {
+      "stage": [
+        "7–8",
+        "9–10"
+      ],
+      "topic": [
+        "Motion",
+        "Sound"
+      ],
+      "workingScientifically": [
+        "Observing"
+      ],
+      "sourceDate": "28/12/2026",
+      "keywords": [
+        "car",
+        "vehicle",
+        "emergency",
+        "braking"
+      ]
+    },
+    "generationMethod": "OpenAI Sound and audio editing",
+    "originalGenerationPrompt": "Original Sound effect: Hard braking on dry asphalt with tyre friction and braking shudder. Authentic isolated vehicle audio, no voices or music.",
+    "generationSeconds": 5,
+    "processing": "Gain balancing, peak control and short edge fades.",
+    "source": "Original Sound generation for SciSounds3K; revised and approved by Bill on 28/12/2026.",
+    "usage": "Intended for SIAH, SciSims and classroom reuse. No third-party licence assigned. Illustrative audio only.",
+    "created": "27/12/2026",
+    "modified": "28/12/2026",
+    "version": "1.0.0",
+    "qualityAssessment": {
+      "automated": {
+        "integratedLUFS": -22.6,
+        "truePeakDBTP": -5.0,
+        "peakDBFS": -5.036,
+        "clippedSamples": 0,
+        "decodedFrames": 240000,
+        "peakTimeSeconds": 4.9552,
+        "quietest100msDBFS": -47.711
+      },
+      "listeningReview": "Approved by Bill after listening to revised clip. No numerical score supplied for this revision.",
+      "subjectiveSuitabilityOutOf10": 7,
+      "subjectiveScoreAppliesToPreviousVersion": true,
+      "browserPlayback": "Untested"
+    },
+    "approvalStatus": "Approved",
+    "master": {
+      "filename": "SciSounds3K_CAR_008_Emergency_Braking_v2.wav",
+      "sizeBytes": 960044,
+      "format": "PCM16 WAV"
+    },
+    "sha256": "67b26f37994f5d8b5f20e27be78a4af64118230195451b6b7d2b2b51b0e11b30",
+    "gameTrigger": "Trigger once in an emergency stop. Fade out at measured zero speed.",
+    "vehicleId": "CAR-008",
+    "previousGenerationPrompt": "Emergency braking in an ordinary hatchback from inside with windows closed. Rapid dry asphalt rolling rumble abruptly decelerates with short low fluttering ABS vibration through the cabin, little tyre scrub, suspension rocks gently as the car stops and falls silent. No pitched squeal, no whistle, no impact, no horn. Realistic isolated automotive sound, no music, speech or other traffic."
+  },
+  {
+    "id": "SS3K-047",
+    "title": "Electric car pulling away",
+    "categoryId": "05",
+    "category": "Mechanical",
+    "subcategory": "Vehicles",
+    "description": "Electric traction motor acceleration and road noise.",
+    "durationSeconds": 5.47,
+    "filename": "SS3K-047_ev_acceleration.mp3",
+    "relativePath": "assets/audio/scisounds3k/05-mechanical/SS3K-047_ev_acceleration.mp3",
+    "assetUrl": "https://scisims3000.github.io/SIAH/assets/audio/scisounds3k/05-mechanical/SS3K-047_ev_acceleration.mp3",
+    "published": true,
+    "format": "mp3",
+    "sizeBytes": 117980,
+    "sampleRateHz": 48000,
+    "channels": 2,
+    "channelConfiguration": "stereo",
+    "loopable": false,
+    "scientificContext": "An illustrative cabin mix, not a specific make or model.",
+    "accuracyClassification": "Realistic simulation (unvalidated)",
+    "suggestedApplications": [
+      "Kinematics Drive 3000",
+      "Mystery Sounds"
+    ],
+    "curriculumConnections": [
+      "Motion",
+      "Sound"
+    ],
+    "tags": {
+      "stage": [
+        "7–8",
+        "9–10"
+      ],
+      "topic": [
+        "Motion",
+        "Sound"
+      ],
+      "workingScientifically": [
+        "Observing"
+      ],
+      "sourceDate": "28/12/2026",
+      "keywords": [
+        "car",
+        "vehicle",
+        "ev",
+        "acceleration"
+      ]
+    },
+    "generationMethod": "OpenAI Sound and audio editing",
+    "originalGenerationPrompt": "Original Sound effect: Electric traction motor acceleration and road noise. Authentic isolated vehicle audio, no voices or music.",
+    "generationSeconds": 7,
+    "processing": "Gain balancing; trimmed initial transient then removed further click cluster with smooth crossfade.",
+    "source": "Original Sound generation for SciSounds3K; revised and approved by Bill on 28/12/2026.",
+    "usage": "Intended for SIAH, SciSims and classroom reuse. No third-party licence assigned. Illustrative audio only.",
+    "created": "27/12/2026",
+    "modified": "28/12/2026",
+    "version": "1.0.0",
+    "qualityAssessment": {
+      "automated": {
+        "integratedLUFS": -20.5,
+        "truePeakDBTP": -7.3,
+        "peakDBFS": -7.35,
+        "clippedSamples": 0,
+        "decodedFrames": 262560,
+        "peakTimeSeconds": 2.4185,
+        "quietest100msDBFS": -39.201
+      },
+      "listeningReview": "Approved by Bill after listening to revised clip. No numerical score supplied for this revision.",
+      "subjectiveSuitabilityOutOf10": 6,
+      "subjectiveScoreAppliesToPreviousVersion": true,
+      "browserPlayback": "Untested"
+    },
+    "approvalStatus": "Approved",
+    "master": {
+      "filename": "SciSounds3K_CAR_011_Electric_Motor_Acceleration_v4.wav",
+      "sizeBytes": 1050284,
+      "format": "PCM16 WAV"
+    },
+    "sha256": "fe7ccc2182332e6cf8171eba13ef8bf218dec2146bfded5da5ddfa5c8baa1753",
+    "gameTrigger": "Use in EV mode with petrol layer muted.",
+    "vehicleId": "CAR-011",
+    "previousGenerationPrompt": "Real quiet modern electric family car accelerating smoothly from rest to city speed, driver seat windows closed, dominant low rubber tyre roll and subdued airy road rush gradually building, a barely perceptible soft rising electric motor whir under the tyres. No synthetic space sounds, no beeps or combustion engine. Realistic isolated automotive sound, no music, speech or other traffic."
+  },
+  {
+    "id": "SS3K-048",
+    "title": "Indicator pair",
+    "categoryId": "05",
+    "category": "Mechanical",
+    "subcategory": "Vehicles",
+    "description": "Indicator pair. A clear pair of dashboard clicks.",
+    "durationSeconds": 1.4,
+    "filename": "SS3K-048_indicator.mp3",
+    "relativePath": "assets/audio/scisounds3k/05-mechanical/SS3K-048_indicator.mp3",
+    "assetUrl": "https://scisims3000.github.io/SIAH/assets/audio/scisounds3k/05-mechanical/SS3K-048_indicator.mp3",
+    "published": false,
+    "format": "mp3",
+    "sizeBytes": 13939,
+    "sampleRateHz": 44100,
+    "channels": 1,
+    "channelConfiguration": "mono",
+    "loopable": true,
+    "scientificContext": "Regular signals can model periodic motion.",
+    "accuracyClassification": "Realistic simulation (unvalidated)",
+    "suggestedApplications": [
+      "Kinematics Drive 3000",
+      "Mystery Sounds"
+    ],
+    "curriculumConnections": [
+      "Motion",
+      "Sound"
+    ],
+    "tags": {
+      "stage": [
+        "7–8",
+        "9–10"
+      ],
+      "topic": [
+        "Motion",
+        "Sound"
+      ],
+      "workingScientifically": [
+        "Observing"
+      ],
+      "sourceDate": "27/12/2026",
+      "keywords": [
+        "car",
+        "vehicle",
+        "indicator"
+      ]
+    },
+    "generationMethod": "OpenAI Sound and audio editing",
+    "originalGenerationPrompt": "Turn indicator relay in a silent parked car, steady alternating tick tock of a small mechanical dashboard flasher, evenly repeated, close dry perspective. Realistic isolated automotive sound, no music, speech or other traffic.",
+    "generationSeconds": 3,
+    "processing": "Gain adjustment and edge fades.",
+    "source": "Original Sound take for Kinematics Drive 3000",
+    "usage": "Intended for SIAH, SciSims and classroom reuse. No third-party licence assigned. Illustrative audio only.",
+    "created": "27/12/2026",
+    "modified": "27/12/2026",
+    "version": "0.1.0",
+    "qualityAssessment": {
+      "automated": {
+        "integratedLUFS": -28.6,
+        "truePeakDBTP": -2.58,
+        "peakDBFS": -3.037,
+        "clippedSamples": 0,
+        "decodedFrames": 61740,
+        "peakTimeSeconds": 0.2876,
+        "quietest100msDBFS": -88.942,
+        "mp3JoinStepDBFS": -114.714,
+        "mp3JoinLevelDifferenceDB": 15.21
+      },
+      "listeningReview": "A clear pair of dashboard clicks.",
+      "browserPlayback": "Untested",
+      "subjectiveSuitabilityOutOf10": 8
+    },
+    "approvalStatus": "Under review",
+    "master": {
+      "filename": "SS3K-048_indicator.wav",
+      "sizeBytes": 123524,
+      "format": "PCM16 WAV"
+    },
+    "sha256": "0965fc94d4d063105f2247be499775094693b515f8c0dc3f9ac54f33176476c9",
+    "gameTrigger": "Repeat while indicating.",
+    "vehicleId": "CAR-012"
+  },
+  {
+    "id": "SS3K-049",
+    "title": "Handbrake ratchet",
+    "categoryId": "05",
+    "category": "Mechanical",
+    "subcategory": "Vehicles",
+    "description": "Handbrake ratchet. Short series of ratchet clicks and a locking snap.",
+    "durationSeconds": 1.0,
+    "filename": "SS3K-049_handbrake.mp3",
+    "relativePath": "assets/audio/scisounds3k/05-mechanical/SS3K-049_handbrake.mp3",
+    "assetUrl": "https://scisims3000.github.io/SIAH/assets/audio/scisounds3k/05-mechanical/SS3K-049_handbrake.mp3",
+    "published": false,
+    "format": "mp3",
+    "sizeBytes": 10756,
+    "sampleRateHz": 44100,
+    "channels": 1,
+    "channelConfiguration": "mono",
+    "loopable": false,
+    "scientificContext": "Ratchet engagement is a mechanical cue.",
+    "accuracyClassification": "Realistic simulation (unvalidated)",
+    "suggestedApplications": [
+      "Kinematics Drive 3000",
+      "Mystery Sounds"
+    ],
+    "curriculumConnections": [
+      "Motion",
+      "Sound"
+    ],
+    "tags": {
+      "stage": [
+        "7–8",
+        "9–10"
+      ],
+      "topic": [
+        "Motion",
+        "Sound"
+      ],
+      "workingScientifically": [
+        "Observing"
+      ],
+      "sourceDate": "27/12/2026",
+      "keywords": [
+        "car",
+        "vehicle",
+        "handbrake"
+      ]
+    },
+    "generationMethod": "OpenAI Sound and audio editing",
+    "originalGenerationPrompt": "Single handbrake lever being pulled once in a parked hatchback, quick run of ratchet teeth followed by a decisive locking click. Quiet cabin. Realistic isolated automotive sound, no music, speech or other traffic.",
+    "generationSeconds": 2,
+    "processing": "Sequenced isolated clicks from the take with progressively shorter intervals.",
+    "source": "Original Sound take for Kinematics Drive 3000",
+    "usage": "Intended for SIAH, SciSims and classroom reuse. No third-party licence assigned. Illustrative audio only.",
+    "created": "27/12/2026",
+    "modified": "27/12/2026",
+    "version": "0.1.0",
+    "qualityAssessment": {
+      "automated": {
+        "integratedLUFS": -26.15,
+        "truePeakDBTP": -2.76,
+        "peakDBFS": -2.779,
+        "clippedSamples": 0,
+        "decodedFrames": 44100,
+        "peakTimeSeconds": 0.6001,
+        "quietest100msDBFS": -83.579
+      },
+      "listeningReview": "Short series of ratchet clicks and a locking snap.",
+      "browserPlayback": "Untested",
+      "subjectiveSuitabilityOutOf10": 8
+    },
+    "approvalStatus": "Under review",
+    "master": {
+      "filename": "SS3K-049_handbrake.wav",
+      "sizeBytes": 88244,
+      "format": "PCM16 WAV"
+    },
+    "sha256": "6cbc1d9d093e18409bdc9f89ee9140bcdb863a529fd93f9d77d896ea4951464e",
+    "gameTrigger": "Use once when applying the parking brake.",
+    "vehicleId": "CAR-013"
+  },
+  {
+    "id": "SS3K-050",
+    "title": "Throttle lift-off",
+    "categoryId": "05",
+    "category": "Mechanical",
+    "subcategory": "Vehicles",
+    "description": "Throttle lift-off. Engine note drops smoothly with no brake squeal.",
+    "durationSeconds": 4.0,
+    "filename": "SS3K-050_lift_off.mp3",
+    "relativePath": "assets/audio/scisounds3k/05-mechanical/SS3K-050_lift_off.mp3",
+    "assetUrl": "https://scisims3000.github.io/SIAH/assets/audio/scisounds3k/05-mechanical/SS3K-050_lift_off.mp3",
+    "published": false,
+    "format": "mp3",
+    "sizeBytes": 45463,
+    "sampleRateHz": 44100,
+    "channels": 1,
+    "channelConfiguration": "mono",
+    "loopable": false,
+    "scientificContext": "A falling engine note does not imply negative acceleration on every slope.",
+    "accuracyClassification": "Realistic simulation (unvalidated)",
+    "suggestedApplications": [
+      "Kinematics Drive 3000",
+      "Mystery Sounds"
+    ],
+    "curriculumConnections": [
+      "Motion",
+      "Sound"
+    ],
+    "tags": {
+      "stage": [
+        "7–8",
+        "9–10"
+      ],
+      "topic": [
+        "Motion",
+        "Sound"
+      ],
+      "workingScientifically": [
+        "Observing"
+      ],
+      "sourceDate": "27/12/2026",
+      "keywords": [
+        "car",
+        "vehicle",
+        "lift",
+        "off"
+      ]
+    },
+    "generationMethod": "OpenAI Sound and audio editing",
+    "originalGenerationPrompt": "Ordinary petrol hatchback already running in gear at moderate revs. Driver lifts foot off accelerator. Engine note gradually falls in pitch and volume down to low rpm over five seconds, smooth engine braking. Closed windows, no braking squeal, no gear changes. Realistic isolated automotive sound, no music, speech or other traffic.",
+    "generationSeconds": 6,
+    "processing": "Layered engine tail with reversed CAR-004 pitch sweep and falling gain.",
+    "source": "Original Sound take for Kinematics Drive 3000",
+    "usage": "Intended for SIAH, SciSims and classroom reuse. No third-party licence assigned. Illustrative audio only.",
+    "created": "27/12/2026",
+    "modified": "27/12/2026",
+    "version": "0.1.0",
+    "qualityAssessment": {
+      "automated": {
+        "integratedLUFS": -23.01,
+        "truePeakDBTP": -9.81,
+        "peakDBFS": -9.83,
+        "clippedSamples": 0,
+        "decodedFrames": 176400,
+        "peakTimeSeconds": 0.4308,
+        "quietest100msDBFS": -36.604
+      },
+      "listeningReview": "Engine note drops smoothly with no brake squeal.",
+      "browserPlayback": "Untested",
+      "subjectiveSuitabilityOutOf10": 8
+    },
+    "approvalStatus": "Under review",
+    "master": {
+      "filename": "SS3K-050_lift_off.wav",
+      "sizeBytes": 352844,
+      "format": "PCM16 WAV"
+    },
+    "sha256": "a03fa59f09a247305cacc0d7cec17db60ae9813ac8790c35e65eb09106e94010",
+    "gameTrigger": "Fade in when throttle is released in gear.",
+    "vehicleId": "CAR-014"
+  }
+]
