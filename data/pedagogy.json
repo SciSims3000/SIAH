@@ -179,7 +179,8 @@
       "pedagogy",
       "five-ages-brain",
       "critical-thinking-willingham",
-      "four-rs-choice-theory"
+      "four-rs-choice-theory",
+      "deliberate-friction"
     ],
     "order": 4,
     "status": "Published text edition",
@@ -262,7 +263,8 @@
       "ai",
       "five-ages-brain",
       "critical-thinking-willingham",
-      "four-rs-choice-theory"
+      "four-rs-choice-theory",
+      "deliberate-friction"
     ],
     "order": 6,
     "status": "Published text edition",
@@ -2067,7 +2069,8 @@
       "teach-good",
       "faculty-12",
       "terminology",
-      "worksheets"
+      "worksheets",
+      "deliberate-friction"
     ],
     "order": 0,
     "status": "Published text edition",
@@ -2181,7 +2184,8 @@
       "science-skills",
       "teach-good",
       "five-ages-brain",
-      "seeing"
+      "seeing",
+      "deliberate-friction"
     ],
     "order": 54,
     "status": "Published teacher research brief",
@@ -2262,7 +2266,8 @@
       "marks",
       "lab",
       "four-rs-choice-theory",
-      "five-ages-brain"
+      "five-ages-brain",
+      "deliberate-friction"
     ],
     "order": 56,
     "status": "Published article",
@@ -2279,5 +2284,57 @@
     "detailUrl": "idea-hpge-student-success.html",
     "image": "images/hpge-ramps.png",
     "imageAlt": "Two ramps of different lengths reaching the same height."
+  },
+  {
+    "id": "deliberate-friction",
+    "title": "Deliberate friction: the paradox of a frictionless education",
+    "subtitle": "Remove barriers to learning; preserve the challenges that develop capability",
+    "category": "Cognition",
+    "importance": 5,
+    "sourceDate": "2026-12-29",
+    "added": "2026-12-29",
+    "version": "1.0",
+    "type": "Professional discussion",
+    "keywords": [
+      "HPGE",
+      "gifted education",
+      "deliberate friction",
+      "cognifriction",
+      "desirable difficulties",
+      "productive failure",
+      "effort paradox",
+      "explicit teaching",
+      "AI",
+      "Seedy",
+      "Failure Files",
+      "formative assessment"
+    ],
+    "summary": "A research-informed discussion paper explores which difficulties promote durable learning and ownership, and which create unnecessary barriers. Includes the Alex and Jordan case, four HPGE domains, explicit teaching, the Thinking Toolkit, Failure Files, Seedy, longitudinal formative assessment and a twenty-minute faculty discussion.",
+    "url": "idea-deliberate-friction.html",
+    "related": [
+      "hpge-student-success",
+      "billosophy",
+      "lab",
+      "marks",
+      "critical-thinking-willingham",
+      "ai",
+      "four-rs-choice-theory"
+    ],
+    "order": 57,
+    "status": "Published teacher discussion paper; proposed local framework, not validated intervention",
+    "published": "2026-12-29",
+    "updated": null,
+    "minutes": 11,
+    "collections": [
+      "pedagogy",
+      "technology",
+      "audaxicity"
+    ],
+    "audience": [
+      "Teachers"
+    ],
+    "kind": "Paper",
+    "detailUrl": "idea-deliberate-friction.html",
+    "fullText": "Deliberate friction: the paradox of a frictionless education\n\nTeacher discussion paper | High Potential and Gifted Education | 29/12/2026\n\nRemove the barriers that prevent growth. Preserve the challenges that produce it.\n\nThe provocation\n\nModern life is designed to reduce inconvenience. We can obtain answers instantly, automate repetitive tasks and avoid many of the frustrations that once accompanied everyday activities. Yet the effort involved in making, mastering, investigating and negotiating can be part of what gives an activity meaning. The contemporary idea of frictionmaxxing is a useful provocation, not a scientific construct. In education, the question is not how to maximise difficulty, but which difficulties are worth retaining.\n\nA frictionless worksheet may enable a student to submit an excellent-looking product without making a single consequential decision. Conversely, a poorly designed task may make learning unnecessarily difficult without developing any relevant capability. Deliberate friction is our proposed research-informed design principle: select meaningful, attainable challenges, remove unrelated barriers, teach the tools needed to overcome them, and check whether learning lasts.\n\nWhat the research actually supports\n\nEffort, ownership and motivation\n\nInzlicht, Shenhav and Olivola (2018) review the effort paradox: people avoid expenditure of effort but can also value both the process and the outcomes of effortful activity. Norton, Mochon and Ariely (2012) experimentally found that people valued self-made objects more; the effect depended on completing the task. Neither study demonstrates that harder schoolwork automatically improves motivation. Together, they invite us to retain meaningful authorship and attainable mastery rather than treating efficiency as the only goal.\n\nRyan and Deci (2000) identify autonomy, competence and relatedness as psychological needs associated with motivation and wellbeing. A purposeful challenge can create opportunities for agency and mastery when students are supported and connected. It can also thwart these needs when imposed without adequate support.\n\nLearning that feels easy may not last\n\nSoderstrom and Bjork (2015) distinguish performance during practice from enduring learning. Retrieval, spacing, variation and answer generation can impose difficulty now while improving later retention or transfer. Deslauriers et al. (2019) found in university physics that students in active classes learnt more but perceived less learning than students in lecture conditions. This is not an argument against explicit teaching; it is a warning against using apparent ease, fluency or immediate success as sole indicators of learning.\n\nProductive failure is designed, not accidental\n\nSinha and Kapur (2021) synthesised 53 studies and 166 comparisons of problem solving before instruction versus instruction before problem solving. The overall effect favoured problem solving first (Hedges’ g = 0.36; 95% CI 0.20–0.51); estimates for high-fidelity productive failure ranged from 0.37 to 0.58. Context and implementation matter. A brief attempt with enough prior knowledge, followed by targeted instruction, comparison of solutions and a fresh application, is different from unsupported discovery or leaving students stuck.\n\nResilience and the limits of difficulty\n\nSeery, Holman and Silver (2010) observed better reported wellbeing among people with some lifetime adversity than among those with none or extensive adversity. This longitudinal association does not establish causation or justify introducing hardship to children. The relevant school-level hypothesis is that safe, recoverable challenges can offer opportunities to practise coping and help-seeking. Chen et al. (2018) show why additional difficulty may instead be harmful when working memory is already taxed. Whillans et al. (2017) also found benefits of time-saving purchases for wellbeing. Convenience is not the enemy; needless difficulty is not a virtue.\n\nAI and cognitive outsourcing\n\nBastani et al. (2025) studied nearly 1,000 high school mathematics students. During practice, access to standard GPT-4 improved grades by 48% relative to the control, while guided AI improved them by 127%. After removal, the unrestricted AI group performed 17% worse than controls; learning safeguards largely mitigated the negative effect. This field experiment is specific to its context, not a universal AI effect. It illustrates why we must distinguish assisted product quality from unaided capability.\n\nCalibrate friction, do not maximise it\n\nRemove: administrative busywork, inaccessible resources, confusing instructions, unnecessary copying, avoidable anxiety and barriers unrelated to the learning intention. Reduce: extraneous cognitive load, procedural complexity that obscures the concept, and redundant repetition once mastery is established. Preserve or introduce: relevant reasoning, a choice between plausible alternatives, evidence evaluation, purposeful practice, creative constraints, revision and transfer. Scaffold: unfamiliar prerequisites, complex tasks and moments of overload. Maintain access adjustments throughout; removing a necessary adjustment is not a form of extension.\n\nA conceptual relationship may be pictured as a broad inverted U: insufficient meaningful challenge can yield boredom or limited development; calibrated challenge can support growth; excessive challenge can overwhelm. It is not a measured universal curve, and the optimal amount depends on the individual, domain, knowledge, task and available support. A high-potential student can be advanced in one aspect of a task and a novice in another.\n\nAlex and Jordan: the paradox of two successful students\n\nAlex and Jordan are fictional students in the same advanced class. Both earn 18/20. Alex works diligently, checks answers and revises; Jordan has previously been identified as having high intellectual potential and can complete familiar questions with little effort. Both are successful. Neither score tells us whether the learning environment has provided enough challenge or whether the students can respond to an unfamiliar problem.\n\nIn a Year 7 forces investigation, both can reproduce a familiar fair-test method. Instead of supplying the next method, ask them to investigate two ramps reaching the same height: which is easier, and what does easier mean? Alex may seek a model; Jordan may make an immediate unsupported claim. Ask Alex to retain one useful feature of the first plan and revise another; ask Jordan to specify a measurement that could overturn the claim. Teach missing concepts or skills explicitly, then let each make the next consequential decision. Later, ask both to apply the principle to a different system without the original prompt.\n\nDo not diagnose potential, resilience or work ethic from these profiles. Alex may also have unrecognised high potential; Jordan may need support for reasons invisible to the teacher. Both deserve demanding learning and appropriate adjustments. The evidence of interest is what changes between attempts, what help was needed and what each can subsequently do independently.\n\nIntegration across the four HPGE domains\n\nIntellectual — Here–Hidden–Head: establish what is directly known, infer a relationship and then transfer to an unfamiliar setting. In Science, identify an explanation that also fits the evidence and design a test that distinguishes it. In mathematics, compare two plausible methods and justify when each works. Evidence: an independently justified decision in a later problem.\n\nCreative — Use SCAMPER, divergent/convergent thinking or constraint-based creativity. In Visual Arts, Music or TAS, impose a meaningful material, time or design constraint, allow prototypes and critique, and revise one feature. Evidence: the student explains the trade-off, incorporates feedback or develops a novel alternative. Avoid extra quantity as a substitute for complexity.\n\nSocial-emotional — Use constructive dissent, steelmanning, negotiation and perspective taking in a fictional or curriculum-linked disagreement. Ask students to accurately represent a competing argument before revising or defending their position. Evidence: a specific change in reasoning or collaborative decision, not a judgement of personality. Provide safe participation options; never require public disclosure or exposure to humiliation.\n\nPhysical — Use deliberate practice, mental rehearsal and performance analysis. Modify one safe movement, timing or tactical constraint after feedback; rehearse, repeat and transfer to a different sequence. Evidence: a purposeful adjustment demonstrated under comparable conditions. Preserve safety, disability adjustments and choice.\n\nEmbed this in existing teaching, not another program\n\nLAB (Learn, Apply, Beyond): explicitly teach the knowledge and subskills; use guided application to identify readiness; preserve a meaningful decision in Beyond. A short problem-first attempt is appropriate only when learners have a plausible way in. After instruction, gradually fade optional prompts as students demonstrate readiness; provide them again when needed.\n\nThinking Toolkit: select a tool for a real curriculum problem, such as falsification (3), comparing designs (17), constructive dissent (28) or performance analysis (33). Model it, practise it and use a fresh context later. A worksheet completed with every prompt is practice evidence, not necessarily independent transfer.\n\nFailure Files and Seedy: a volunteer teacher models an authentic, recoverable failure, makes reasoning visible and invites students to suggest a fix. Students privately attempt, receive feedback and retry; public displays concern volunteer adults, not identifiable student errors. Seedy’s progression from germination in Year 7 to roots in Year 8, juvenile growth in Years 9–10 and mature independence in Years 11–12 provides a narrative for growing agency, not a universal developmental timetable. How to fail slowly means notice, pause, seek help, change course and try intelligently.\n\nLegends Labs and the Legympiad: use existing enrichment and the paper-plane challenge to create a real design choice, a repeatable measurement and a second attempt. Ensure students in both streams have access, including those who were absent or whose potential has not yet been identified. Depth, novelty and choice matter more than additional worksheets.\n\nSB3K, QCI and MCI: use continual retrieval and delayed unfamiliar checks to distinguish immediate fluency from durable learning. Compare several comparable observations; include work samples and rationale. Watch for ceiling effects, differing difficulty, regression to the mean and the influence of scaffold availability. Do not convert a single score, an effort rating or a rebound into a judgement about talent.\n\nA practical planning and review routine\n\nBefore: identify the syllabus goal and the student decision that matters. Pre-assess relevant knowledge. Which barrier can be removed without removing the thinking? What support should remain? Choose an accessible entry point and an extension that increases depth or independence.\n\nDuring: give a short ungraded attempt if students have a viable entry point. Observe the strategy, help requested and competing explanations. Teach or model the missing step when students cannot progress. Use one targeted cue rather than giving away the consequential decision; retain necessary accommodations. Allow a reasoned decision to stop or change strategy.\n\nAfter: provide corrective feedback, time for a second attempt and a later unfamiliar task. Invite students to keep an optional private dGAP Growth File entry: At first I …; after feedback I …; in a new example I …; my next step is …. Record evidence, not a resilience grade.\n\nTerm 1: trial one routine in existing Year 7 lessons, with both streams represented. Term 2: review anonymised initial, revised and delayed samples across faculties. Term 3: refine the level of challenge in electives and enrichment. Term 4: review retention and transfer, access and student voice; plan next-year opportunities. Use existing assessment and dGAP routines to avoid additional administrative friction.\n\nEvaluation: collect a baseline, immediate practice and delayed unfamiliar application with comparable demands. Record the support provided and whether students can identify a relevant next step. Review engagement and access without treating persistence as inherently good. Compare patterns across classes and domains, not isolated marks; do not claim causal impact from an uncontrolled local pilot. Retain, revise or discontinue the practice according to evidence and teacher workload.\n\nTwenty-minute faculty discussion\n\nMinutes 0–4: Read the Alex and Jordan scenario. What do the identical marks hide? Minutes 4–8: Select one existing task. Identify its meaningful decision and one unnecessary barrier. Minutes 8–12: Redesign the entry point, support and extension. Minutes 12–16: Specify an immediate check and a delayed transfer task. Minutes 16–20: Agree what evidence would justify retaining or revising the change, including access and workload.\n\nQuestions to return to: Which students can succeed without being challenged? Which students are challenged by access barriers rather than the intended learning? When does a scaffold become a ceiling? What could AI automate without replacing the skill being developed? What evidence would change our judgement?\n\nResearch summary and status\n\nThe strongest direct educational evidence concerns particular methods: retrieval and varied practice, appropriately designed productive failure, feedback and the relationship between prior knowledge and cognitive load. A broader psychological literature provides plausible mechanisms for effort, ownership and motivation. Research on adversity and AI adds caution rather than a universal prescription. The NSW CESE gifted education literature review identifies the importance of suitable challenge, depth, complexity, explicit teaching and scaffolding. Deliberate friction is our local synthesis, connected to the Billosophical concept of cognifriction and the Reason → Action → Evidence → Revision cycle. It is a discussion and pilot principle, not a validated measure or mandatory school policy.\n\nOur objective is friction optimisation: remove what stops students from learning, preserve what makes them think, and provide the support that lets them grow.\n\nReferences and further reading"
   }
 ]
